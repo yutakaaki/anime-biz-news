@@ -19,112 +19,6 @@
   "confidence": "高",
   "reason": "『The Hunger Games: Sunrise on the Reaping』の火曜日興行成績$15.98M（Lionsgate史上最高記録）とシリーズ記録、感謝祭期間の予測興収など、劇場映画の実績数字が主題。複数作品の興行成績比較も含まれており、映像コンテンツの興行ビジネス動向を報告する速報記事である。",
   "ts": 1795626055.7008798,
-  "is_new": true,
-  "updated": true
- },
- {
-  "url": "https://variety.com/2026/film/news/laxman-utekar-rajkumar-periasamy-vishnuvardhan-films-tseries-1236958689/",
-  "title": "Laxman Utekar, Rajkumar Periasamy and Vishnuvardhan Set New Films With Bhushan Kumar’s T-Series (EXCLUSIVE)",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Fri, 27 Nov 2026 04:30:00 +0000",
-  "published_ts": 1795753800,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "インド大手映像制作企業T-Seriesが複数の有名監督と新作映画の制作契約を発表するもので、映像制作パイプラインの拡大と経営戦略が主題。ただし実写映画中心で非アニメ、AIは無く、契約金額等の数字も不明な点から確信度は中程度。",
-  "ts": 1795755659.096261,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://0115765.com/archives/215498",
-  "title": "アニメ業界就職に「両親がポジティブ」は47.0%　学生が抱える不安に「待遇」「スキル不足」大きく",
-  "source": "アニメ業界ニュース(0115765)",
-  "sources": [
-   "アニメ業界ニュース(0115765)"
-  ],
-  "published": "Fri, 27 Nov 2026 02:20:48 +0000",
-  "published_ts": 1795746048,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメ業界の就職動向に関する学生意識調査であり、業界の待遇・労働環境・人材育成といった経営課題とビジネス環境を扱った記事。コンテンツ産業（アニメ業界）のビジネス/経営課題を主題としているため対象。",
-  "ts": 1795755659.096261,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.forbes.com/sites/timlammers/2026/11/26/key-bruce-willis-die-hard-prop-is-going-on-the-auction-block/",
-  "title": "Key Bruce Willis ‘Die Hard’ Prop Is Going On The Auction Block",
-  "source": "Forbes(Hollywood)",
-  "sources": [
-   "Forbes(Hollywood)",
-   "Googleニュース(forbes.com)"
-  ],
-  "published": "Thu, 26 Nov 2026 21:16:16 -0500",
-  "published_ts": 1795745776,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "実写映画『ダイ・ハード』の映画小道具がオークションに出品されるというビジネス（取引/売却）の速報であり、映像コンテンツに関わる資産の売却という実績値の報道に該当するが、非アニメの実写映画であり業界全体を揺るがす大型ニュースではないため、判定は中程度の確信度。",
-  "ts": 1795755659.096261,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2tId3Q2WDZjQ0F1YnBkOGZTYVU4UEhMWS1BTmNvV0JEM3hWSkhZMDlBd0VIb0dhNmhvZUJkeDlRS0xEYUNWbU5oeWNuYXYydE5Uc0lDby1jTE1SX19mejcwcE1mcUlLNUE0UzlRWDJoRngtM1pGcy1sYWRDRWtza3J3QkFkZzdUa3VmeF9lZXhaM0Fzb1RLQi1RQzlidU94YUViQ3U2dXhVZ0FkMWFpanR3TF9vRVhkUERseW1B?oc=5",
-  "title": "‘Hunger Games: Sunrise on the Reaping’ Devouring $85M Over Thanksgiving Weekend as ‘Focker-in-Law,’ ‘Hexed’ Launch - The Hollywood Reporter",
-  "source": "Googleニュース(hollywoodreporter.com)",
-  "sources": [
-   "Googleニュース(hollywoodreporter.com)"
-  ],
-  "published": "Thu, 26 Nov 2026 17:52:04 GMT",
-  "published_ts": 1795715524,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映画の初週末興行収入（$85M）が主題であり、Box office数字ニュースは業界全体に関わる重要な指標のため、非アニメでも対象に該当する。",
-  "ts": 1795755659.096261,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.denfaminicogamer.jp/kikakuthetower/261127q",
-  "title": "発売1か月でネタバレ全面解禁の『パラノマサイト』と、絶対に明かさない『ダンガンロンパ』。真逆の売り方をとる2人のプロデューサーが語る、ADVゲームの企画・価格・宣伝の考え方【CEDEC+KYUSHU 2026】",
-  "source": "電ファミニコゲーマー",
-  "sources": [
-   "電ファミニコゲーマー"
-  ],
-  "published": "Fri, 27 Nov 2026 03:03:11 +0000",
-  "published_ts": 1795748591,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ゲーム（IP）のプロデューサーが企画立案・価格設定・宣伝戦略・IP戦略といったビジネス上の重要な意思決定について対談し、複数の作品比較を通じて経営的・マーケティング的な考え方の違いを掘り下げているため、コンテンツ×ビジネスの主題が明確であり、分析・考察が濃い深掘り記事。",
-  "ts": 1795755659.096261,
   "is_new": false,
   "updated": false
  },
@@ -402,27 +296,6 @@
   "updated": false
  },
  {
-  "url": "https://forbesjapan.com/articles/detail/108610",
-  "title": "起業家 2026.11.27 代アニ統合で挑む日本版HYBEへの道　倉田将志が描く世界基準のIP創出戦略",
-  "source": "Forbes JAPAN",
-  "sources": [
-   "Forbes JAPAN"
-  ],
-  "published": "2026-11-27T09:30:00+09:00",
-  "published_ts": 1795739400.0,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメ・声優育成・アイドル・VTuber・歌い手など複数のコンテンツIPを統合するYoyogi Animation Groupの経営統合とグローバル戦略が主題で、M&A・出資・市場展開などのビジネス動向が実質的に深く論じられている。AIはネッキョウへの出資で言及があるが主題ではないため含めない。コンテンツ+ビジネスで対象。",
-  "ts": 1795798858.853308,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://variety.com/2026/tv/global/south-african-president-canal-plus-academy-training-program-1236959278/",
   "title": "South African President Cyril Ramaphosa Gives Speech at Canal+ Academy Training Program Launch: ‘You Are Living My Dream’",
   "source": "Variety",
@@ -630,7 +503,8 @@
   "confidence": "中",
   "reason": "ひふみ創業者（投資家）がアニメ制作事業に参入する経営戦略・ビジネス戦略を扱う記事と判断されるが、記事がインタビュー/オピニオン形式で実際のアニメ作品内容や業績数字が主題であるか、あるいは個人的な経営哲学の論考であるかが不明確であり、ビジネスの実質的内容（投資額・出資構成・事業規模など）が十分か確認が必要。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaVBqdTZqbTkzM1h2OXNiXzl6V0lmME5TM1JOTE5LVmlTdkRJOTVuYTd3OXhFaEEwQWZIN2pRTlV3TlFodWdQMGhvQ1lQbEtFZmdiSTVxX0g2UmswWk80MWVSUUlnUkhUaDRIWTZPU3F5Rzd4empjQmE3NzlmX1M0WWNOSGRxc1ZYR090LWNEWEpKZ0xpc1FCZTRpSUZGOHlWSmVua25PV01kYzhQVnhBdEZ5NkNoR1JEdnNGUzZJUjhvVXk1dGlTMGhZc1pMQU5jSjUzWUJlTjZPUQ?oc=5",
@@ -650,7 +524,8 @@
   "confidence": "高",
   "reason": "韓国のEBSテレビネットワークが生成AIを用いたアニメシリーズ5作品を12月に放映するニュースで、アニメーション制作とAI技術が主題であり、コンテンツ×AIの中心的な組み合わせに該当する。ビジネス的な数字や取引の詳細は記事から読み取れないため、themes には「コンテンツ」と「AI」を含める。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/timlammers/2026/11/28/whalefall-sinks-at-box-office-but-charts-new-course-on-digital-this-week/",
@@ -670,7 +545,8 @@
   "confidence": "高",
   "reason": "実写映画の興行不振と配信プラットフォームへの移行という、映像作品のビジネス転換を報じる記事であり、コンテンツとビジネス（配信戦略・映像流通）が主題である。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076",
@@ -690,7 +566,8 @@
   "confidence": "高",
   "reason": "Naver Webtoonの短編動画アプリCuts Makeがwebtoon IPを活用したUGCプラットフォームとして展開され、Google Playの年間最優秀アプリ受賞という実績と、クリエイター数・エピソード数の成長率という具体的なビジネス指標が示されており、コンテンツ（webtoon IP）とビジネス（プラットフォーム戦略・ユーザー成長）の両分野が主題である。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.animenewsnetwork.com/news/2026-11-28/korea-ebs-tv-network-to-premiere-5-generative-ai-assisted-animated-series-in-december/.244244",
@@ -710,7 +587,8 @@
   "confidence": "高",
   "reason": "韓国公営放送EBSが生成AIと伝統的アニメーション技術を組み合わせた5作品を制作・放映するプロジェクトの発表であり、コンテンツ（アニメ制作）とAI技術の活用が主題の記事であるため、themes=「コンテンツ」「AI」で対象に該当する。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/markets-festivals/demon-baby-contract-killers-indonesian-dark-comedy-gokill-1236959976/",
@@ -730,7 +608,8 @@
   "confidence": "中",
   "reason": "インドネシアの映画プロジェクト『Gokill』が資金調達とパートナー探しを目的にJAFF Marketで展示される、映画制作の資金・投資・国際展開の実質的なビジネスニュースであり、AIは主題に含まれていない。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/markets-festivals/beauty-and-the-beast-flipped-thriller-wreck-and-ruin-jaff-1236959968/",
@@ -750,7 +629,8 @@
   "confidence": "高",
   "reason": "実写映画プロジェクトの制作資金（250万ドル）と資金調達の進展状況が主題であり、また映画業界の市場における開発段階のプロジェクト紹介とファイナンシング活動が中心となっているため、コンテンツ＋ビジネスの組み合わせで対象。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rZnk5M3JPRXI1eGo0bmdYenNWVmNERXRwWE9ydGtCbDFMdDI1Yld0MXp2enhzSDV2X3lNTXBUNWZ1WG8ycHZNLTFXUkJrb19GeVh6bGxJY013eHg0VU8tQzdVMlNRcmdwRzFoUUo5eFhwRm1RdEJiNA?oc=5",
@@ -770,7 +650,8 @@
   "confidence": "中",
   "reason": "AI映像プロジェクトであり映像制作にAI技術が関わるが、社会課題を題材とした映像作品そのものであり、ビジネス的な数字や取引、商業的な配信・興行などが主題に見えない。AIの技術活用は明らかだが、ビジネス面の実質が不明確なため、追加情報の確認が必要。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://forbesjapan.com/articles/detail/108377",
@@ -790,7 +671,8 @@
   "confidence": "中",
   "reason": "藤野英人がアニメ企画・制作を手掛けるHEVN STAGEの会長であることが明記されており、記事タイトルでもアニメ制作への転身が主題として掲げられているが、本文の大半は投資哲学・蓄財方法・本多静六の思想解説であり、アニメビジネスそのものの実質的な内容（企画内容・製作予算・市場戦略・経営数字など）が全く記載されていない点が問題である。",
   "ts": 1795885246.914647,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://animeanime.jp/article/2026/11/28/105162.html",
@@ -810,6 +692,188 @@
   "confidence": "中",
   "reason": "ダッフィー&フレンズはディズニーIPであり、新客室の開設は宿泊施設の新サービス展開であるが、記事の主体は『ホテル客室・宿泊施設の新商品告知』であり、企業のビジネス戦略・売上実績・経営決定ではなく、グッズ販売やルームサービスも「サービス提供の発表」であって『ビジネス』の基準（契約金額・売上実績・出資・市場規模など経営の数字や取引そのもの）に至らないため。ただし、東京ディズニーリゾートはアニメーション関連の大型エンタメ企業の施設であり、IPの活用・商品化という観点からは完全除外とも言い難いため『グレー』とした。",
   "ts": 1795885246.914647,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwWWxZa2duSVFjM0xCbFVoUC1WOWZwazg2eVVpX0FLNEFmRUVjTGN3S0huOUNJRzIxMUh5SGxURXBkUzlleDY2dV9KWQ?oc=5",
+  "title": "「ちいかわ」映画興収190億円、海外含め劇場売上220億円超――“働く小さな生き物”はなぜ日本人の財布を開かせたのか - BANGER!!!（バンガー!!!）映画評論・情報サイト",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Sat, 28 Nov 2026 22:38:26 GMT",
+  "published_ts": 1795905506,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ映画『ちいかわ』の興行収入190億円と海外売上を含む220億円超という新規の数字が主題であり、コンテンツ×ビジネス（興行成績）に該当するため対象。",
+  "ts": 1795928460.688132,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/veronicavillafane/2026/11/28/our-fault-london-teaser-nick-and-noahs-final-chapter-arrives-in-2027/",
+  "title": "‘Our Fault: London’ Teaser: Nick And Noah’s Final Chapter Arrives In 2027",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Sat, 28 Nov 2026 22:03:38 -0500",
+  "published_ts": 1795921418,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Prime Videoによる映像配信作品の制作・公開発表であり、コンテンツ（YA映画）とビジネス（配信プラットフォームによる作品投資・配信戦略）が絡んでいるため対象。ただし記事本文に興行成績や契約金額などの数字実績が明示されていないため確度は中程度。",
+  "ts": 1795928460.688132,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/markets-festivals/indonesian-film-crews-amar-bank-cash-flow-gaps-jaff-market-1236960162/",
+  "title": "Indonesian Film Crews, Amar Bank Tackle Cash Flow Gaps at JAFF Market",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Sun, 29 Nov 2026 00:09:29 +0000",
+  "published_ts": 1795910969,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "インドネシアの映像制作業界（編集者・撮影監督・キャスティング）の金融・キャッシュフロー課題をめぐるパネルディスカッション報道。映像産業の経営・資金管理・金融サービスという実質的なビジネスの話で、コンテンツ産業の構造的課題を扱っており対象に該当する。ただしAIは関わらず、また具体的な数字・契約金額の報道ではなく「ツールの機能紹介・業界課題の共有」が中心のため、確信度は中程度。",
+  "ts": 1795928460.688132,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
+  "title": "David Fincher Reveals ‘The Further Mis-Adventures of Cliff Booth’ Could Be His “Last Movie”",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Sat, 28 Nov 2026 23:18:29 +0000",
+  "published_ts": 1795907909,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "映像作品（Tarantino制作の映画『The Further Mis-Adventures of Cliff Booth』）の制作をめぐり、監督Fincherが生成AIの使用と映像産業の構造的問題に関する詳細な考察を述べた記事。AIの映像制作への活用と映画産業の経営課題が主題であり、コンテンツ×AI×ビジネスの3分野が揃う。",
+  "ts": 1795928460.688132,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
+  "title": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Sat, 28 Nov 2026 22:26:43 +0000",
+  "published_ts": 1795904803,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "映画作品（コンテンツ）と契約/訴訟予告（ビジネス要素）が絡む記事だが、主題は俳優個人の出演契約トラブル・政治的な芸能ゴシップであり、業界全体の構造的ニュースではなく、AIも絡まない限定的な事例のため、対象判定は微妙。",
+  "ts": 1795928460.688132,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/",
+  "title": "Ms. Rachel Is Not Sorry For Saying “F*ck”: “Stop Killing Kids”",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Sat, 28 Nov 2026 21:14:13 +0000",
+  "published_ts": 1795900453,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "子ども向けコンテンツ制作者Ms. Rachelのプラットフォーム（Netflix配信、Spin Master玩具ライセンス）に関わる社会問題発言に対して、ネットワークからの撤去・ライセンス契約終了を求める請願が35,000以上の署名を集めたビジネス上の具体的な影響が主題。",
+  "ts": 1795928460.688132,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/",
+  "title": "Nathan Fillion Shares ‘Firefly’ Animated Reboot Update: “Still Moving Forward”",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Sat, 28 Nov 2026 20:32:57 +0000",
+  "published_ts": 1795897977,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "人気SFドラマの実写オリジナル版を題材にしたアニメ化プロジェクト（コンテンツ）が、制作会社Collision33と20th Television Animationの共同で開発進行中であり、出演者の参加や製作体制が主題のビジネス動向（制作パートナーシップ）に当たるため。",
+  "ts": 1795928460.688132,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PbldrN0tENGFqTURFOUdKYXZuR21mQloxTFVxU2c1aVVreTF1RHZfT3NGZHg5YjZLbGNtV29CTFFZa21ZR2ZvMGJPYTU1WnlpS2V0TzRqTWdpc0RoM25zdUI3d0Jnc1Z4RFF3aG9yWEc0TFViTTc1RDlDY18zLUk?oc=5",
+  "title": "「クリフ・ブース」のAI使用、フィンチャー監督が使い道を語る（映画.com） - Yahoo!ニュース",
+  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
+  "sources": [
+   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
+  ],
+  "published": "Sat, 28 Nov 2026 06:00:00 GMT",
+  "published_ts": 1795845600,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "実写映画だが映像制作におけるAI技術の活用が主題であり、業界のAI動向として重要なため、AIが絡む非アニメ映像として対象。フィンチャー監督のAI使用に関する考察は深掘り的な内容。",
+  "ts": 1795928460.688132,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYUYtQlBKLXJMRFc4UzJfWVIxODdFbVVya2Y0QXpKN0xOelczS3ctX2ZfTHFVR2xuWjNvM1RSdGtxNnljbTllOGRyZF9YT3RRUnEtd3lYNHJBS2hMVWE2T1o2RkxpSGNsZEpxSGNkMXJncWt1aC1mTGFaUlo5NENWS3hQelYzZWxHbkpGQjR2eUhFNlhlSkMzajZMaGNOaFlwYlE?oc=5",
+  "title": "Netflix、アニメ特設ページ「アニメホーム」を12月1日から190以上の国と地域に拡大 - 産経ニュース",
+  "source": "Googleニュース(sankei.com)",
+  "sources": [
+   "Googleニュース(sankei.com)"
+  ],
+  "published": "Fri, 27 Nov 2026 10:31:12 GMT",
+  "published_ts": 1795775472,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Netflixがアニメコンテンツ向けのプラットフォーム機能を大規模に拡大する配信戦略の発表であり、コンテンツ（アニメ）とビジネス（配信プラットフォームの戦略転換）の両分野が主題である。",
+  "ts": 1795928460.688132,
   "is_new": true
  }
 ]
