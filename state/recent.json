@@ -23,132 +23,6 @@
   "updated": false
  },
  {
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaVBqdTZqbTkzM1h2OXNiXzl6V0lmME5TM1JOTE5LVmlTdkRJOTVuYTd3OXhFaEEwQWZIN2pRTlV3TlFodWdQMGhvQ1lQbEtFZmdiSTVxX0g2UmswWk80MWVSUUlnUkhUaDRIWTZPU3F5Rzd4empjQmE3NzlmX1M0WWNOSGRxc1ZYR090LWNEWEpKZ0xpc1FCZTRpSUZGOHlWSmVua25PV01kYzhQVnhBdEZ5NkNoR1JEdnNGUzZJUjhvVXk1dGlTMGhZc1pMQU5jSjUzWUJlTjZPUQ?oc=5",
-  "title": "Korea's EBS TV Network to Premiere 5 Generative AI-Assisted Animated Series in December - Anime News Network",
-  "source": "Google News: generative AI animation OR anime",
-  "sources": [
-   "Google News: generative AI animation OR anime"
-  ],
-  "published": "Sat, 28 Nov 2026 11:30:00 GMT",
-  "published_ts": 1795865400,
-  "themes": [
-   "コンテンツ",
-   "AI"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "韓国のEBSテレビネットワークが生成AIを用いたアニメシリーズ5作品を12月に放映するニュースで、アニメーション制作とAI技術が主題であり、コンテンツ×AIの中心的な組み合わせに該当する。ビジネス的な数字や取引の詳細は記事から読み取れないため、themes には「コンテンツ」と「AI」を含める。",
-  "ts": 1795885246.914647,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.forbes.com/sites/timlammers/2026/11/28/whalefall-sinks-at-box-office-but-charts-new-course-on-digital-this-week/",
-  "title": "‘Whalefall’ Sinks At Box Office But Charts New Course On Digital This Week",
-  "source": "Forbes(Hollywood)",
-  "sources": [
-   "Forbes(Hollywood)"
-  ],
-  "published": "Sat, 28 Nov 2026 05:00:00 -0500",
-  "published_ts": 1795860000,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映画の興行不振と配信プラットフォームへの移行という、映像作品のビジネス転換を報じる記事であり、コンテンツとビジネス（配信戦略・映像流通）が主題である。",
-  "ts": 1795885246.914647,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076",
-  "title": "Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea",
-  "source": "Anime News Network",
-  "sources": [
-   "Anime News Network"
-  ],
-  "published": "Sat, 28 Nov 2026 08:30:00 -0500",
-  "published_ts": 1795872600,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "Naver Webtoonの短編動画アプリCuts Makeがwebtoon IPを活用したUGCプラットフォームとして展開され、Google Playの年間最優秀アプリ受賞という実績と、クリエイター数・エピソード数の成長率という具体的なビジネス指標が示されており、コンテンツ（webtoon IP）とビジネス（プラットフォーム戦略・ユーザー成長）の両分野が主題である。",
-  "ts": 1795885246.914647,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.animenewsnetwork.com/news/2026-11-28/korea-ebs-tv-network-to-premiere-5-generative-ai-assisted-animated-series-in-december/.244244",
-  "title": "Korea's EBS TV Network to Premiere 5 Generative AI-Assisted Animated Series in December",
-  "source": "Anime News Network",
-  "sources": [
-   "Anime News Network"
-  ],
-  "published": "Sat, 28 Nov 2026 06:30:00 -0500",
-  "published_ts": 1795865400,
-  "themes": [
-   "コンテンツ",
-   "AI"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "韓国公営放送EBSが生成AIと伝統的アニメーション技術を組み合わせた5作品を制作・放映するプロジェクトの発表であり、コンテンツ（アニメ制作）とAI技術の活用が主題の記事であるため、themes=「コンテンツ」「AI」で対象に該当する。",
-  "ts": 1795885246.914647,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/film/markets-festivals/demon-baby-contract-killers-indonesian-dark-comedy-gokill-1236959976/",
-  "title": "A Demon Baby and a Contract-Killing Company Anchor Indonesian Dark Comedy ‘Gokill’ at JAFF Market",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Sat, 28 Nov 2026 12:19:48 +0000",
-  "published_ts": 1795868388,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "インドネシアの映画プロジェクト『Gokill』が資金調達とパートナー探しを目的にJAFF Marketで展示される、映画制作の資金・投資・国際展開の実質的なビジネスニュースであり、AIは主題に含まれていない。",
-  "ts": 1795885246.914647,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/film/markets-festivals/beauty-and-the-beast-flipped-thriller-wreck-and-ruin-jaff-1236959968/",
-  "title": "‘Beauty and the Beast’ Becomes a Tale of Coercive Control in Romantic Thriller ‘Wreck and Ruin’ at JAFF Market",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Sat, 28 Nov 2026 12:02:39 +0000",
-  "published_ts": 1795867359,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映画プロジェクトの制作資金（250万ドル）と資金調達の進展状況が主題であり、また映画業界の市場における開発段階のプロジェクト紹介とファイナンシング活動が中心となっているため、コンテンツ＋ビジネスの組み合わせで対象。",
-  "ts": 1795885246.914647,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwWWxZa2duSVFjM0xCbFVoUC1WOWZwazg2eVVpX0FLNEFmRUVjTGN3S0huOUNJRzIxMUh5SGxURXBkUzlleDY2dV9KWQ?oc=5",
   "title": "「ちいかわ」映画興収190億円、海外含め劇場売上220億円超――“働く小さな生き物”はなぜ日本人の財布を開かせたのか - BANGER!!!（バンガー!!!）映画評論・情報サイト",
   "source": "Googleニュース: アニメ 興行収入",
@@ -660,8 +534,8 @@
   "sources": [
    "Googleニュース: アニメ 興行収入"
   ],
-  "published": "Mon, 30 Nov 2026 02:51:00 GMT",
-  "published_ts": 1796007060,
+  "published": "Mon, 30 Nov 2026 03:03:49 GMT",
+  "published_ts": 1796007829,
   "themes": [
    "コンテンツ",
    "ビジネス"
@@ -671,8 +545,8 @@
   "confidence": "高",
   "reason": "ディズニーの実写映画の興行成績（Box office）が判明したニュースであり、業界全体に影響する大手スタジオの興行結果として、非アニメでも対象に該当します。",
   "ts": 1796014842.657186,
-  "is_new": false,
-  "updated": false
+  "is_new": true,
+  "updated": true
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NcTZOOGZ4RHplUzN0a3o4UzctUGRIamJpb3pLNlAzelhLbHRiS09oNG40WjZ2X0VuNk1rT3lmSXdkNVBoTld6TS1uaktGd2szdXlyRmtB?oc=5",
@@ -967,7 +841,8 @@
   "confidence": "高",
   "reason": "インドネシア・マレーシアのアニメーション業界リーダーがアニメIPの継続性、著作権、AIについて議論する国際会議の特集記事。コンテンツ（アニメ制作・IP・ライセンス）、AI（生成AIの使用と登録の問題）、ビジネス（IP収益化・マーチャンダイジング・国際共同制作・著作権登録）の3分野が主題として含まれており、業界の課題と戦略を深掘りした分析記事である。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/11/netflix-tax-bbc-licence-fee-model-lisa-nandy-1237235130/",
@@ -987,7 +862,8 @@
   "confidence": "高",
   "reason": "BBC受信料制度の改革（Netflix等の配信プラットフォーム利用者への課税）は英国の放送・配信業界全体の資金モデルを変える大型政策ニュースであり、映像コンテンツ業界の経営・規制に直結する政策/市場ニュースのため、コンテンツ×ビジネスで対象。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/timlammers/2026/11/30/street-fighter-hits-wall-at-box-office-begins-round-2-on-digital-this-week/",
@@ -1007,7 +883,8 @@
   "confidence": "高",
   "reason": "ゲームIPの実写映画化作品の興行不振と、その後のデジタル配信展開という、映像作品のビジネス展開に関わるニュースであり、コンテンツとビジネスの2分野が主題。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://0115765.com/archives/215948",
@@ -1027,7 +904,8 @@
   "confidence": "高",
   "reason": "アニメ制作会社の買収による連結決算で、アニメ事業が黒字転換・264%増収という明確な経営成績の数字が主題であり、コンテンツ（アニメ制作・IP）とビジネス（売上・利益・M&A戦略）の両分野が揃っている。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.animenewsnetwork.com/news/2026-11-30/gakuen-bungo-stray-dogs-game-ends-service-on-january-25/.244295",
@@ -1047,7 +925,8 @@
   "confidence": "高",
   "reason": "人気マンガIP『文豪ストレイドッグス』のスマートフォンゲーム（NextNinja開発）がサービス終了という事業の廃止ニュースであり、コンテンツ（ゲーム・IP）とビジネス（サービス終了）の両面が主題。AIは関わらない。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/261130s",
@@ -1067,7 +946,8 @@
   "confidence": "高",
   "reason": "ゲームポータルサイト運営企業のサービス提供終了決定は、ゲーム事業のビジネス上の重要な施策変更であり、不正アクセスによるセキュリティ問題とシステム移行の断念という経営判断が主題であるため、コンテンツ＋ビジネスで対象。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ORGN4T2xuLUwyTnZOVlZuWUJoQzZKMVpfVTVUWGFybnFRemtqZHMxaUhiSWFMc09TZ29mY2Z6VWtNSkNtekY1UXVIUjZoRElGZzl5N2RjZmhEREIxWEtrTGpwWUdsUXNhei1uWXFBYmU4UGItbkxVNlhDQnViMHM?oc=5",
@@ -1087,7 +967,8 @@
   "confidence": "高",
   "reason": "アニメ制作会社の買収と買収後のアニメ事業の売上実績（黒字転換・264%増）が主題であり、コンテンツ×ビジネスの2分野が揃う対象記事。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jTVBjTVlWLVoxV2h6eVVNbUJYcWx5a21XdWxGR1VUbXpnVkNVMlNaZUxqMmFreTJHTGRmQWgxU3dKMno5eG5vT29xbTZRbTlicTQyTVlISDhtay1ISm1rRDhMcG41NUdQWVYxbzVxQ1RnVUk?oc=5",
@@ -1108,7 +989,8 @@
   "confidence": "高",
   "reason": "ゲーム企業KLabがAI生成アニメの制作・配信事業参入を発表しており、コンテンツ（アニメ制作）とAI技術、事業展開（ビジネス）の3分野が揃う最優先案件である。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
@@ -1129,7 +1011,8 @@
   "confidence": "高",
   "reason": "マイクロドラマ制作プラットフォーム（V+Short）とCapCutがAI技術を活用した映像制作ツールの提携を発表し、ダウンロード数600万超・海外展開などビジネス成績を報告。コンテンツ制作にAIが実質的に組み込まれ、3分野が揃う。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yYmlGZmwwRGFWUkIzNkZFRGxBOHB0OVVKTGJUdnVnd2hDcktqMzlpd0hVQ3htQXhubnlSbkJuS0NRMVpGSEFWenpjVDNPc24wMHNiQXBuMUhlMjlTUHZmaVNOSEtNdEEzYXc?oc=5",
@@ -1150,7 +1033,8 @@
   "confidence": "高",
   "reason": "ゲーム企業KLabがAI生成による縦型ショートアニメ事業参入を発表し、市場規模予測（2030年4兆円超）を示す、コンテンツ×AI×ビジネスの3分野が全て揃う最優先ニュース。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHaDMySFZIWE1BMXdacEJrWEFLbnV5bGFzZ1RCdHRJS3NIdWx4R09ULUtTYnJrZnJzMkpuMzJUS0w1RTZ0SkRV?oc=5",
@@ -1171,7 +1055,8 @@
   "confidence": "高",
   "reason": "AI生成技術を用いた新作アニメコンテンツの制作・配信事業への参入を発表した記事であり、コンテンツ（アニメ）、AI（生成AI技術の活用）、ビジネス（新規事業参入）の3分野が揃う。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/11/producer-indonesia-jumbo-disney-ambitions-1237233503/",
@@ -1191,7 +1076,8 @@
   "confidence": "高",
   "reason": "インドネシアのアニメ制作会社Visinemaのプロデューサーが、ヒット作『Jumbo』の成功を踏まえてIP戦略の拡大、マルチプラットフォーム展開、今後5年間の3つの主要アニメーション作品リリース計画、テーマパーク進出などの経営戦略を述べており、コンテンツ（アニメーション・IP）とビジネス（投資戦略・IP価値・マルチプラットフォーム展開・市場機会）が主題である。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hcTdfVHpyWFV4VFVMTktoWTYtUkE2dVV3MW5LVFJITmw5LVVvU0U2czlhOXRoRF9CVTNKajdSLW1fQVd2SEZlbkkyQkp2MF83OGxlUFM0Z2lLN2sydW14dEM4c2VFUDZXUUR3?oc=5",
@@ -1211,7 +1097,8 @@
   "confidence": "高",
   "reason": "アニメ映画の新規興行成績（7億円、44万人動員）を報道する記事であり、コンテンツ×ビジネス（興行数字）に該当する対象ニュースです。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/markets-festivals/indonesian-drama-somewhere-between-faith-death-injustice-1236960700/",
@@ -1231,7 +1118,8 @@
   "confidence": "中",
   "reason": "インドネシアの実写映画プロジェクトがJAFFマーケットで資金調達・投資家募集を進めている製作ニュースであり、映像産業のビジネス（ファイナンシング・製作資金）が主題。ただし実写映画でアニメ関連は薄く、業界全体を揺るがす大型M&Aではないため、非アニメ映像として「映像業界のビジネス構造」に該当する中程度の対象性。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/markets-festivals/malaysian-ghost-comedy-kisah-bawah-tanah-animated-feature-1236960690/",
@@ -1251,7 +1139,8 @@
   "confidence": "高",
   "reason": "マレーシア発のアニメシリーズ『Kisah Bawah Tanah』が劇場映画化される制作発表であり、複数の制作パートナー（Astro Shaw、Komet Productions、Animasia Studio）による共同制作契約、インドネシア進出戦略、ライセンス・ブランドタイアップ（CIMB Malaysia、Luckin Coffee等）が主題であるため、コンテンツ×ビジネスの2分野に該当する。AIは関与していない。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jZXpEYXB1MUM1VDk0REJjeDF3amw2S085Ti1XSEdnUnI0UUtOa3IzTmJLdFVOSW03UG1rTDlIWXpuTGVjNVNndGUxNTRHRFNBUlFmTXlOOVAxZHFDSUFUU1hWTmg5R1lhMmZ3?oc=5",
@@ -1271,7 +1160,8 @@
   "confidence": "高",
   "reason": "アニメ映画『ちいかわ 人魚の島のひみつ』の新規興行収入実績（192億円・1315万人動員）が主題であり、コンテンツとビジネス（興行数字）の両分野に該当。非アニメでない著名IP作品の興行成績数字は必ず対象。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVBJcm51STI5QWFYNVAwWmNQNlRvX0wteEFqcnktdmVCS0Z6bk5jU2FXMm1rU2s3LS1FdWE1MlVkRmxzakJsTFZVYnNzdl9nUEpzMFBrcklZc2FBWDBJY0xpRUZqbUNobWRWcEJpalZrcGpvTGFwYWJnc0xfNlJ6UFpXQXJhS1Z5dkZHd2Z4ZEtJazZXZ2ZMSFFyakRKbWw0REhwdGZzbk9LZE94OWwtOGZwQlNCeVdISVA4a2xRS3NDRTlr?oc=5",
@@ -1291,7 +1181,8 @@
   "confidence": "高",
   "reason": "実写映画『Street Fighter』の興行成績（Box office）とデジタル配信の展開が主題であり、映像コンテンツの興行ビジネス動向を扱う記事のため対象。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YdnctUmw4azktLTFodFRNSER4WGcyd1UxQ1RBb2Nkb3BUVUU4UUZaUUdaZk5MRWlyM0FqMHg2VUVrVk83Rl9fOWlseFRnam1fUUQwTnpQNS1IYnNTVUZ4SlhTakZTV2VYdHU1Tkk1azlYMlRYZ3p3?oc=5",
@@ -1312,7 +1203,8 @@
   "confidence": "高",
   "reason": "KLabがAI生成アニメ事業に参入する発表であり、コンテンツ（アニメーション）、AI（生成AI技術）、ビジネス（市場規模予測・新規事業参入）の3分野が揃う最優先案件。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5acnYwTDBBTktJSG1HbVBBdFZFczJ2RWZMZWhPNUdCMUsyUzRHWnVocEMyMjV2RlBiT18wdV9qVHZ0Q3FJRTlHbElNQ01KMVpyVEd5Vy1sd2RrMlFyZFMzcjdMTlg?oc=5",
@@ -1332,7 +1224,8 @@
   "confidence": "中",
   "reason": "ペルソナはゲームIPであり、アトラスのビジネス動向（業界での立ち位置復帰）が主題だが、本文の具体的な数字・経営データ・取引情報が不明で、インタビュー内容がメタ情報（制作姿勢・作品評）中心か経営的な実質的洞察か判定できないためグレー。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/261130d",
@@ -1352,7 +1245,8 @@
   "confidence": "高",
   "reason": "ゲームIPが主題で、発売2日での1035件のレビュー数・「圧倒的に好評」の評価・ウィッシュリスト27万5000件・販売価格・セール情報といった具体的なビジネス/市場データが記事の中心。新作ゲームの販売成績報道であり対象。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/261130c",
@@ -1372,7 +1266,8 @@
   "confidence": "高",
   "reason": "ゲームIP『GTA6』のサウンドトラックが音楽チャートで達成した史上初の記録（販売枚数・ストリーミング数の具体的数字を含む）という、ゲーム業界とエンタメ音楽ビジネスの交差点における実績値ニュースであり、コンテンツ×ビジネスの主題が明確であるため。",
   "ts": 1796029238.76527,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://forbesjapan.com/articles/detail/109069",
@@ -1392,6 +1287,350 @@
   "confidence": "中",
   "reason": "Kindle+はコミック・電子書籍など漫画を含むコンテンツ配信サービスであり、キャンペーン価格99円および月額980円の料金施策がビジネスに該当するため、コンテンツ×ビジネスの組み合わせで対象。ただし記事はサービス告知・プロモーション中心で分析が薄いため信頼度は中程度。",
   "ts": 1796029238.76527,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://variety.com/2026/digital/news/apple-podcasts-most-popular-chart-2026-1236960868/",
+  "title": "Apple Reveals Top Podcasts of 2026",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Mon, 30 Nov 2026 16:00:00 +0000",
+  "published_ts": 1796054400,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "Apple Podcastsの年間ランキング発表は配信プラットフォームの数字・戦略発表であり「コンテンツ+ビジネス」に該当するが、記事はランキング一覧の紹介が中心で、プラットフォーム戦略（Replay機能の導入など）の分析が薄く、アニメ・漫画・ゲーム等のコア領域IPが主題ではなく、判定が境界線上にある。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/11/netflix-tax-bbc-dg-says-most-not-impacted-matt-brittin-1237235301/",
+  "title": "BBC Boss Says “Most People” Won’t Be Impacted By Controversial “Netflix Tax”",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Mon, 30 Nov 2026 16:26:53 +0000",
+  "published_ts": 1796056013,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "BBC資金調達政策（Netflix Taxの導入検討）はイギリスの放送・映像産業全体の構造に影響する大型ニュースであり、BBCの経営戦略と予算削減計画も主題。映像コンテンツ業界の政策・市場ニュースとしてビジネスに該当。AIは記事に含まれない。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
+  "title": "‘The Summer I Turned Pretty: The Movie’ Lands Late June 2027 Theatrical Release",
+  "source": "Deadline(Box Office)",
+  "sources": [
+   "Deadline(Box Office)"
+  ],
+  "published": "Mon, 30 Nov 2026 14:00:00 +0000",
+  "published_ts": 1796047200,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Prime Video配信シリーズの劇場版化を巡る公開日決定が主題で、コンテンツ（YA映画化）とビジネス（2027年6月30日の劇場公開スケジュール、興行戦略）の両分野を含むため対象。ただしAIは関わらないため3分野ではない。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://www.cartoonbrew.com/box-office-report/hexed-flops-box-office-opening-weekend-269820.html",
+  "title": "‘Hexed’ Extends Disney’s Original Animation Curse With $32 Million Thanksgiving Debut",
+  "source": "Cartoon Brew",
+  "sources": [
+   "Cartoon Brew"
+  ],
+  "published": "Mon, 30 Nov 2026 14:15:09 +0000",
+  "published_ts": 1796048109,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ディズニー・アニメーション新作『Hexed』の北米感謝祭での興行成績（3日間2000万ドル、5日間3200万ドル、製作費2億ドル超）が主題であり、アニメーション映画のBox office数字は実写でも対象とする基準に該当するため、コンテンツ×ビジネスで対象。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9na3VjSlVaT0FKZlF3alZsWk9fRzZqeWV1SGs5NFZqcml1Ym1FSjNJSlhWSG5keFh0Q2JINjl6SDRIYnU5N0hBSGhBUWhrRnNiQUtKa3dKa0tjY19HX3BOV3J0bWdzbk96U0E?oc=5",
+  "title": "DeNA、ヘルスケア子会社データホライゾンを手放しスポーツ・エンタメ強化 Nagisa買収と米国AIファンド設立で「事業創造エコシステム」加速 - Media Innovation",
+  "source": "Googleニュース: AI エンタメ 投資 OR 資金調達",
+  "sources": [
+   "Googleニュース: AI エンタメ 投資 OR 資金調達"
+  ],
+  "published": "Mon, 30 Nov 2026 08:15:02 GMT",
+  "published_ts": 1796026502,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "DeNAがエンタメ事業を強化する目的でNagisa買収と米国AIファンド設立を発表しており、コンテンツ・AI・ビジネスの3分野が揃う。M&A・出資・経営戦略が主題であり、スポーツ・エンタメ領域への投資と生成AI関連ファンド設立という明確な事業展開が対象となる。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://www.cartoonbrew.com/events/european-animation-execs-theaters-youtube-269814.html",
+  "title": "European Animation Execs On What Theaters Can Still Do for Animation That YouTube Can’t",
+  "source": "Cartoon Brew",
+  "sources": [
+   "Cartoon Brew"
+  ],
+  "published": "Mon, 30 Nov 2026 13:13:32 +0000",
+  "published_ts": 1796044412,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "欧州の放送局・制作会社幹部が、変化する市場環境でのアニメーション事業戦略（映画・デジタル・ライブ体験の融合、IP戦略、パートナーシップ）を詳しく論じており、アニメーション産業のビジネス戦略と経営判断が主題であり、コンテンツ×ビジネスの深掘り記事として対象。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://animeanime.jp/article/2026/11/30/105233.html",
+  "title": "Netflixで「ヱヴァンゲリヲン新劇場版」シリーズ全4作品が12月18日より世界配信決定！ TVシリーズと劇場版の全アニメ作品が集結",
+  "source": "アニメ！アニメ！",
+  "sources": [
+   "アニメ！アニメ！"
+  ],
+  "published": "2026-11-30T11:00:04Z",
+  "published_ts": 1796036404,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメの代表的IPであるエヴァンゲリオンが大手配信プラットフォーム（Netflix）での配信決定という配信ビジネスの取引が主題であり、コンテンツ×ビジネスの2分野が揃っている。AIは関係していない。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aNjdhc0tWclEtVHdqWXZWVnB6NEozdmVMWDJDRU5kMXc0QkZYc2lUa1BLWjctYzl1X1NWc1NZRVVWSUc5dWhCd0JRVVhpeXpLQ0E5LWJ0X21uSnpmb2VycmRB?oc=5",
+  "title": "『ゴジラ-0.0』59億円突破！ 北米での外国語実写映画の興収歴代2位に - アニメ！アニメ！",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Mon, 30 Nov 2026 09:45:03 GMT",
+  "published_ts": 1796031903,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゴジラ（映画IP）の北米興行収入59億円という新規の数字ニュースであり、コンテンツ×ビジネス（興行成績）が主題であるため対象。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRHBWQmtVcElIdXpMN3g3UjBIcWwybHg1UHpTMjBPeVpHZDU0MGlLS1ZMang5cmVpX1NjVWdxVTRNcTRIaFBpci1YM21BcGVIN3BFbVh2dDBkTzJVUUstcXpMb2Rxdk5wZHVDMFpiY2NWZ2RBU0lsTjZzdHRTQzJ4eTQ0dzFtUm1mVno0?oc=5",
+  "title": "映画やアニメの国際共同製作ですべきことは？ 日本式「空気を読む」はダメ - 日経クロストレンド",
+  "source": "Googleニュース(nikkei.com)",
+  "sources": [
+   "Googleニュース(nikkei.com)"
+  ],
+  "published": "Mon, 30 Nov 2026 15:00:00 GMT",
+  "published_ts": 1796050800,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "映画・アニメの国際共同製作という制作ビジネスの実務的課題・戦略を扱う解説記事であり、コンテンツ制作のビジネス面における分析・考察が主題。ただし数字や具体的な取引の有無が不明なため信頼度は中。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/",
+  "title": "David Fincher Made Digital Double of Brad Pitt to Add to ‘Cliff Booth’ Scene, Used AI to Adjust Wigs and Eye Lines: ‘I’m Fixing Things You May Never Be Aware Of’",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Mon, 30 Nov 2026 15:53:04 +0000",
+  "published_ts": 1796053984,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Netflix映画でのAI活用（デジタル・ダブル、自動リップシンク、顔補正）が主題。映像制作におけるAI技術の実装事例に関する監督の詳細インタビューであり、映像業界のAI動向として対象。ビジネスの数字や取引は主題でなく、AI技術の具体的な応用と考察が中心のため深掘り。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/11/apple-cnn-ai-partnership-1237235295/",
+  "title": "Apple Announces Agreements With CNN, BBC, AP And Other News Publishers For Use Of Content In Siri AI",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Mon, 30 Nov 2026 15:48:09 +0000",
+  "published_ts": 1796053689,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Appleが複数のニュース出版社と契約を締結し、SiriAIの学習・回答生成にニュースコンテンツを利用する取り組みであり、コンテンツ（ニュース記事）×AI（生成AI・学習）×ビジネス（コンテンツライセンス契約）の3分野すべてが主題として揃う最優先案件である。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSE5nMzhzLVFLTldXTndIQlhxWW5TV2hFcnVqaHB5TWdDUy1OV0NxTTlPQzh4S0V3MUU1NjYwamtwcGhJckZMUktwZllxYy1Wb3IzSjQ5ZnFVallNM0hBZWhla0ZvMjM3bUw3SE85cHJGbmpYT0NOdUVxaVhjejFfa1dzUlI2SVQ2YnVn?oc=5",
+  "title": "長編アニメ『我々は宇宙人』異例のヒット 映画産業の変革に挑む起業家 - 日経クロストレンド",
+  "source": "Googleニュース(nikkei.com)",
+  "sources": [
+   "Googleニュース(nikkei.com)"
+  ],
+  "published": "Mon, 30 Nov 2026 15:01:00 GMT",
+  "published_ts": 1796050860,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "アニメ作品の興行成績（ヒット）が主題で、映画産業の変革という経営的側面も触れられているため、コンテンツ×ビジネスの2分野に該当。ただし本文の詳細が示されていないため、AIの関与、具体的な数字、経営戦略の深さなどが不明確。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/digital/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843/",
+  "title": "Apple Strikes Deals With News Outlets to Power Siri AI, Including CNN, Condé Nast and LA Times",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Mon, 30 Nov 2026 14:54:30 +0000",
+  "published_ts": 1796050470,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Appleが複数のニュースメディアとAI駆動型Siri向けコンテンツライセンス契約を締結したことを報じており、コンテンツ（ジャーナリズム/メディア）、AI（Siri AI）、ビジネス（ライセンス契約・パートナーシップ）の3分野が揃っている。映像業界のAI活用戦略として該当。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/global/sica-abidjan-2026-five-takeaways-african-film-tv-1236960795/",
+  "title": "Five Takeaways From SICA Abidjan as Ivory Coast Ramps Up Investment in Film and TV",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Mon, 30 Nov 2026 14:26:24 +0000",
+  "published_ts": 1796048784,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アイボリーコースト政府が映像・テレビ産業に2070万ドルの融資を確約し、SICAというアフリカパン地域の映像市場を通じて、融資制度・パートナーシップ・人材育成など業界インフラを構築する経営戦略と投資実績が主題であり、コンテンツ（映画・テレビ・アニメーション制作）とビジネス（融資額、金融メカニズム、政府政策）の両分野を満たす。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/",
+  "title": "‘The Summer I Turned Pretty: The Movie’ to Release in Theaters in Summer 2027",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Mon, 30 Nov 2026 14:00:00 +0000",
+  "published_ts": 1796047200,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "人気TVシリーズの劇場版映画化が決定し、2027年6月30日の公開日、配信企業Amazon MGMによる劇場独占公開戦略、シーズン3の70百万視聴者などの数字が主題であり、コンテンツ（ドラマシリーズの映画化）とビジネス（映画公開戦略・配信実績数字）を含む。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://animeanime.jp/article/2026/11/30/105228.html",
+  "title": "『ゴジラ-0.0』59億円突破！ 北米での外国語実写映画の興収歴代2位に",
+  "source": "アニメ！アニメ！",
+  "sources": [
+   "アニメ！アニメ！"
+  ],
+  "published": "2026-11-30T09:45:03Z",
+  "published_ts": 1796031903,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "実写日本映画『ゴジラ-0.0』の国内興収59億円突破、北米興収5,760万ドルなど新たに判明した興行成績の数字が主題であり、コンテンツ×ビジネスの2分野に該当する。非アニメだが興行成績の数字ニュースは対象。",
+  "ts": 1796058047.784286,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHVvRzBsRVVhc3FhZG1sNERLakc2X1VXT3lYWGFfQlRIOTBWQVpKXzRkcGE3MjFiRHNBTmp1WVBjODdjOVNxS09QdHR1REM4Qmp3RTUxd0x4anByMnNhRnFJRGdNNGdQZEJvNDFOUHd3WDNkQ1NMcWZOUDFfX3NiejBn?oc=5",
+  "title": "過去10年間で、ベトナムのアニメーション映画の興行収入は300億ベトナムドン未満にとどまっている。 - Vietnam.vn",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Sun, 29 Nov 2026 15:35:05 GMT",
+  "published_ts": 1795966505,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメーション映画（コンテンツ）の興行収入データ（ビジネス）が主題であり、過去10年の市場規模を新たに報じた数字ニュースのため対象。",
+  "ts": 1796058047.784286,
   "is_new": true
  }
 ]
