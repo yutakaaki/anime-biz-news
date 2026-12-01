@@ -1,112 +1,5 @@
 [
  {
-  "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
-  "title": "‘Sunrise On The Reaping’ Heats Up $83M+ 5-Day; ‘Hexed’ Cursed With $32M As Thanksgiving Stretch Box Office Sees $220M+ – Update",
-  "source": "Deadline(Box Office)",
-  "sources": [
-   "Deadline(Box Office)",
-   "Forbes(Hollywood)",
-   "Deadline"
-  ],
-  "published": "Sun, 29 Nov 2026 16:00:00 +0000",
-  "published_ts": 1795968000,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "『The Hunger Games: Sunrise on the Reaping』の火曜日興行成績$15.98M（Lionsgate史上最高記録）とシリーズ記録、感謝祭期間の予測興収など、劇場映画の実績数字が主題。複数作品の興行成績比較も含まれており、映像コンテンツの興行ビジネス動向を報告する速報記事である。",
-  "ts": 1795626055.7008798,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/",
-  "title": "Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Feasts on $84 Million, ‘Focker In-Law’ Launches to $40 Million, ‘Hexed’ Struggles With $32 Million Holiday Debut",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Sun, 29 Nov 2026 16:14:14 +0000",
-  "published_ts": 1795968854,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "感謝祭週末の北米興行成績をめぐる速報記事であり、『ハンガー・ゲーム』『Focker In-Law』『Hexed』の実績数字（Box office）が主題。非アニメでも興行成績の数字ニュースはコンテンツ×ビジネスとして対象。",
-  "ts": 1795971657.966997,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.forbes.com/sites/erikkain/2026/11/29/super-mario-galaxy-movie-netflix-release-date-time-streaming/",
-  "title": "‘The Super Mario Galaxy Movie’ Is Coming To Netflix — Here’s When You Can Watch",
-  "source": "Forbes(Hollywood)",
-  "sources": [
-   "Forbes(Hollywood)"
-  ],
-  "published": "Sun, 29 Nov 2026 11:21:02 -0500",
-  "published_ts": 1795969262,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "スーパーマリオギャラクシー映画（ゲームIP由来の映像コンテンツ）のNetflix配信日決定は、配信プラットフォームへの配信権契約・配信ビジネスの実績に該当するため、コンテンツ×ビジネスの対象。",
-  "ts": 1795971657.966997,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.animenewsnetwork.com/news/2026-11-29/japan-video-game-rankings-november-16-22/.244293",
-  "title": "Japan's Video Game Rankings, November 16-22",
-  "source": "Anime News Network",
-  "sources": [
-   "Anime News Network"
-  ],
-  "published": "Sun, 29 Nov 2026 11:15:00 -0500",
-  "published_ts": 1795968900,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ゲームIPの国内週間売上/ランキング数字が主題であり、コンテンツ×ビジネスの2分野に該当するため。",
-  "ts": 1795971657.966997,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTERvM0dqV0xCVzUzYm0wTk5nR0tvMDdPN2IxMWF6X0J6TU5zOWllaENLRkVjRE5JckFBUVFRMU9aN3dYMWVKMjBpajY5NGRDcWdYckFoNjhsakRxR2UtTjV1QnQ4bFJ0Q2wzODlVT2QzZUtWRERxWVhsNHhuNDJHNHJyZFVfc2pIU3Bz?oc=5",
-  "title": "コンテンツマーケットTIFFCOMで見えた 日本IPのグローバル成功例とAI利用トレンド - 日経クロストレンド",
-  "source": "Googleニュース(nikkei.com)",
-  "sources": [
-   "Googleニュース(nikkei.com)"
-  ],
-  "published": "Sun, 29 Nov 2026 15:00:00 GMT",
-  "published_ts": 1795964400,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "TIFFCOMはコンテンツマーケット（映像・IPビジネスの展示会）であり、日本IPのグローバル展開と市場トレンドを分析した記事。コンテンツ＋ビジネスの組み合わせだが、AIの実質的な主題が記事本文では明確でないため、AI含有は確認不十分。見出しにAIトレンドを謳っているため対象だが、実際の本文内容によっては調整の余地がある。",
-  "ts": 1795971657.966997,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://variety.com/2026/film/box-office/china-box-office-hexed-clayface-1236960644/",
   "title": "China Box Office: Disney’s ‘Hexed’ Conjures Top Spot Ahead of DC’s ‘Clayface’",
   "source": "Variety",
@@ -1106,7 +999,8 @@
   "title": "David Fincher Made Digital Double of Brad Pitt to Add to ‘Cliff Booth’ Scene, Used AI to Adjust Wigs and Eye Lines: ‘I’m Fixing Things You May Never Be Aware Of’",
   "source": "Variety",
   "sources": [
-   "Variety"
+   "Variety",
+   "Googleニュース(hollywoodreporter.com)"
   ],
   "published": "Mon, 30 Nov 2026 15:53:04 +0000",
   "published_ts": 1796053984,
@@ -1246,27 +1140,6 @@
   "label": "対象",
   "confidence": "高",
   "reason": "実写日本映画『ゴジラ-0.0』の国内興収59億円突破、北米興収5,760万ドルなど新たに判明した興行成績の数字が主題であり、コンテンツ×ビジネスの2分野に該当する。非アニメだが興行成績の数字ニュースは対象。",
-  "ts": 1796058047.784286,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHVvRzBsRVVhc3FhZG1sNERLakc2X1VXT3lYWGFfQlRIOTBWQVpKXzRkcGE3MjFiRHNBTmp1WVBjODdjOVNxS09QdHR1REM4Qmp3RTUxd0x4anByMnNhRnFJRGdNNGdQZEJvNDFOUHd3WDNkQ1NMcWZOUDFfX3NiejBn?oc=5",
-  "title": "過去10年間で、ベトナムのアニメーション映画の興行収入は300億ベトナムドン未満にとどまっている。 - Vietnam.vn",
-  "source": "Googleニュース: アニメ 興行収入",
-  "sources": [
-   "Googleニュース: アニメ 興行収入"
-  ],
-  "published": "Sun, 29 Nov 2026 15:35:05 GMT",
-  "published_ts": 1795966505,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメーション映画（コンテンツ）の興行収入データ（ビジネス）が主題であり、過去10年の市場規模を新たに報じた数字ニュースのため対象。",
   "ts": 1796058047.784286,
   "is_new": false,
   "updated": false
@@ -1607,7 +1480,8 @@
   "confidence": "中",
   "reason": "アニメキャラクターの髪型編集というAI技術開発がコンテンツとAIの両面で関連するが、実際の商用化・ビジネス展開・研究機関からの実装の見通しが記事から不明であり、基礎研究の発表段階と推察されるため、取りこぼしを避けグレーとした。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/megan-g-wells-finance-strategy-veterans-launch-unbranded-1237235264/",
@@ -1627,7 +1501,8 @@
   "confidence": "中",
   "reason": "映像/IP制作スタジオの立ち上げ発表で、ブランド資金調達とAI財務ツール「The Underwrite」の活用が特徴だが、記事の主題が企業立ち上げ・資金調達スキームの紹介であり、AI技術そのものよりも経営/ビジネスモデルが中心。コンテンツ（IP制作）＋ビジネス（新社立ち上げ・ファイナンシング）で対象だが、AIは補助的な要素にとどまるため中程度の信頼度。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://0115765.com/archives/216088",
@@ -1647,7 +1522,8 @@
   "confidence": "中",
   "reason": "BS放送局の組織再編・チャンネル戦略の変更であり、アニメを含む番組供給体制の拡充が主題のため、コンテンツ配信事業のビジネス的再編と判断。ただし、経営戦略や数字の詳細が薄く、基本的な改称・体制移行の発表に留まるため信頼度は中程度。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16NmNDNWVrWVIycDllTUFBb2ZxYzNIM1JGbS1wa2lNUXZsOTJoQWlHM2MyYTdJdkR5a1ZwNzJFelBhVUJQV0RCd29xQnJGMUw4cnRVdFpGRGY5cGJpWVVSY1lfaWdqLW9GbzJISkYzZkNiSEVO0gF0QVVfeXFMTXo2Y0M1ZWtZUjJwOWVNQUFvZnFjM0gzUkZtLXBraU1Rdmw5MmhBaUczYzJhN0l2RHlrVnA3MkV6UGFVQlBXREJ3b3FCckYxTDhydFV0WkZEZjlwYmlZVVJjWV9pZ2otb0ZvMkhKRjNmQ2JIRU4?oc=5",
@@ -1668,7 +1544,8 @@
   "confidence": "高",
   "reason": "Onoma AIが生成AIでwebtoon（ウェブトゥーン＝コア領域の漫画）とアニメーション制作を加速させるというニュースで、コンテンツ（webtoon・アニメ）、AI（生成AI技術の活用）、ビジネス（制作効率化＝コスト削減・生産能力向上）の3分野が揃う最優先案件である。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/",
@@ -1688,7 +1565,8 @@
   "confidence": "中",
   "reason": "配信企業Netflixが実写映画の著作権侵害と文化遺産利用をめぐる訴訟で罰金を命じられた大型判決であり、コンテンツ（映画配信）とビジネス（罰金・法的紛争）が主題だが、AIは関わらず、非アニメ映像であるため「業界全体を揺るがす大型ニュース」かどうかの判断が必要。メジャー配信企業と国家文化機関の係争は業界に影響を与える可能性があるため対象とした。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/us-studios-address-bbc-netflix-tax-plans-1237236746/",
@@ -1708,7 +1586,8 @@
   "confidence": "高",
   "reason": "英国政府によるNetflixなど配信サービスへの受信料拡大案に関する業界ロビー活動・政策対応の記事。配信プラットフォームと映像産業の規制・ビジネスモデルに関わる構造的ニュースであり、映像コンテンツ業界全体に波及する重要な政策議論が主題であるため、コンテンツ×ビジネスに該当する。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrdm53azdyRExUaXJTeDY2STBtNDlIaVRMS2ZQR3JEUWd1a3VCaU04aDA1SzJESUtjMk83SklWcVhLX1dEbHZxWUxfT0JpYkxXa2V4bWs1Z213cXFlQ2lXSzJ5RGxuQ3pDUEFOQVZzbE5xeFk?oc=5",
@@ -1728,7 +1607,8 @@
   "confidence": "高",
   "reason": "週末のアニメ映画興行ランキングという新規の興行成績数字を報道しており、アニメコンテンツ（複数作品の興行実績）とビジネス（Box office成績）が主題であるため対象。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
@@ -1749,7 +1629,8 @@
   "confidence": "高",
   "reason": "AI映像制作プラットフォームがマイクロドラマ向けに脚本ツールをベータ版で展開開始し、既に商用利用が進行中という、映像制作業界のAIビジネスの実装例。コンテンツ（映像制作・マイクロドラマ）とAI技術（脚本支援・生成AI）とビジネス（プラットフォーム展開・商用利用・製作委託）が揃った最優先ニュース。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/global/cannes-marche-du-film-launch-creator-economy-forum-may-2027-1236961696/",
@@ -1769,7 +1650,8 @@
   "confidence": "高",
   "reason": "映画祭（Cannes Marché du Film）がクリエイター経済と映像制作の交点をテーマにした新フォーラムを立ち上げるビジネスニュース。デジタルクリエイターから長編・劇場作品への投資と流通構造の変化を扱い、コンテンツ産業の市場戦略が主題。AIセッションへの言及もあるが主題ではないため themes には含めない。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/tilly-norwood-firm-particle-6-hires-teletubbies-star-1237236760/",
@@ -1790,7 +1672,8 @@
   "confidence": "高",
   "reason": "AI企業Particle 6が人材採用（キャラクター開発責任者ら）を発表し、AI俳優Tilly Norwoodの開発と映像制作事業の拡大を進めている。コンテンツ（AI人物/キャラクター、映像制作）×AI（生成AIキャラクターの開発）×ビジネス（企業人事・チーム拡大・事業展開）が揃う最優先案件。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/samsung-tv-plus-names-emea-chief-1237235284/",
@@ -1810,7 +1693,8 @@
   "confidence": "高",
   "reason": "Samsung TV Plusの配信プラットフォーム人事異動に関する記事だが、FAST（無料広告支援型）ストリーミング事業の経営・戦略、地域責任者交代に伴う事業展開の実績（チャンネル数の拡大、スタジオ大手との取引確保など）が主題であり、コンテンツ配信と経営ビジネスの両面が明確に該当する。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/rickellis/2026/11/30/how-simple-alien-is-turning-tv-audiences-into-superfans/",
@@ -1830,7 +1714,8 @@
   "confidence": "中",
   "reason": "テレビ業界のコンテンツ配信・視聴者コミュニティ戦略に関するビジネスインタビューだが、AIが記事の中心に無く、また具体的な企業M&A・興行数字・市場規模などの実績値が明示されていないため判定が曖昧。ただし映像産業のデジタル転換・視聴者エコノミーは業界構造に関わる可能性があり、確認が必要。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FNVM0MmJ5a2tKU2NycHBBRXlnUmZELWpJdmNnQ3VXS09CbDlCbGk1WTBrUWEyNlhvYThfTXVBSmZXUGdNOFljMg?oc=5",
@@ -1850,7 +1735,8 @@
   "confidence": "中",
   "reason": "実写映画『ロード・オブ・ザ・リング』新作をめぐるAI生成偽画像の問題で、AIが記事の中心だが、ビジネス的な数字・契約・経営判断や、映像産業への構造的影響が主題とは明確でなく、主にAI詐欺への注意喚起または俳優コメントの報道に見える。3分野揃わず、2分野（コンテンツ+AI）だが、AIの側面が「注意喚起」レベルか「業界への実質的影響」かが判然としないため中程度の確実性。",
   "ts": 1796126446.778683,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11SW81ZW5FYTR1X0d2ak56T1lkU05rRDlYNGlZazVZRVBlRGdwbFNOcS1EMkpkekJFODh3UlpuY1NlTUVoOVZkTS1reE9iN2U1UzU5clBwSTFRRnBWei1GQWhEWnR2MHFqR1dMTQ?oc=5",
@@ -1870,6 +1756,227 @@
   "confidence": "高",
   "reason": "アニメキャラクター（コアなコンテンツ領域）の編集に特化した生成AI技術の開発という、コンテンツとAIが主題であり、ビジネス的な数字や取引は本文に見当たらないため、コンテンツ+AIでの対象判定。",
   "ts": 1796126446.778683,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://www.cartoonbrew.com/newsletter/ray-gunn-q-clements-disney-memoirs-a-hexed-debut-269908.html",
+  "title": "‘Ray Gunn’ Q&A Clements’ Disney Memoirs; A ‘Hexed’ Debut",
+  "source": "Cartoon Brew",
+  "sources": [
+   "Cartoon Brew"
+  ],
+  "published": "Tue, 01 Dec 2026 16:08:31 +0000",
+  "published_ts": 1796141311,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ディズニーアニメ『Hexed』の初週末興行収入（3200万ドル）という新規の数字報道が含まれており、アニメ・映画制作（コンテンツ）と興行ビジネス（ビジネス）が主題の複合記事であるため。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/hbo-max-bosses-first-nordic-series-the-pitt-skydance-1237237050/",
+  "title": "HBO Max Set To Imminently Unveil First Nordic Scripted Show In Years",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 01 Dec 2026 16:34:12 +0000",
+  "published_ts": 1796142852,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "HBO MaxがSkydance統合後にノルディック地域で初のスクリプト・オリジナル作品をグリーンライトする経営戦略を発表しており、配信プラットフォームの地域別コンテンツ投資・戦略転換がビジネスの主題であるため。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/tv/global/jack-lowden-mr-darcy-pride-prejudice-colin-firth-advice-1236960363/",
+  "title": "Jack Lowden on Playing ‘Sex Symbol’ Mr. Darcy in Netflix’s ‘Pride and Prejudice’ and the Email Colin Firth and Matthew Macfadyen Sent Him: They’re ‘Very Supportive’",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 01 Dec 2026 16:15:00 +0000",
+  "published_ts": 1796141700,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "その他",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Netflixの『Pride and Prejudice』実写シリーズの配信プレミアを控え、主演俳優Jack Lowdenへのインタビュー記事。実写映像作品だが、大型配信プラットフォーム（Netflix）による新作ドラマの配信開始に関わる主題歌優俳優の準備状況を扱っており、映像産業のコンテンツビジネスに該当するが、興行数字やAIの実質的関与がなく、記事主体が俳優インタビューであるため中程度の対象性。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUkFYTkVvZHBTOUhmc3N3MEJBci1GUXBwbk5ZSENfWTRreE9lc0JweDE0d3NlRUFReWNhdV9NSlh6c2U5Wm90SlVQMG5rdHR6YlZQQ1NXTDJseVdjWXY0U0pndDA0c0hBTXdQczJGLXpWZDhTdWgxWHBLaEFVMXVkem01TGFsdjFmMHpIcVdkYTVVdWgtaGlmMjNsQ3FYOTM1YjQtOUNTanhUYTl6T0h2Q2ZKbFVMUQ?oc=5",
+  "title": "Netflix Hires De Luca and Abdy to Form New Film Production Label - Bloomberg.com",
+  "source": "Googleニュース(bloomberg.com)",
+  "sources": [
+   "Googleニュース(bloomberg.com)"
+  ],
+  "published": "Mon, 30 Nov 2026 21:07:20 GMT",
+  "published_ts": 1796072840,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Netflixが映画製作レーベルを新設し経営人材を雇用する経営/ビジネス展開であり、映像コンテンツ産業における重要な戦略転換のため、コンテンツ×ビジネスで対象。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/wesley-wang-republic-film-violet-and-marlowe-franchise-1237235681/",
+  "title": "Wesley Wang, Republic Film Team To Expand ‘Violet And Marlowe’ Franchise With Fan Investment Campaign",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 01 Dec 2026 16:30:00 +0000",
+  "published_ts": 1796142600,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "インディ・アニメーション作品『Violet and Marlowe』がファン投資キャンペーンで資金調達を実施し、シリーズ・劇場化・商品化・ゲーム化を展開する動きを報道。クリエイター主導のIPビジネスモデルと具体的な資金目標（50万ドル）・商品化契約が主題であり、コンテンツ×ビジネスが明確に該当する。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/news/women-directors-hollywood-report-1236961955/",
+  "title": "Women Remain Significantly Underrepresented in Big-Budget Movies, WIF Report Finds",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 01 Dec 2026 16:00:00 +0000",
+  "published_ts": 1796140800,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "映画・テレビ業界における女性・有色人種の雇用・キャリア機会の実態調査報告であり、コンテンツ産業の構造的な多様性問題をビジネス・統計データで分析した記事。業界全体の経営・人事戦略に関わる動きだが、AI要素はない。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/michelangelo-david-ryan-reynolds-6-underground-1237236952/",
+  "title": "No Little Jokes About Michelangelo’s David: Italian Court Fines Netflix, Italian Producers Of Ryan Reynolds’ ‘6 Underground’ For Mocking Manhood",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 01 Dec 2026 15:59:25 +0000",
+  "published_ts": 1796140765,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "実写映画『6 Underground』に関する法的/金銭的な紛争（イタリア文化省がNetflixと製作会社に対し€420,000の損害賠償を命じた）が主題であり、コンテンツ（映画制作・配信）とビジネス（訴訟・損害賠償・契約侵害）の両分野に該当するため。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/music/features/raye-where-is-my-husband-beyonce-grammy-record-1236961527/",
+  "title": "Raye of Light: How the Surprise Smash ‘Where Is My Husband!’ Made Her a Worldwide Phenomenon Who Tied Beyoncé’s Grammy Record",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 01 Dec 2026 16:00:00 +0000",
+  "published_ts": 1796140800,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "音楽アーティスト・Rayeの楽曲「Where Is My Husband!」がストリーミング数十億再生達成、Grammy11ノミネートでビヨンセの女性アーティスト単年最多記録と同等という具体的な興行・受賞成績（ビジネス領域の数字）と、ヒット楽曲の成功要因・文化的影響を掘り下げたインタビュー記事であり、コンテンツ×ビジネスの対象に該当する。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGJaQzN1Yl9XeURmVXpTai1XYlE3Sl9IT0dNcjEzNy0yakVDMWkwX3RIZG1WSzRQbXdZY1RROElIS0s1NmRnanQxOWlFak9Ka1ZOWFRkNEZXR3hBa01IcUI2TXFYT1dtalljYnFkeTZIb3dDb1h1VFA0S2xTOVl2SHhzWUt4bE53WXRz?oc=5",
+  "title": "三菱UFJ銀行が動き出した理由 映画ファンドで変わるコンテンツ投資 - 日経クロストレンド",
+  "source": "Googleニュース(nikkei.com)",
+  "sources": [
+   "Googleニュース(nikkei.com)"
+  ],
+  "published": "Tue, 01 Dec 2026 15:00:00 GMT",
+  "published_ts": 1796137200,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "映画/コンテンツファンドという金融商品を通じた投資スキームの変化を論じており、映画産業のビジネス構造に関わる深掘り記事と判断。ただし本文が提供されていないため、AI絡みがあるか、具体的な数字や事例がどの程度含まれているかは確認不可であり、確度は中程度。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXR4NklLRWE0akdxSlQtZVNJOGtUQ1V3YjJzQng4aEJfZDZ1TlNxLVdvZVpoN0JXUjlKTjhCdHFjd0pRVTFTTDB1bUd0dVhVYndocUVlQWR2b3VkVkI2dzRUSGRIZEY1STZkbVM2TUlKOWQxZ3BzWklpZzloM0hMMnAwbFdKcm52QmVFVDdUUWs5anJzODlybDE4dnBDLTRYeGtjSmYwZnlhakNkamc1MU1RQQ?oc=5",
+  "title": "“It’s Become Such a Phenomenon”: Verve on the Short Story IP Boom and How It’s Changing Hollywood - The Hollywood Reporter",
+  "source": "Googleニュース(hollywoodreporter.com)",
+  "sources": [
+   "Googleニュース(hollywoodreporter.com)"
+  ],
+  "published": "Mon, 30 Nov 2026 19:07:59 GMT",
+  "published_ts": 1796065679,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "短編IP化とハリウッドへの影響をめぐる業界トレンド・戦略の分析記事であり、映像制作業界の構造変化（IP・ビジネス戦略）が主題。ただし実写ハリウッド中心で、アニメ・漫画への言及や大型M&Aなどの数字根拠が不明確なため信頼度は中程度。",
+  "ts": 1796144443.70276,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/netflix-larry-tanz-shared-viewing-experiences-1237236885/",
+  "title": "Netflix’s Larry Tanz Advocates For More Live Events & Sports: “Something Special About Experiencing The Same Thing At The Same Time”",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 01 Dec 2026 15:36:16 +0000",
+  "published_ts": 1796139376,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Netflixが映像コンテンツ配信事業を展開する中で、ライブイベント・スポーツ中継への戦略的な拡大（Tyson Fury vs Anthony Joshua、FIFA World Cup、ローカル制作シリーズ）について経営幹部が語った記事であり、コンテンツとビジネス戦略が主題である。AIは関わっていない。",
+  "ts": 1796144443.70276,
   "is_new": true
  }
 ]
