@@ -1,301 +1,5 @@
 [
  {
-  "url": "https://news.animenomics.com/p/netflix-woos-japan-with-anime-growth-promise",
-  "title": "Netflix woos Japan with anime growth promise",
-  "source": "Animenomics",
-  "sources": [
-   "Animenomics"
-  ],
-  "published": "Wed, 02 Dec 2026 13:02:30 GMT",
-  "published_ts": 1796216550,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "Netflixのアニメ事業戦略、配信収益シェア、日本政府との提携、アニメクリエイター向けの透明性要求、日本企業のアニメIPを活用した海外展開、複数の投資案件（AniplexのComisma投資、Ediaの制作委投資等）など、アニメコンテンツ×ビジネス（配信戦略・投資・海外市場展開）を主題とした多層的な報道であり、2つ以上の分野を満たす。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rWEk3ZXdzOUpzbnJBNXFmRzhUVEd2Ymt3emtXemxEOENtUk84MWVjMlNMNEdqU2JNYlBEaXFzXzY2bnk5X1hZdWU0THpIUQ?oc=5",
-  "title": "“撮ること”をAI映像制作にどう融合させるのか？ - VIDEO SALON",
-  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
-  "sources": [
-   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
-  ],
-  "published": "Wed, 02 Dec 2026 14:39:46 GMT",
-  "published_ts": 1796222386,
-  "themes": [
-   "コンテンツ",
-   "AI"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "AI映像制作技術について撮影技術との融合を掘り下げた分析記事で、映像業界のAI動向（制作工程への生成AI活用）を扱うため、コンテンツ×AIが成立し対象。ただしビジネス面（金額・契約・市場規模等）が本文で示されていないため themes はコンテンツ,AIの2分野。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.cartoonbrew.com/anime/netflix-anime-hub-top-10-chart-269930.html",
-  "title": "Netflix Gives Anime Its Own Hub And Monthly Top 10 Charts After Viewership Triples",
-  "source": "Cartoon Brew",
-  "sources": [
-   "Cartoon Brew"
-  ],
-  "published": "Wed, 02 Dec 2026 15:13:11 +0000",
-  "published_ts": 1796224391,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "Netflixがアニメ専用ハブを立ち上げ、視聴数が2019年から3倍に増加し、ほぼ半数の会員がアニメを視聴している等、配信プラットフォームのアニメビジネス戦略と実績（視聴数）が主題であり、コンテンツ×ビジネスに該当する。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.denfaminicogamer.jp/news/2612023d",
-  "title": "無料ゲーム投稿配信サイト「ふりーむ！」が、同サイトを引き継ぎたい企業の募集を開始。利用者の急増で現体制ではキャパ超えが続き、新しい運営体制が必要と感じたため",
-  "source": "電ファミニコゲーマー",
-  "sources": [
-   "電ファミニコゲーマー"
-  ],
-  "published": "Wed, 02 Dec 2026 14:33:38 +0000",
-  "published_ts": 1796222018,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ゲーム配信プラットフォーム（コアなコンテンツ領域）の運営権譲渡募集という経営/事業構造の変化であり、コンテンツ＋ビジネスの実質的な主題が揃っている。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LT1NObFZMMWhVbUFicC1OUDcxdGpkY1FHT0xnOHRWZk5sODRXX0w5SXhuQ1o2bnYzLXFYYl8ya1RRNERSYWlwRURQVQ?oc=5",
-  "title": "★AIで不可能を可能に★AI映像制作！①小峠は見た！恐竜の意外な真実とは？②まさのりは寝た！まさかの寝落ちの瞬間をAIで映像化 - TVer",
-  "source": "Googleニュース: AI 映像制作 OR アニメ制作",
-  "sources": [
-   "Googleニュース: AI 映像制作 OR アニメ制作"
-  ],
-  "published": "Wed, 02 Dec 2026 15:56:30 GMT",
-  "published_ts": 1796226990,
-  "themes": [
-   "コンテンツ",
-   "AI"
-  ],
-  "type": "その他",
-  "label": "グレー",
-  "confidence": "中",
-  "reason": "AI映像制作技術を題材としたTV番組のTVer配信であり、AIが記事の中心にあるが、番組内容は「見た」「寝た」というバラエティ企画であり、ビジネス的な実質（取引・投資・市場規模など）が明確でなく、AI技術の活用が主題か番組宣伝かの区別が曖昧なため。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/tv/news/the-body-renewed-season-2-netflix-1236963168/",
-  "title": "‘The Body’ Renewed for Season 2 at Netflix",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Wed, 02 Dec 2026 16:30:00 +0000",
-  "published_ts": 1796229000,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "Netflixでの実写ドラマの更新・シーズン2決定はメディア企業の配信戦略に関わるビジネスニュースであり、配信プラットフォームの作品投資判断を示す事実だが、AI要素がなく、また非アニメ映像の個別ビジネスのため確度は中程度です。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
-  "title": "‘The Body’ Renewed For Season 2 At Netflix",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Wed, 02 Dec 2026 16:30:00 +0000",
-  "published_ts": 1796229000,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "Netflixのドラマシリーズが配信プラットフォームで視聴数の実績を伴うシーズン2更新決定が主題であり、コンテンツ（配信映像作品）とビジネス（配信プラットフォームの更新決定・視聴実績データ）が該当する。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTUWx6V2pLb3A3eHpmU2FoWHFmV2FNSHk3YktycXYzc1g2ejV3aURGel9FSUp3NXFDQVByS2NJZnNlS3BTUXFCcVp3?oc=5",
-  "title": "「AIを使ったら“アニメ”じゃない？」アカデミー賞選考から外されたSF映画の制作陣が反論＆異議申し立て - BANGER!!!（バンガー!!!）映画評論・情報サイト",
-  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
-  "sources": [
-   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
-  ],
-  "published": "Wed, 02 Dec 2026 09:03:36 GMT",
-  "published_ts": 1796202216,
-  "themes": [
-   "コンテンツ",
-   "AI"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "AIを用いた映像制作がアカデミー賞の審査規定に与える影響・解釈をめぐる業界全体に関わる議論が主題であり、映像産業のAI規制・権利問題として重要なため対象。ただし記事がSF映画個別の異議申し立てレベルなのか、業界全体の構造的な議論を深掘りしているのか本文で確認必要で信頼度は中。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/r-canex-creations-support-77-festac-conspiracy-1237238271/",
-  "title": "Nigerian Thriller ‘77: The Festac Conspiracy’ Gets Release Boost As Canex Creations Pledges Support",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Wed, 02 Dec 2026 16:27:15 +0000",
-  "published_ts": 1796228835,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ナイジェリア映画『77: The Festac Conspiracy』の制作・配給をアフリカの投資会社CCIncが支援する資金調達・出資の取引が主題であり、映像コンテンツとビジネス（投資・契約）の2分野を満たすため対象。AIの要素は無い。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.cartoonbrew.com/anime/cartoon-business-french-producers-anime-269937.html",
-  "title": "From ‘Ghost Cat Anzu’ To ‘Dreamland,’ How French Producers Built A Business Around Anime",
-  "source": "Cartoon Brew",
-  "sources": [
-   "Cartoon Brew"
-  ],
-  "published": "Wed, 02 Dec 2026 14:04:55 +0000",
-  "published_ts": 1796220295,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "フランスのアニメプロデューサーが日本アニメ業界とのビジネス展開・共同制作戦略を詳述した記事であり、『Ghost Cat Anzu』などの国際共同制作の実例、資金調達・製作パイプラインの課題、市場戦略などビジネス面の深掘り解説を含むため。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/spirit-awards-nominations-2027-list-1237238317/",
-  "title": "Spirit Awards Nominations: ‘Club Kid’, ‘The Invite’, ‘Josephine’, ‘Queen At Sea’ & ‘Your Mother Your Mother Your Mother’ In Best Feature Race",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Wed, 02 Dec 2026 16:15:22 +0000",
-  "published_ts": 1796228122,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "映画賞のノミネーション発表という速報であり、各配給企業（A24、Amazon MGM Studios、Netflixなど）の受賞ノミネーション数が主題。興行成績（La Bola Negraの世界興行5100万ドル）にも触れており、映像産業のビジネス動向（配給企業の市場プレゼンス・ノミネーション獲得）が実質的に報じられているため対象。ただし非アニメ映像であり、AIは含まれないため themes はコンテンツ+ビジネスに限定。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.cartoonbrew.com/streaming/south-park-hbo-max-paramount-plus-269926.html",
-  "title": "‘South Park’ Returns To HBO Max With All 29 Seasons And The Specials That Sparked A $200 Million Lawsuit",
-  "source": "Cartoon Brew",
-  "sources": [
-   "Cartoon Brew"
-  ],
-  "published": "Wed, 02 Dec 2026 13:19:26 +0000",
-  "published_ts": 1796217566,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメシリーズ『South Park』の配信権をめぐる大型訴訟（2億ドル）とParamount-Warner統合による業界地図の変化が主題であり、コンテンツ×ビジネスの2分野が実質的に中心となっているため。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4UXBabUZOR2ZVV3ZlbVBaczQySTc1eVBYTDJRWVEyVTN5MWhIcTZsc2E3N0RFME16dnNlaFk4b1ZxVFhvMU1JdGhrQVRkd2xYQjhLb25zSnZPTDBWM1lPYkVCZndFeG8?oc=5",
-  "title": "実写×生成AIで、各地に残る実話を映画へ。1791プロジェクト第1弾『HARUJI』が12月1日にクラウドファンディングを開始 - 福島民報デジタル",
-  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
-  "sources": [
-   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
-  ],
-  "published": "Wed, 02 Dec 2026 08:49:20 GMT",
-  "published_ts": 1796201360,
-  "themes": [
-   "コンテンツ",
-   "AI",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映像制作に生成AIを活用し、クラウドファンディングで資金調達する事業として、コンテンツ×AI×ビジネス（資金調達）の3分野が揃っており、映像産業のAI活用事例として優先度の高い記事である。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rR3dtbWl4QjU5TXJtUlZUaEZfVmNlQkFuVmNRUkNnNC1EOXpBMU00dVhoQ1hkMWlHVmhGaVplWE5JOXh5Y05HVDd1SHFRWEQ1bEs2dkI4NlBQcW9feWxCZGNNTTdaei1UbFB4VmJoUGJoZw?oc=5",
-  "title": "セミナー・研修・教育を扱う法人向けに、キャラクターごと自社のものにできるAIアニメ動画制作を提供開始 - Infoseek",
-  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
-  "sources": [
-   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
-  ],
-  "published": "Wed, 02 Dec 2026 09:01:28 GMT",
-  "published_ts": 1796202088,
-  "themes": [
-   "コンテンツ",
-   "AI",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "AIを使ったアニメ動画制作サービスの提供開始（コンテンツ×AI×ビジネス）で、法人向けの新サービス発表が主題であり3分野すべてが揃っている。",
-  "ts": 1796230847.8140988,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/",
   "title": "‘Ramayana: Rise Of A Legend’ Soars Past $200M At Global Box Office, India’s Fourth-Highest Ever",
   "source": "Deadline(Box Office)",
@@ -695,8 +399,8 @@
   "confidence": "高",
   "reason": "実写映画制作におけるAIの活用（生成AIでの俳優パフォーマンス再現）が主題であり、映像産業のAI技術応用と商業化に関わる記事であるため、コンテンツ×AI×ビジネスの3分野が揃う。非アニメでも映像業界のAI動向は必ず対象とする。",
   "ts": 1796317253.3386629,
-  "is_new": true,
-  "updated": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/global/daniel-hendler-lux-pascal-federico-veiroj-infinity-hill-1236964394/",
@@ -865,7 +569,8 @@
   "confidence": "高",
   "reason": "アニメ制作向けソフトウェアスタートアップが資金調達（コンテンツ×ビジネス）し、AI技術を活用した制作ツールであることが予想されるため、3分野を満たす可能性が高い。アニメ業界への投資・技術導入は優先対象。",
   "ts": 1796360435.538582,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/news/house-hearing-hollywood-tax-credit-1236965259/",
@@ -885,7 +590,8 @@
   "confidence": "高",
   "reason": "ハリウッド映像産業への連邦税制優遇措置に関する政策ニュースで、コンテンツ（映画・TV・アニメ制作）とビジネス（税制・政策・制作コスト）が主題。業界全体を揺るがす大型の構造ニュースに該当。",
   "ts": 1796360435.538582,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.newsweekjapan.jp/articles/-/342174",
@@ -905,7 +611,8 @@
   "confidence": "高",
   "reason": "英政府による公共放送BBC財源制度の抜本見直しと、Netflix等配信サービス利用者への受信料拡大徴収の政策検討が主題。配信プラットフォームのビジネスモデルと公共放送の経営危機に関わる業界全体の構造的ニュースであり、政策・規制を軸とした考察記事。",
   "ts": 1796360435.538582,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/news/crouching-tiger-hidden-bankers-asean-incentives-lure-lenders-1236965225/",
@@ -925,7 +632,8 @@
   "confidence": "高",
   "reason": "東南アジアの映画制作インセンティブと融資制度の構築をめぐる、金融と映像産業の実務的な考察。ベテラン映画金融家が地域の制度整備と融資の仕組みを詳述しており、映像コンテンツ制作のビジネス・金融面が主題である。",
   "ts": 1796360435.538582,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xeTg2b0NSazdYVGdvNVg3YjBZd3BRTlkxSFQtRGNhLWEzbWhOOWJnYjdmZS1PcGowRnRKSjhOYlJJR2xsWVkxQjY0OHZ3cjJHalhVNGJyWE9yVVZLRVhsM0NxaHhPS3NHZGh2X0pNTVlTZ9IBd0FVX3lxTE1yN1JtNzJDODNwV3NWVWE3SF9iZUk0NFRreDdNVzkxUDRLNDY5bmNEdmdrdUNxUkZ4SUtkV1VLNWFkLTRVUGRsYllISWNYLU1BOXhFOUQyQWFXbFozMHVhSHRvc29CbzRHMkRrdi1QdFVUTVZCMTIw?oc=5",
@@ -946,7 +654,8 @@
   "confidence": "高",
   "reason": "ピクスタが生成AIを活用してショートアニメ配信サイトを立ち上げる事業展開であり、コンテンツ（アニメ配信）×AI（動画生成AI）×ビジネス（事業戦略・反撃）の3分野が揃う最優先案件。",
   "ts": 1796360435.538582,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/2612043a",
@@ -966,6 +675,167 @@
   "confidence": "高",
   "reason": "スーパー戦隊シリーズのキャラクターをテーマにしたポップアップストア開催の発表であり、オリジナルグッズ販売・イベント企画といった企業のビジネス展開（ライセンス商品化・小売事業）が主題。コンテンツ（特撮IP）とビジネス（企業のポップアップストア運営・グッズ販売戦略）が明確に該当する。",
   "ts": 1796360435.538582,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+  "title": "‘Violent Night 2’ Scares Up $950K Previews; ‘Hunger Games’ To Win Weekend With $20M+ – Box Office",
+  "source": "Deadline(Box Office)",
+  "sources": [
+   "Deadline(Box Office)"
+  ],
+  "published": "Fri, 04 Dec 2026 16:01:00 +0000",
+  "published_ts": 1796400060,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "実写映画の週末興行ランキングと初週末興行収入の新規数字が主題であり、Box officeの報道として対象に該当します。複数作品の興行成績・予測・累計数字が詳細に報じられており、映像産業のビジネス動向を伝える速報です。",
+  "ts": 1796403664.031018,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/timlammers/2026/12/04/funko-unveils-6-star-wars-pop-figures-to-celebrate-films-50th-anniversary/",
+  "title": "Funko Unveils ‘Star Wars’ Pop! Figures To Mark Film’s 50th Anniversary",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Fri, 04 Dec 2026 11:29:27 -0500",
+  "published_ts": 1796401767,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Star Wars IPのグッズ（Pop!フィギュア）発売がメディア企業Funkoにより発表されたもので、一見するとグッズ告知だが、記事の体裁は「Funko独占が50周年マーク企画を発表」という企業のビジネス動き（IP活用戦略・アニバーサリー企画）を伝えており、単なる商品情報ではなく企業のライセンスビジネス・マーケティング戦略として扱われている可能性があるため。ただしForbes原文の詳細が不明なため確度は中程度。",
+  "ts": 1796403664.031018,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/global/ventana-sur-prizes-huaco-retrato-the-damned-diamond-1236965819/",
+  "title": "Ventana Sur Prizes: ‘Portrait Huaco,’ ‘The Damned,’ ‘All These Days’ and ‘Diamond’ Win Big",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Fri, 04 Dec 2026 16:35:30 +0000",
+  "published_ts": 1796402130,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "ラテンアメリカの映像産業における国際映画祭での受賞・出資決定が主題で、コンテンツ（映画制作）とビジネス（制作資金・国際共同制作・賞金）が両立するが、アニメ関連は限定的（アニメーション作品も複数掲載されているが記事全体では実写が中心）であり、AI要素はない。",
+  "ts": 1796403664.031018,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/paultassi/2026/12/04/heres-the-first-full-avengers-doomsday-clip-from-marvel/",
+  "title": "Here’s The First Full ‘Avengers: Doomsday’ Clip From Marvel",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Fri, 04 Dec 2026 09:35:15 -0500",
+  "published_ts": 1796394915,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "実写映画の新作クリップ公開は通常対象外だが、Avengers: Doomsdayはマーベル・シネマティック・ユニバースの大型作品であり、業界全体を揺るがす大規模な映像プロジェクトであるため、マーケティング活動としてのビジネス的意義がある。ただしAIや権利などの実質的なビジネス数字を伴わない告知に近いため信頼度は中程度。",
+  "ts": 1796403664.031018,
+  "is_new": true
+ },
+ {
+  "url": "https://www.cartoonbrew.com/series/loren-bouchard-hulu-series-20th-television-animation-270032.html",
+  "title": "‘Bob’s Burgers’ And ‘Home Movies’ Creator Loren Bouchard Has Crabs… In His New Hulu Series",
+  "source": "Cartoon Brew",
+  "sources": [
+   "Cartoon Brew"
+  ],
+  "published": "Fri, 04 Dec 2026 14:22:27 +0000",
+  "published_ts": 1796394147,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Huluがアニメーション作品の新規制作発表であり、制作スタジオ・キャスト・配信プラットフォーム戦略の情報が含まれているが、主題は制作決定（グリーンライト）の発表であり、契約金額や出資構成などの実質的なビジネス数字が明記されていないため、やや弱い。ただし大手配信プラットフォーム（Hulu）による成人向けアニメーション新作のグリーンライト決定は、配信戦略の一環であり、コンテンツ×ビジネスに該当する。",
+  "ts": 1796403664.031018,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oTy1fMTk0OWd1b3VLUEs5QW5PQUgyaHlKR21ZbDg5ejl2bUdhRWtWU0dVSmRPQ0gzVlhkNXphdWJEVnM2QU9TaDdxbDRfV1RKdTJTM1UybWlBTi14?oc=5",
+  "title": "（回顧２０２６）アニメ・マンガ 大人も癖に、不思議な映画「ちいかわ」 - 朝日新聞",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Thu, 03 Dec 2026 07:30:00 GMT",
+  "published_ts": 1796283000,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "その他",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "アニメ映画『ちいかわ』の興行成績について回顧した記事と推定されるが、タイトルのみでは新規の数字やビジネス分析が主題か、単なる作品評論かが判然としないため、コンテンツ＋ビジネスの組み合わせで対象としつつ、信頼度は中に留めた。",
+  "ts": 1796403664.031018,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/tv2-ceo-resigns-everybody-loves-rasmus-scandal-1237240638/",
+  "title": "Denmark’s ‘Everybody Loves Rasmus’ Scandal Claims Another Exec: This Time TV2’s CEO",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Fri, 04 Dec 2026 16:07:15 +0000",
+  "published_ts": 1796400435,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "デンマークの公共放送TV2の経営危機に関する記事で、倫理的スキャンダル番組『Alle Elsker Rasmus』により複数の幹部が辞任し、CEO交代が発表されている。放送業界のビジネス（経営人事・危機管理）とコンテンツ（番組制作の倫理問題）が主題であり、AI要素はない。",
+  "ts": 1796403664.031018,
+  "is_new": true
+ },
+ {
+  "url": "https://0115765.com/archives/216422",
+  "title": "ホロライブのカバー、韓国のバーチャルアイドル企業に出資　市場の理解深化、V文化拡大も目的に",
+  "source": "アニメ業界ニュース(0115765)",
+  "sources": [
+   "アニメ業界ニュース(0115765)"
+  ],
+  "published": "Fri, 04 Dec 2026 07:08:01 +0000",
+  "published_ts": 1796368081,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ホロライブを運営するカバーがバーチャルアイドル企業への出資を発表した記事であり、コンテンツ（VTuber・バーチャルエンターテインメント）とビジネス（出資・事業展開）が主題。出資額の具体性は低いが、市場拡大と企業戦略が明確に述べられている。",
+  "ts": 1796403664.031018,
   "is_new": true
  }
 ]
