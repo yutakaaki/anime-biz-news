@@ -1,112 +1,5 @@
 [
  {
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGRQSXNnakR1UTMxcnMwWVFhX2c2ZDZmZEdOWnQtTWp4cDJEZ25GNFdFVjJGTmtFajVydDJBNVVtZlVlQmFsWHRNWDBJbDJ2SHQ0YzJHODdsVEl5SVBUcmJoTVN4OHduS0d6VW4tQXE1LWt2c2g4ZzNWX1B4Q1U0R1R1SjBrUVRMaGxzNXFQRVhQZkFMcUJITVYxeFZfd2M?oc=5",
-  "title": "Anime software startup TOONIQ raises pre-seed from East Ventures - Dealroom",
-  "source": "Google News: anime studio acquisition OR investment",
-  "sources": [
-   "Google News: anime studio acquisition OR investment"
-  ],
-  "published": "Fri, 04 Dec 2026 03:31:13 GMT",
-  "published_ts": 1796355073,
-  "themes": [
-   "コンテンツ",
-   "AI",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメ制作向けソフトウェアスタートアップが資金調達（コンテンツ×ビジネス）し、AI技術を活用した制作ツールであることが予想されるため、3分野を満たす可能性が高い。アニメ業界への投資・技術導入は優先対象。",
-  "ts": 1796360435.538582,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/film/news/house-hearing-hollywood-tax-credit-1236965259/",
-  "title": "House Committee to Hold Hearing Next Thursday on Hollywood Tax Credit",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Fri, 04 Dec 2026 02:23:11 +0000",
-  "published_ts": 1796350991,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ハリウッド映像産業への連邦税制優遇措置に関する政策ニュースで、コンテンツ（映画・TV・アニメ制作）とビジネス（税制・政策・制作コスト）が主題。業界全体を揺るがす大型の構造ニュースに該当。",
-  "ts": 1796360435.538582,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/film/news/crouching-tiger-hidden-bankers-asean-incentives-lure-lenders-1236965225/",
-  "title": "Crouching Tiger, Hidden Bankers: Southeast Asia’s Film Incentives Will Lure Lenders to the Region, Says Veteran Financier Bennett Pozil",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Fri, 04 Dec 2026 01:21:44 +0000",
-  "published_ts": 1796347304,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "東南アジアの映画制作インセンティブと融資制度の構築をめぐる、金融と映像産業の実務的な考察。ベテラン映画金融家が地域の制度整備と融資の仕組みを詳述しており、映像コンテンツ制作のビジネス・金融面が主題である。",
-  "ts": 1796360435.538582,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xeTg2b0NSazdYVGdvNVg3YjBZd3BRTlkxSFQtRGNhLWEzbWhOOWJnYjdmZS1PcGowRnRKSjhOYlJJR2xsWVkxQjY0OHZ3cjJHalhVNGJyWE9yVVZLRVhsM0NxaHhPS3NHZGh2X0pNTVlTZ9IBd0FVX3lxTE1yN1JtNzJDODNwV3NWVWE3SF9iZUk0NFRreDdNVzkxUDRLNDY5bmNEdmdrdUNxUkZ4SUtkV1VLNWFkLTRVUGRsYllISWNYLU1BOXhFOUQyQWFXbFozMHVhSHRvc29CbzRHMkRrdi1QdFVUTVZCMTIw?oc=5",
-  "title": "生成AIに仕事を奪われたピクスタ　動画生成AIを使った「ショートアニメ配信サイト」で反撃へ - ｄメニューニュース",
-  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
-  "sources": [
-   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
-  ],
-  "published": "Thu, 03 Dec 2026 22:24:59 GMT",
-  "published_ts": 1796336699,
-  "themes": [
-   "コンテンツ",
-   "AI",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ピクスタが生成AIを活用してショートアニメ配信サイトを立ち上げる事業展開であり、コンテンツ（アニメ配信）×AI（動画生成AI）×ビジネス（事業戦略・反撃）の3分野が揃う最優先案件。",
-  "ts": 1796360435.538582,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.denfaminicogamer.jp/news/2612043a",
-  "title": "「クリスマスにはシャケを食え！」サモーンのポップアップストアが開催決定。『ルパンレンジャーVSパトレンジャー』の幹部級でもない1話限りの一般怪人、ヒーローたちを差し置き単独で開催へ",
-  "source": "電ファミニコゲーマー",
-  "sources": [
-   "電ファミニコゲーマー"
-  ],
-  "published": "Fri, 04 Dec 2026 03:25:01 +0000",
-  "published_ts": 1796354701,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "スーパー戦隊シリーズのキャラクターをテーマにしたポップアップストア開催の発表であり、オリジナルグッズ販売・イベント企画といった企業のビジネス展開（ライセンス商品化・小売事業）が主題。コンテンツ（特撮IP）とビジネス（企業のポップアップストア運営・グッズ販売戦略）が明確に該当する。",
-  "ts": 1796360435.538582,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
   "title": "‘Sunrise On The Reaping’ Harvesting No. 1 With $22M; ‘Violent Night 2’ $13M+ WW Opening In Slow Post-Thanksgiving Frame",
   "source": "Deadline(Box Office)",
@@ -124,8 +17,8 @@
   "confidence": "高",
   "reason": "実写映画の週末興行ランキングと初週末興行収入の新規数字が主題であり、Box officeの報道として対象に該当します。複数作品の興行成績・予測・累計数字が詳細に報じられており、映像産業のビジネス動向を伝える速報です。",
   "ts": 1796403664.031018,
-  "is_new": true,
-  "updated": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/timlammers/2026/12/04/funko-unveils-6-star-wars-pop-figures-to-celebrate-films-50th-anniversary/",
