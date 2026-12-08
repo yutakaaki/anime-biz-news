@@ -231,27 +231,6 @@
   "updated": false
  },
  {
-  "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/",
-  "title": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 as ‘Violent Night 2’ Fizzles With $7.5 Million Debut",
-  "source": "Variety(Box Office)",
-  "sources": [
-   "Variety(Box Office)"
-  ],
-  "published": "Sun, 06 Dec 2026 16:21:07 +0000",
-  "published_ts": 1796574067,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "『ハンガー・ゲーム』『アベンジャーズ』『デューン』など映像作品の北米興行成績（Box Office）の週末ランキングと実績値を報道する記事であり、コンテンツ×ビジネス（興行数字）の組み合わせで対象。非アニメでも興行成績の数字ニュースは拾う対象。",
-  "ts": 1796636640.761288,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://deadline.com/2026/12/box-office-sunrise-on-the-reaping-sings-focker-in-law-1237241911/",
   "title": "‘Sunrise On The Reaping’ Sings Past Half Billion At Global Box Office; ‘Focker In-Law’ Nears $100M WW",
   "source": "Deadline(Box Office)",
@@ -1456,7 +1435,8 @@
   "confidence": "中",
   "reason": "RuPaul's Drag Raceはテレビ/配信コンテンツ（コンテンツ該当）であり、DragConイベントの開催とWOW Presents Plusへの1年サブスクリプションを含むチケット販売がビジネス的要素を示唆するが、記事の主体がイベント告知・チケット販売情報であり、経営上の実質的な取引や数字（契約金額・売上実績）が不明確で、AI要素も欠落している点で対象判定が微妙。",
   "ts": 1796745047.157697,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/rickellis/2026/12/08/anime-takes-flight-in-expanded-crunchyroll-delta-deal-exclusive/",
@@ -1476,7 +1456,8 @@
   "confidence": "高",
   "reason": "Crunchyroll と Delta のパートナーシップ契約（deal）に関する記事であり、アニメ配信/ライセンスビジネスの提携が主題。「expanded deal」という契約の拡大が報じられており、コンテンツ×ビジネスの2分野に該当。",
   "ts": 1796745047.157697,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/2612083h",
@@ -1496,7 +1477,8 @@
   "confidence": "高",
   "reason": "ゲームIPの発売初日における実績数字（Steam同時接続10万人超、ウィッシュリスト100万件）が主題であり、コンテンツ＋ビジネスに該当する。ゲームの興行成績相当の数字ニュースとして対象。",
   "ts": 1796745047.157697,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/",
@@ -1516,7 +1498,8 @@
   "confidence": "中",
   "reason": "Falloutはゲームフランチャイズに基づくコンテンツであり、Prime Videoでの配信・制作に関わるビジネス（賞金額、配信スケジュール、制作プロダクション）が主題だが、AI要素がなく、また契約金額や出資構成などの実質的な取引情報は記載されていないため、ビジネスの濃度は中程度である。",
   "ts": 1796745047.157697,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.cartoonbrew.com/business/grenada-animation-industry-cultural-export-269003.html",
@@ -1536,7 +1519,8 @@
   "confidence": "高",
   "reason": "グレナダのアニメーション産業構築をめぐる政府支援・資金調達・国際パートナーシップなど、業界発展のビジネス戦略が主題であり、コンテンツ産業の形成と経営・政策が絡むため。",
   "ts": 1796745047.157697,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/",
@@ -1556,7 +1540,8 @@
   "confidence": "高",
   "reason": "YouTubeなどの動画制作クリエイターが構成する「creator economy」をコンテンツ産業として位置づけ、税制優遇・補助金・ビジネス支援といった経営/政策面の施策拡大を主題とするオピニオン記事。デジタルクリエイター産業の経済規模（年間600億ドル超のGDP貢献、54万人超の雇用）と政策環境の整備が中心テーマであり、コンテンツ産業のビジネス環境・経営政策が主な争点となっているため対象。",
   "ts": 1796745047.157697,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/prime-video-andy-heyward-kartoon-studios-1237244015/",
@@ -1576,7 +1561,8 @@
   "confidence": "高",
   "reason": "Prime VideoとKartoon Studiosによる5年間・最低25シリーズの大型配信契約であり、コンテンツ（アニメーション）とビジネス（配信契約・多年契約の取引）が主題で、配信プラットフォームの戦略転換と実績値を伝えているため。",
   "ts": 1796745047.157697,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/gabrielalinzainescu/2026/12/08/new-york-times-330-million-letterboxd-deal-shows-why-communities-matter/",
@@ -1596,6 +1582,187 @@
   "confidence": "高",
   "reason": "映画プラットフォーム Letterboxd を NYT が $330 million で買収する大型M&A であり、コンテンツ（映画/映像作品の評価・コミュニティプラットフォーム）とビジネス（買収金額が明示された取引）の2分野が実質的に主題となっている。",
   "ts": 1796745047.157697,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://variety.com/2026/politics/global/far-right-afd-germany-public-broadcasters-1236968795/",
+  "title": "German Broadcasters in the Crosshairs as Far-Right Party Takes Power in State for First Time Since Nazi Era",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 08 Dec 2026 16:32:19 +0000",
+  "published_ts": 1796747539,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "ドイツの極右政党AfDが州首相に就任し、公共放送MDRとの契約キャンセル、全国でのARD/ZDF受信料廃止を計画しており、映像産業と放送ビジネスに対する規制政策変更が主題であるため、コンテンツ（放送）とビジネス（規制・ライセンス廃止）が該当する。",
+  "ts": 1796749248.943736,
+  "is_new": true
+ },
+ {
+  "url": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-sonic-the-hedgehog-4-film-video-clip-teases-upcoming-trailer-on-december-9/.244594",
+  "title": "Live-Action Sonic the Hedgehog 4 Film's Video Clip Teases Upcoming Trailer on December 9",
+  "source": "Anime News Network",
+  "sources": [
+   "Anime News Network"
+  ],
+  "published": "Tue, 08 Dec 2026 11:01:09 -0500",
+  "published_ts": 1796745669,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "実写映画（非アニメ）だが、Sonic the Hedgehog 3の興行成績（開幕日・開幕週末・北米累計・日本初週）という具体的なBox office数字が主題であり、業界全体の映像コンテンツとして拾うべき興行ニュースに該当するため。AIは関与しない。",
+  "ts": 1796749248.943736,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/digital/news/youtube-federal-production-tax-credit-creators-1236968664/",
+  "title": "Why YouTube Is Pushing for a Federal Production Tax Credit to Include Creators",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 08 Dec 2026 16:30:00 +0000",
+  "published_ts": 1796747400,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "YouTubeが動画クリエイターをプロフェッショナルな職業として連邦税制優遇措置の対象に含めるよう政策提案する記事。クリエイターエコノミーというコンテンツビジネスの構造と、連邦政策による税制インセンティブという経営施策が主題であり、AIは関連しない。",
+  "ts": 1796749248.943736,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/mat-franco-magic-special-netflix-1237243610/",
+  "title": "‘AGT’ Winner Mat Franco Rustles Up Magic Special For Netflix",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 16:30:00 +0000",
+  "published_ts": 1796747400,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Netflixが実写マジック特番を配信する契約・コンテンツ展開のビジネスニュースで、コンテンツ＋ビジネスを満たすが、AI要素が無く、また非アニメの一般映像作品であるため、業界全体規模のM&Aや大型政策ではなく個別の配信契約に該当するため信頼度は中。",
+  "ts": 1796749248.943736,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/box-office/netflix-box-office-cliff-booth-la-bola-negra-success-1236967858/",
+  "title": "As Netflix Reports Box Office for ‘Cliff Booth,’ ‘La Bola Negra’ and More, What Does Success Look Like?",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+  "published_ts": 1796745600,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Netflixが劇場公開を本格化させ、興行収入の透明性を導入する戦略転換とその背景（映像産業の構造変化、競合との関係、才能獲得）を分析した記事であり、コンテンツ産業のビジネス上の重要な動きを掘り下げている。AIは関わらないが、コンテンツ×ビジネスの2分野が主題。",
+  "ts": 1796749248.943736,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/star-wars-scorsese-cannes-film-festival-speculation-1237235677/",
+  "title": "From ‘Star Wars’ To Scorsese: Deadline’s Early Read On The Big Movies That Will Or Won’t Be Going To Cannes — The Dish",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 16:15:00 +0000",
+  "published_ts": 1796746500,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "複数の大型映画プロジェクト（Star Wars、Oceans、Scorsese作品など）のカンヌ国際映画祭2027への出品予定に関する業界ニュースであり、スタジオの戦略判断・配給戦略というビジネス上の意思決定が主題。映像作品のビジネス上の重要な動き。",
+  "ts": 1796749248.943736,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/childrens-and-family-emmy-nominations-2027-list-1237243433/",
+  "title": "Children’s & Family Emmy Awards 2027 Nominations Revealed – Full List",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+  "published_ts": 1796745600,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "子ども向けコンテンツを対象とした大型エミー賞ノミネーション発表であり、ディズニーが5年連続で最多ノミネーション66件を獲得するなど企業の表彰実績・業界地位が主題。コンテンツ（アニメ・ドラマ・特番等）+ ビジネス（企業の受賞・ノミネーション件数による業界評価）に該当する。",
+  "ts": 1796749248.943736,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/jon-rudnitsky-netflix-special-premiere-date-special-boy-1237243663/",
+  "title": "Jon Rudnitsky Lands Netflix Launch For Hybrid Documentary/Comedy Special ‘Special Boy’; John Mulaney, Mike Birbiglia Among EPs",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+  "published_ts": 1796745600,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Netflixが喜劇特別番組の配信契約を発表し、配信プラットフォームでの配信ビジネス・エグゼクティブプロデューサーの起用などが記事の主題であり、コンテンツ（コメディ特別番組）とビジネス（配信契約）が該当するが、AIは関わらない。ただし、非アニメの映像で業界全体を揺るがす大型ニュースでもなく、単一の配信契約の発表であるため信頼度は中程度。",
+  "ts": 1796749248.943736,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/cody-christian-reelshort-only-love-can-hurt-like-this-1237242427/",
+  "title": "Cody Christian To Lead ReelShort Microdrama ‘Only Love Can Hurt Like This’",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+  "published_ts": 1796745600,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "ReelShortのマイクロドラマ配信サービスにおける新作制作・配信の発表であり、中国発祥のマイクロドラマ業界の成長トレンド（$20B市場）に位置付けられるビジネスニュース。ただしキャスティング発表が主体で、契約金額・出資額などの数字が無いため確度は中程度。",
+  "ts": 1796749248.943736,
   "is_new": true
  }
 ]
