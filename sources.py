@@ -67,13 +67,15 @@ GOOGLE_QUERIES_JA = [
     "生成AI 著作権 アニメ OR 映画 OR 映像",
     "AI 吹き替え OR 翻訳 アニメ OR 映画",
     "AI エンタメ 投資 OR 資金調達",
-    # ペイウォール系・大手新聞を site: 指定で収集（本文は取れないが見出し＋概要で判定・表示）
+    # ペイウォール系・大手新聞を site: 指定で収集（本文は取れないが見出し＋概要で判定・表示）。
+    # forbesjapan.com / newsweekjapan.jp はここから外した（2026-12-09）。2026-08-23に
+    # fetcher.HTML_LISTINGS で日本版のトップページを直接読む経路を作り、本文が全文
+    # 取れるようになったため、Googleニュース経由（リダイレクトURLで本文が取れない）は
+    # 劣った重複でしかない。英語版の forbes.com / newsweek.com は別媒体なので残す。
     "アニメ OR コンテンツ産業 site:nikkei.com",
     "アニメ OR コンテンツ産業 site:business.nikkei.com",
-    "アニメ OR コンテンツ産業 site:forbesjapan.com",
     "アニメ OR コンテンツ産業 site:sankei.com",
     "アニメ OR コンテンツ産業 site:yomiuri.co.jp",
-    "アニメ OR コンテンツ産業 site:newsweekjapan.jp",
     "アニメ OR 生成AI site:gamebiz.jp",
 ]
 GOOGLE_QUERIES_EN = [
