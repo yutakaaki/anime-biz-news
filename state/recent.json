@@ -84,27 +84,6 @@
   "updated": false
  },
  {
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxV0p0b2ZXLTVUeXpRZWVOYUVXWlM4Ri1kQ1ctc0pBaW5VdEREUjRBajhwWll2YTVVQlhhZ0ZLODBGQThaVG9oX2RUUDBKLVNDbldF?oc=5",
-  "title": "アニメ市場は拡大しているのに…人件費の高騰に「制作委託費」が追いつかない 中小の人材難に拍車 - 東京新聞",
-  "source": "Googleニュース: アニメ 製作委員会 出資",
-  "sources": [
-   "Googleニュース: アニメ 製作委員会 出資"
-  ],
-  "published": "Sat, 05 Dec 2026 22:23:36 GMT",
-  "published_ts": 1796509416,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメ業界の経営課題（人件費高騰と制作委託費の乖離）が主題の分析記事。コンテンツ産業の構造的ビジネス問題を扱っており、市場拡大にもかかわらず中小制作会社の経営困難という市場データと経営課題が中心。",
-  "ts": 1796636640.761288,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mQzRYaTA5MkJxM2pvaDVJbkVlZkNib1UwczFacXEwUDhZMk5jeC0xWnppVzd1ODVGRnN4dXVTRlFWb291eExqMTlLeG83RzBrXy1CSjdUN0hrcWJJRkM2Qk05ZmNwOWFTR0NOVHYzeURmR0FFejFIdmhhYXhMR0E?oc=5",
   "title": "AI動画は「ガチャ」から演出へ 2人のクリエイターに学ぶ最新制作術（アスキー） - Yahoo!ニュース",
   "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
@@ -142,27 +121,6 @@
   "label": "対象",
   "confidence": "高",
   "reason": "AIアニメ制作サービスの機能追加に関するニュースであり、アニメ制作（コンテンツ）とAI技術の活用が主題となっているため、コンテンツ×AIの対象記事に該当する。",
-  "ts": 1796636640.761288,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zbWxDYTdiRDI1WXU1QjZZTGQ4M0tyOTBjVHJhZW91UEN2ay1ibElqUFpweDgyQ2dDUG14bG9RWjBJdEZuZjZaOUJFWXRBUjFjRUJuNnMwTGExUWhw?oc=5",
-  "title": "【週間LA投資動向】LAエンタメ資金は「実績ある視聴者」の買収へ… 韓国はK-FAST予算を打ち切り - K-EnterTech Hub",
-  "source": "Googleニュース: AI エンタメ 投資 OR 資金調達",
-  "sources": [
-   "Googleニュース: AI エンタメ 投資 OR 資金調達"
-  ],
-  "published": "Sun, 06 Dec 2026 00:30:33 GMT",
-  "published_ts": 1796517033,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "エンタメ業界の資金配分・投資戦略と韓国の制作予算政策が主題であり、コンテンツとビジネスの2分野に該当するが、AI技術の実質的な主題化が不明確であり、具体的な数字や投資額の詳細が見出しから読み取れないため信頼度は中程度。",
   "ts": 1796636640.761288,
   "is_new": false,
   "updated": false
@@ -269,8 +227,8 @@
   "confidence": "高",
   "reason": "日本の人気ドラマを含む映像制作現場でのAI生成動画技術の活用が主題であり、映像産業のAI動向に関する解説・考察記事のため、コンテンツ×AIが成立し対象。",
   "ts": 1796636640.761288,
-  "is_new": true,
-  "updated": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/",
@@ -403,7 +361,8 @@
   "title": "‘Possible Love’ Star Jeon Do-Yeon On Making History With Korea’s First Golden Globes Nomination For Best Actress: “Now My Phone Is On Fire”",
   "source": "Deadline",
   "sources": [
-   "Deadline"
+   "Deadline",
+   "Googleニュース(hollywoodreporter.com)"
   ],
   "published": "Mon, 07 Dec 2026 16:51:25 +0000",
   "published_ts": 1796662285,
@@ -416,7 +375,8 @@
   "confidence": "高",
   "reason": "Netflix配信の韓国映画『Possible Love』がゴールデングローブ賞で韓国初の主演女優賞ノミネート獲得という業界初の成果であり、映画作品（コンテンツ）と国際賞への選出という映像産業のビジネス/ステータスに関わる速報。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.cartoonbrew.com/box-office-report/hexed-box-office-second-weekend-drop-270210.html",
@@ -436,7 +396,8 @@
   "confidence": "高",
   "reason": "Disney『Hexed』の週末興行成績（$7.2M、前週比64%減）と累計興収（$41.9M国内、$85.1M世界規模）、$200M製作予算との対比という新規の数字ニュースが主題であり、非アニメでもBox officeの実績値報道は対象。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sRmgtZGFOVTJXcjJuQjhlWUVjU3RoVUgzdHc4Rk5vaWtkSzdQWndsV2VmN3JudDdqSXkwS1AxMjJSSUo2RmRjdW91UXV5RGNtemtRb3cyVk8yS2tYRGdKNS1BX1VRZw?oc=5",
@@ -456,7 +417,8 @@
   "confidence": "中",
   "reason": "アニメ・アート制作イベントにおけるAI使用ポリシー違反と謝罪が主題であり、コンテンツとAIが関わるが、ビジネス的な数字・契約・経営の実質性が薄く、また業界全体への波及性も限定的であるため確信度は中程度。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/paultassi/2026/12/07/new-avengers-doomsday-clip-shows-too-much-again/",
@@ -476,7 +438,8 @@
   "confidence": "中",
   "reason": "実写映画『Avengers: Doomsday』のチケット先行販売の数字が主題であり、興行ビジネスに関わるコンテンツニュースだが、AI要素はなく、メジャースタジオ案件でもあるため対象とした。ただし本文が明確な数字を示していないため確信度は中程度。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.cartoonbrew.com/reviews-2/new-york-times-buys-letterboxd-270202.html",
@@ -496,7 +459,8 @@
   "confidence": "高",
   "reason": "映像（映画）プラットフォームの買収という業界ビジネスの大型ニュースであり、33億ドルの買収金額が主題であるため、コンテンツ＋ビジネスで対象。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE84UmlraTBnYkJ5Z3ozdHJrTnAtLV9WVUd4a3dQcThlZ1pHQVZTSU9HRlBPWC15dmZBdU1rak8zWHpPQXZv?oc=5",
@@ -516,7 +480,8 @@
   "confidence": "高",
   "reason": "ゲーム・トレカなどのコンテンツ関連企業テイツーの月次売上実績（前年比94%）が主題であり、コンテンツ産業のビジネス動向（売上実績・市場）に該当するため。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
@@ -537,7 +502,8 @@
   "confidence": "高",
   "reason": "WEBTOONの漫画配信プラットフォーム（コンテンツ）がAI翻訳技術を活用した国際展開（AI）を複数地域に拡大する発表で、読者数増加の数字を含むビジネス展開（ビジネス）。3分野が揃う最優先案件。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/261208z",
@@ -557,7 +523,8 @@
   "confidence": "中",
   "reason": "インディーゲーム『PUKEY GODDESS SHOT TRICK』のSteam発売であり、ウィッシュリスト100万件突破という市場反応の数字が含まれているが、主な記事内容は発売告知・ゲーム仕様説明であり、本来的なビジネスニュース（決算・出資・契約金額など）ではなく、発売時点での「話題性・期待値の数字」に過ぎない点でグレーとも解釈できるが、ウィッシュリスト登録数100万件は同作の市場インパクト・販売見通しを示す指標として記事の中心に据えられているためビジネス要素を認め対象とした。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/tv/news/espn-executive-shuffle-sportsmaxxing-disney-1236967675/",
@@ -577,14 +544,16 @@
   "confidence": "高",
   "reason": "Disneyのスポーツ戦略の大型リストラと多部門への展開（Super Bowl放映、ハイブリッドコンテンツ制作、複数プラットフォーム戦略）をめぐる経営戦略・組織再編が主題であり、映像制作・配信・娯楽事業の経営の実質的な変化を深掘りした記事。コンテンツ（スポーツ関連映像・ストリーミング・テレビ）とビジネス（戦略転換・組織改編・市場対抗）の両分野が主題の中心。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/maureenkerr/2026/12/07/gods-dont-give-gifts-review--human-craft-beyond-ai/",
   "title": "‘Gods Don’t Give Gifts’ Shows Why Story Still Matters In The AI Era",
   "source": "Forbes(Hollywood)",
   "sources": [
-   "Forbes(Hollywood)"
+   "Forbes(Hollywood)",
+   "Googleニュース(forbes.com)"
   ],
   "published": "Mon, 07 Dec 2026 09:00:26 -0500",
   "published_ts": 1796652026,
@@ -597,7 +566,8 @@
   "confidence": "中",
   "reason": "実写映画作品の紹介・レビューが主体だが、タイトルが『Gods Don't Give Gifts』とAI時代における「ストーリーの重要性」を示唆しており、AI技術と映像コンテンツの関係を論じた分析記事である可能性がある。ただし提供されたテキストでは具体的なAIの技術活用や業界への影響が明記されておらず、判定に不確実性がある。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/inside-hogwarts-how-hbo-created-harry-potter-set-1237231736/",
@@ -617,7 +587,8 @@
   "confidence": "高",
   "reason": "HBO制作のハリー・ポッター新作テレビシリーズのセット制作に170百万ドルの予算を投じた大規模な制作ビジネスについて、撮影現場の詳細な取材に基づいて掘り下げている。映像コンテンツの制作投資額と制作規模が主題である。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.cartoonbrew.com/feature-film/beyond-the-spider-verse-trailer-phil-lord-chris-miller-270179.html",
@@ -637,7 +608,8 @@
   "confidence": "中",
   "reason": "アニメーション映画（コンテンツ）の制作手法・IMAX対応（ビジネス=配信/上映戦略）をめぐる製作陣のインタビュー・解説が主題。AIは言及されていないが、映像制作の技術・工程（Unreal Engine活用等）とビジネス的な配信戦略（IMAX上映による体験価値向上）が絡むため対象。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
@@ -657,7 +629,8 @@
   "confidence": "高",
   "reason": "ハリウッド大手スタジオ（Marvel Studios）の経営幹部が生成AIの映像制作への利用姿勢を明言した記事であり、コンテンツ（映画制作）とAI（生成AI技術の活用と権利・規制への見解）が主題であるため対象。ただしビジネスの数字や取引の詳細は主軸でないため、themes に「ビジネス」は含めない。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/2612072i",
@@ -677,27 +650,228 @@
   "confidence": "中",
   "reason": "複数の人気ゲームIPの緊急メンテナンス報道はコンテンツに該当し、サーバー侵害という事業継続に関わる事象だが、記事の主題はサービス中断の「告知」であり、実際の経営影響・売上/利用者数への数字的な言及が無いため判定が微妙。事業継続上の重要ニュースなのでグレー扱いとする。",
   "ts": 1796662855.302837,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
-  "url": "https://forbesjapan.com/articles/detail/109352",
-  "title": "映画 2026.12.06 AI動画制作の最前線、マイクロドラマの制作費8割削減でも「実写の価値」は上がっている",
-  "source": "Forbes JAPAN",
+  "url": "https://deadline.com/2026/12/netflix-ted-sarandos-cliff-booth-box-office-bomb-windows-1237243134/",
+  "title": "Netflix’s Ted Sarandos On “Unfilled Demand” Of Cliff Booth & What Streamer Doesn’t Know About The 45-Day Window",
+  "source": "Deadline(Box Office)",
   "sources": [
-   "Forbes JAPAN"
+   "Deadline(Box Office)"
   ],
-  "published": "2026-12-06T13:30:00+09:00",
-  "published_ts": 1796531400.0,
+  "published": "Mon, 07 Dec 2026 20:59:54 +0000",
+  "published_ts": 1796677194,
   "themes": [
    "コンテンツ",
-   "AI",
-   "ビジネス"
+   "ビジネス",
+   "AI"
   ],
   "type": "深掘り",
   "label": "対象",
   "confidence": "高",
-  "reason": "映像制作（ドラマ・マイクロドラマ）におけるAIの導入実例と制作費削減（制作効率8割削減）が主題で、中国の制作現場の具体的なビジネス数字（Maiya Mediaの1000本制作、脚本家400人の質向上、2000人超の人材規模）を通じてコンテンツ×AI×ビジネスの3分野が揃い、業界動向を深掘りした記事。",
-  "ts": 1796662855.302837,
+  "reason": "Netflix CEOが配信映画の劇場公開戦略、45日窓について経営方針を語り、またAIのデージング技術が制作コスト削減（$40M→実質フリー）に貢献したことを述べている記事。コンテンツ（映画制作・配信戦略）+ ビジネス（興行成績、配信戦略、コスト削減）+ AI（デージング技術の活用）の3分野が揃う最優先対象。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HTHh4NXJFWUtaX2pHaGMwZmxEUGJlRUctVE5iNFYwYVc2RkxBM0VLZURiUVFSaFJhMEJLcWVYUnVHc3hsLXRNWjR0ZTF0a09nQUk4?oc=5",
+  "title": "「AIだからすごい」時代は終わった…。世界730作品超が集結した『AI日本国際映画祭2026』が見せた新たなフェーズ - 東京報道新聞",
+  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
+  "sources": [
+   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
+  ],
+  "published": "Tue, 08 Dec 2026 00:02:26 GMT",
+  "published_ts": 1796688146,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "AI映画祭という映像/コンテンツとAIの交点をテーマにした深掘り記事。AIが映像制作の手法として定着しつつある業界の新フェーズを論じており、2つの主要分野（コンテンツ＋AI）を満たす対象記事だが、ビジネス観点（売上・契約・投資など数字や取引）が明確でないため中程度の確信度。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EdXpUbTRrY25DTTUwOHpGWlBEMURRT0NfUHpyOHltM3dkSEtoMzBnY2JMX29JM0psSUlGXzVvalY4eTMwckNBV0RLZUMzbjlVQ2JWNEdIdEpxM1RUNDNqZ3ZOOA?oc=5",
+  "title": "広告映像×生成AI 〜AI映像制作の最前線〜｜AIエージェント博 2026｜12/15-16 - AIsmiley",
+  "source": "Googleニュース: AI 映像制作 OR アニメ制作",
+  "sources": [
+   "Googleニュース: AI 映像制作 OR アニメ制作"
+  ],
+  "published": "Mon, 07 Dec 2026 18:49:56 GMT",
+  "published_ts": 1796669396,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "その他",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "生成AIを活用した広告映像制作の展示会紹介記事と思われるが、実際の事業展開・契約・実績値などビジネスの実質が主題か、あるいは単なるイベント告知かが本文なしでは判定困難。イベント告知なら対象外となるため確認が必要。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVdrdzFMMUlkZlZZV2RJUTBwVnlQUGZGTndDcm9fdHpLajM3WHJvc3RjWEFQTV85YnBVMzF4NktEX3loQTgwaXJ4MjFaRVdYWW9BZ1JtRzgwMHRsRmdhZ1NGbFBTUThOQTB4dWFzZHRaeFlXdzJLN1ZDU2dNQ3FuNnpra3RqTmlZSkl3VW1aZ1ZVVHZoMHdoSy1MdzcxdWYyZUVhekRvdUw5U1k?oc=5",
+  "title": "Japan Box Office: Godzilla Minus Zero Moves to No. 3 in 5th Weekend - Crunchyroll",
+  "source": "Google News: anime box office",
+  "sources": [
+   "Google News: anime box office"
+  ],
+  "published": "Tue, 08 Dec 2026 00:48:00 GMT",
+  "published_ts": 1796690880,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ映画『Godzilla Minus Zero』の週末興行ランキングにおける順位変動を報道する記事であり、興行成績の数字ニュースとしてコンテンツ＋ビジネスに該当するため対象。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/veronicavillafane/2026/12/07/david-ponce-crowned-ultimate-villain-in-juego-de-villanos-finale/",
+  "title": "David Ponce Crowned Ultimate Villain In ’Juego De Villanos’ Finale",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Mon, 07 Dec 2026 21:48:10 -0500",
+  "published_ts": 1796698090,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "メキシコの俳優がリアリティ競技番組『Juego De Villanos』のファイナルで優勝し、200,000ドルの賞金を獲得した速報であり、テレビ番組のコンテンツと賞金額という数字が主題だが、AI要素がなく、また単なるタレント個人の出演告知にも該当する可能性があるため中程度の確実性とした。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://0115765.com/archives/216975",
+  "title": "ウマ娘、デレステ…Cygamesゲームが急遽一斉メンテナンス　管理サーバーに不正アクセス痕跡発覚で",
+  "source": "アニメ業界ニュース(0115765)",
+  "sources": [
+   "アニメ業界ニュース(0115765)"
+  ],
+  "published": "Mon, 07 Dec 2026 22:20:44 +0000",
+  "published_ts": 1796682044,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "主要ゲームIPの複数タイトル（ウマ娘、グランブルーファンタジー、デレステなど）がサーバー侵害による緊急メンテナンスという業務停止・サービス中断の事象であり、ゲーム企業の重大インシデント対応がコンテンツとビジネスの両軸で該当する。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/261208s",
+  "title": "新パブリッシャー「Solutions 2 GO Asia」が日本でゲームパブリッシング事業を開始。『ARK』や『High On Life』シリーズなど計6タイトルを展開",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Tue, 08 Dec 2026 04:19:13 +0000",
+  "published_ts": 1796703553,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲームパブリッシャーの新規事業開始と日本市場での複数タイトルの運営・発売契約が主題であり、コンテンツ（ゲームIP）とビジネス（パブリッシング事業・運営移管・発売予定）の2分野が実質的に該当する。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/261208q",
+  "title": "『鬼武者』シリーズ最新作『鬼武者 Way of the Sword』の販売本数が200万を突破、シリーズ累計で1100万本を達成。“鬼武者”と化した「宮本武蔵」を操り怪奇な異形「幻魔」が蔓延る京都で戦う剣戟アクションゲーム",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Tue, 08 Dec 2026 03:22:18 +0000",
+  "published_ts": 1796700138,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲーム『鬼武者 Way of the Sword』の販売本数200万本突破とシリーズ累計1100万本という新規の実績数字が主題であり、コンテンツ（ゲームIP）とビジネス（販売実績）が明確に該当するため対象。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/trump-federal-film-tax-credit-will-pass-1237243735/",
+  "title": "Trump “Pretty Sure” Federal Film Tax Credit Will Pass Congress, Sooner Or Later",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 01:33:16 +0000",
+  "published_ts": 1796693596,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "米国の映像制作への連邦税制優遇措置（Motion Picture, Television, and Entertainment Revitalization Act）の成立見通しについてのニュースで、コンテンツ産業への税政策による投資・経営インセンティブが主題であり、ビジネス（政策・補助金）とコンテンツの両分野に該当する。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/desjahaltvater/2026/12/07/a24-the-studio-behind-euphoria-is-closing-in-on-5-billion/",
+  "title": "A24, The Studio Behind ‘Euphoria,’ Is Closing In On $5 Billion Valuation",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Mon, 07 Dec 2026 18:42:18 -0500",
+  "published_ts": 1796686938,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "A24は映像制作・配信企業で『Euphoria』などのコンテンツを手がけ、今回新たに4億ドルの投資調達による50億ドル評価額が主題であり、コンテンツ企業のビジネス（資金調達・企業評価額）が明確に該当するため。",
+  "ts": 1796706052.869289,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/coyote-vs-acme-golden-globe-nomination-1237243018/",
+  "title": "How ‘Coyote Vs. Acme’ Prevailed Against Warner Bros Axing & Merger With Golden Globe Nomination & $124M Global Box Office",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 00:23:39 +0000",
+  "published_ts": 1796689419,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ハイブリッド・アニメ映画『Coyote vs. Acme』が1億2,400万ドルの全世界興行収入を達成し、ゴールデングローブ賞にノミネートされたという興行成績・受賞ニュース。また、ワーナー・ブラザーズからのカットを経て、Ketchup Entertainmentが5,000万ドルで権利取得し配給した経営判断と成功の経緯も記事の主軸であり、コンテンツ×ビジネスの明確な該当事例。",
+  "ts": 1796706052.869289,
   "is_new": true
  }
 ]
