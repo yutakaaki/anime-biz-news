@@ -15,6 +15,7 @@
 from __future__ import annotations
 
 import html
+import json
 import os
 import re
 import threading
@@ -32,6 +33,7 @@ def _fmt_jst(ts, fallback: str = "") -> str:
         return fallback
     return datetime.fromtimestamp(ts, JST).strftime("%Y-%m-%d %H:%M") + " JST"
 
+import classifier
 import dedup
 import store
 from classifier import MODEL, classify
@@ -224,9 +226,17 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             return art, e
 
-    # 取得＋判定を並列実行して待ち時間を短縮（結果の反映は逐次で安全に）
-    with ThreadPoolExecutor(max_workers=JUDGE_WORKERS) as ex:
-        results = list(ex.map(_judge_one, to_judge))
+    # 取得＋判定を並列実行して待ち時間を短縮（結果の反映は逐次で安全に）。
+    # ただし先頭1本だけは先に単独で判定してプロンプトキャッシュを温める。
+    # 並列ワーカーを一斉に起動すると全員がキャッシュ未命中になり、ルーブリック
+    # （約6,700トークン）を各自が書き込む。書き込み単価は読み出しの12.5倍なので、
+    # 実測で1回の実行あたり約4円（全体の19%）を無駄にしていた。
+    results = []
+    if to_judge:
+        results.append(_judge_one(to_judge[0]))
+        if len(to_judge) > 1:
+            with ThreadPoolExecutor(max_workers=JUDGE_WORKERS) as ex:
+                results.extend(ex.map(_judge_one, to_judge[1:]))
 
     kept_new: list[dict] = []
     for art, j in results:
@@ -262,19 +272,16 @@ def main() -> int:
 
     clusters = _aggregate_dicts(window)
 
-    # 素材パック（考察ネタ用の資料）をHTMLで書き出し、digestからリンクする。
-    # API不使用なので毎回作り直してよい。失敗してもdigest本体は出す。
+    # 記事番号(#N)だけを付ける。candidates()/number_map() は並べ替えのみで通信しない。
+    # 素材パックの毎回生成は廃止（2026-12-09）。実運用で使われず、1回13秒かかり、
+    # 400KB超のHTMLを毎回公開リポジトリにコミットしていた。特定の記事について
+    # 必要になったときは dossier.py / draft.py を手動で呼べば従来どおり作れる。
     try:
         import dossier  # 循環importを避けるためここで読み込む
-        DOSSIER_LINKS.clear()
-        DOSSIER_LINKS.update(dossier.generate_all(clusters, dossier.load_archive()))
         CAND_NO.clear()
         CAND_NO.update(dossier.number_map(clusters))
-        DRAFT_LINKS.clear()
-        DRAFT_LINKS.update(scan_drafts(clusters))
-        print(f"素材パック {len(DOSSIER_LINKS)} 件を docs/dossier/ に生成")
     except Exception as e:  # noqa: BLE001
-        print(f"  [素材パック生成スキップ] {e}")
+        print(f"  [記事番号の付与をスキップ] {e}")
 
     os.makedirs(OUT_DIR, exist_ok=True)
     out_path = os.path.join(OUT_DIR, "digest.html")
@@ -285,7 +292,25 @@ def main() -> int:
     store.append_archive(kept_new)
     store.save_seen(seen)
     print(f"\n新着 {len(kept_new)} 件 / 表示 {len(clusters)} 件（直近{MAX_AGE_DAYS}日・集約後） → {out_path}")
+    _log_cost()
     return 0
+
+
+def _log_cost() -> None:
+    """判定APIの実測トークン量と円換算を state/cost.jsonl に追記する。
+    コストを推定で語らずに、毎回の実測が積み上がるようにしておく。"""
+    try:
+        u = classifier.usage_summary()
+        if not u.get("calls"):
+            return
+        print(f"判定API実測: {u['calls']}回 / 入力{u['input']:,} + キャッシュ読み{u['cache_read']:,} "
+              f"+ 出力{u['output']:,}トークン / {u['jpy']}円（{u['jpy_per_call']}円/件）")
+        u["ts"] = int(time.time())
+        u["at"] = datetime.now(JST).strftime("%Y-%m-%dT%H:%M:%S")
+        with open(os.path.join("state", "cost.jsonl"), "a", encoding="utf-8") as f:
+            f.write(json.dumps(u, ensure_ascii=False) + "\n")
+    except Exception as e:  # noqa: BLE001
+        print(f"  [コスト記録スキップ] {e}")
 
 
 def _aggregate_dicts(items: list[dict]) -> list[dict]:
@@ -341,29 +366,8 @@ def _badge(text: str, color: str) -> str:
             f'font-size:12px;margin-right:4px">{html.escape(text)}</span>')
 
 
-# 素材パックへのリンク {正規化URL: 相対パス}。render_html 前に main() が差し込む。
-DOSSIER_LINKS: dict = {}
-# ネタ候補番号 {正規化URL: 番号}。draft.py / dossier.py の N と一致させる。
+# ネタ候補番号 {正規化URL: 番号}。dossier.py / draft.py の N と一致させる。
 CAND_NO: dict = {}
-# 生成済みの下書き {正規化URL: 相対パス}。docs/draft/ を走査して作る。
-DRAFT_LINKS: dict = {}
-
-
-def scan_drafts(items: list[dict], out_dir: str = "docs/draft") -> dict:
-    """生成済みの下書きページを探し、記事URLと結びつける。"""
-    import dossier
-    links = {}
-    if not os.path.isdir(out_dir):
-        return links
-    have = {f[:-5] for f in os.listdir(out_dir) if f.endswith(".html")}
-    for it in items:
-        key = normalize_url(it.get("url", ""))
-        did = dossier.dossier_id(it.get("url", ""))
-        if did in have:
-            links[key] = f"draft/{did}.html"
-    return links
-
-
 def _card(it: dict) -> str:
     label = it.get("label", "")
     itype = it.get("type", "その他")
@@ -387,24 +391,12 @@ def _card(it: dict) -> str:
     no = CAND_NO.get(key)
     no_b = (f'<span style="background:#333;color:#fff;padding:3px 9px;border-radius:6px;'
             f'font-size:13px;font-weight:700;margin-right:6px">#{no}</span>' if no else "")
-    dpath = DOSSIER_LINKS.get(key)
-    wpath = DRAFT_LINKS.get(key)
-    btns = []
-    if dpath:
-        btns.append(f'<a href="{dpath}" style="display:inline-block;background:#37507a;'
-                    f'color:#fff;text-decoration:none;padding:7px 12px;border-radius:8px;'
-                    f'font-size:13px;font-weight:600;margin-right:6px">📋 素材パック</a>')
-    if wpath:
-        btns.append(f'<a href="{wpath}" style="display:inline-block;background:#b3541e;'
-                    f'color:#fff;text-decoration:none;padding:7px 12px;border-radius:8px;'
-                    f'font-size:13px;font-weight:600">✍️ 下書きを見る</a>')
-    dossier_btn = f'<div style="margin-top:10px">{"".join(btns)}</div>' if btns else ""
     return f"""<article style="{style}border-radius:8px;padding:14px;margin:10px 0">
   <div style="font-size:12px;color:#666">{html.escape(it.get("source", ""))} ・ {html.escape(when)}</div>
   <h3 style="margin:6px 0"><a href="{html.escape(it.get("url", ""))}" target="_blank">{html.escape(it.get("title", ""))}</a></h3>
   <div>{no_b}{new_b}{buzz}{type_b}{chips}{label_b}</div>
   <p style="color:#444;font-size:14px;margin:8px 0 0">{html.escape(it.get("reason", ""))}</p>
-  {also}{dossier_btn}
+  {also}
 </article>"""
 
 

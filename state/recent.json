@@ -885,7 +885,8 @@
   "confidence": "高",
   "reason": "BBC（公共放送）の資金調達政策は映像・放送業界全体に関わる構造的なビジネスニュースであり、コンテンツ産業への直接的な影響が明確。政府と放送局の資金交渉、ライセンス料徴収制度の変更は業界地図を変える規模の経営課題であるため対象。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://0115765.com/archives/217042",
@@ -905,7 +906,8 @@
   "confidence": "高",
   "reason": "Cygamesの複数の主要ゲームタイトル（ウマ娘、グラブル等）でセキュリティインシデントが発生し、サービス停止・復旧未定という業務上の重大事象であり、ゲームコンテンツ企業の事業継続に直結するビジネスインパクトの速報。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03MWJJWUM2ak9SSnJqYmhCeUpQOHhLY0ZIUkJzN0oyNVJORnlnV0xTTjlFaXBYZGMwRnZySWFpcjFtQ0hHQ2FlM29uOHNRZGl3QktnV2FabW9INENvc1B0c015eHBRZw?oc=5",
@@ -925,7 +927,8 @@
   "confidence": "高",
   "reason": "アニメ映画の週末興行ランキングと実績数字（『ちいかわ』の193億円突破）が主題であり、コンテンツ×ビジネス（興行成績）が揃っているため対象。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XdEp2LTRxYVlWcVE4TlFvZmhLLXdVSGlCNm9naHFydXloVjJTb0dKelROUzloSlVmYy1hZEd2VTZEaTFOSmd5YnFKbnk5MXdZRkdaMzlJLW9zQXZ6TzE1QVVlbU5mTjJBYlE?oc=5",
@@ -946,7 +949,8 @@
   "confidence": "高",
   "reason": "アニメ制作プロセス（コンテンツ）を対象に、AIで手書きタイムシートを自動読み取る技術（AI）を開発するスタートアップが資金調達（ビジネス）を実施した速報。3分野揃う最優先記事。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXJ4WXFUWDNia29LdkdoMGRLdXpBS0lDVnZFeHpjVHl0X18xNmpBZjN3U2tIYVluYk5QaU92OTBMU193RGRhQjBJYjJ3S2VyUnVlOEY3WXFaWmZMMzhrdFFpNlg1ZHBzZHlOVjdfSDBDUkdmUjg5ZDlXM2w2NGc4eHNwSDNtOXF0?oc=5",
@@ -966,7 +970,8 @@
   "confidence": "高",
   "reason": "実写ドラマ『VIVANT』とアニメ『鬼滅』の初動興行成績を比較分析する記事で、Box office数字が主題であり、映像業界全体の興行ビジネスに関わる考察記事であるため対象。ただしアニメ関連度は『鬼滅』言及による比較軸に限定される。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/disney-plus-uk-rivals-preserved-bfi-1237244003/",
@@ -986,7 +991,8 @@
   "confidence": "中",
   "reason": "Disney+が制作した実写ドラマシリーズの複数作品をBFI国立アーカイブに寄託・保存する文化機関との提携発表。実写コンテンツだが、メディア企業と公的機関の協力枠組み・長期的なコンテンツ戦略（2年にわたる複数タイトルの保存）が主題であり、ビジネス領域に該当する。ただし数字や売上の実績値は明示されておらず、ビジネスの濃度は中程度。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://0115765.com/archives/217026",
@@ -1006,7 +1012,8 @@
   "confidence": "高",
   "reason": "ゲーム『鬼武者』の販売実績（200万本突破）が主題であり、コンテンツ×ビジネスに該当。新たに判明した売上数字が記事の中心であり、企業戦略（シリーズ再活性化）についても言及されているため対象。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/2612082z",
@@ -1026,7 +1033,8 @@
   "confidence": "高",
   "reason": "ゲーム『魔法少女ノ魔女裁判』の累計販売本数80万本達成という新規の実績数字が主題であり、コンテンツ（ゲームIP）とビジネス（販売実績）の2分野に該当する。ねんどろいどグッズの予約告知は併記されているが、主題は販売数字の報告であるため対象。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FeExyNC03ZnQ4OFVsbTMxYklVcGxjTHBDbWJnNTF6VGwwbldZdzl0dUo3NUI5UUpBbDlBbWtHUkZEbUhBSDBMdHlQSQ?oc=5",
@@ -1035,8 +1043,8 @@
   "sources": [
    "Googleニュース: アニメ 興行収入"
   ],
-  "published": "Tue, 08 Dec 2026 05:33:06 GMT",
-  "published_ts": 1796707986,
+  "published": "Tue, 08 Dec 2026 05:53:30 GMT",
+  "published_ts": 1796709210,
   "themes": [
    "コンテンツ",
    "ビジネス"
@@ -1046,7 +1054,8 @@
   "confidence": "高",
   "reason": "アニメ映画の新規に判明した興行収入4億円突破という数字が主題であり、コンテンツ×ビジネスに該当する。第2作予告の劇場上映開始は付随情報。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-focker-in-law-1236968537/",
@@ -1066,7 +1075,8 @@
   "confidence": "高",
   "reason": "実写映画『The Hunger Games: Sunrise on the Reaping』のU.K./Ireland興行成績（3週連続首位、累計£25.9M）と週末ボックスオフィスランキングが主題であり、コンテンツ×ビジネス（興行数字）に該当する。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yeTYzRzA5MWpnamhaS0RYYjI2MWx3Y0JPSFMwbVg2ekg1cF9yTjF3VDVlakJHakg1UTNZejlpcUVVSWstMGdyLWhkVEtlWEZFMW85OGYyU05UdnB4b1JTdzBuUVczMW9vaU00NkdTajg5UQ?oc=5",
@@ -1086,7 +1096,8 @@
   "confidence": "中",
   "reason": "AIを用いた長編アニメ作品の制作・受賞がコンテンツ×AI双方の主題だが、個別作品の賞受賞というイベントニュースであり、業界全体への影響・ビジネス的な数字・AI技術の権利/規制などの実質的なビジネスまたはAIの応用動向が明確でないため、グレーとした。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/dubai-40-percent-rebate-cinema-1237243979/",
@@ -1106,7 +1117,8 @@
   "confidence": "高",
   "reason": "ドバイが映像制作への税制優遇（リベート政策）を新たに発表し、映像産業への投資・誘致戦略を展開する事例であり、コンテンツ産業のビジネス（政策・インセンティブ）が主題。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/2612082v",
@@ -1127,7 +1139,8 @@
   "confidence": "高",
   "reason": "KADOKAWAとはてなが共同開発した小説創作支援AIエディタの無料オープンβテスト開始は、コンテンツ（小説執筆）×AI（生成AI活用）×ビジネス（有料プラン展開・新サービスローンチ）の3要素を満たす。KADOKAWAの出版ビジネス領域における創作ツール戦略として、また小説を書く新興層を獲得する事業施策として重要。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/the-happiest-cell-vietnam-box-office-mockingbird-pictures-1237243944/",
@@ -1147,7 +1160,8 @@
   "confidence": "高",
   "reason": "ベトナム映画『The Happiest Cell』の興行収入1,000万ドル超えと、ベトナム映画市場の2026年の好調が主題。実写映画だが、新規の興行数字が主題の報道であり、業界の市場規模・収益データもあるため対象。AIは関与していない。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/2612082w",
@@ -1167,7 +1181,8 @@
   "confidence": "高",
   "reason": "Yostarの公式通販サイトの運営会社が商号変更（Yostar Shop→StarFolio）に伴うサービス名称変更で、これはIP関連ビジネス企業の組織再編・事業体制の変更として、コンテンツ×ビジネスに該当。グッズ販売そのものの告知ではなく企業の商号・事業体の変更が主題。",
   "ts": 1796731247.977639,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dld0bWZUUU1lN3V2MWFRYXJqeHRqZ29CcmF5VGRQRkpGOVVVbzNuWTJ6YnVXVGktdkVHcG9wbno2ZGdOTGRhNGd2VnZDTDQ?oc=5",
@@ -1187,6 +1202,400 @@
   "confidence": "高",
   "reason": "ディズニー最新作の初週末の興行成績（洋画No.1）という新規の数字ニュースであり、非アニメ映像だが実写映画のBox office数字は対象条件に該当するため、コンテンツ＋ビジネスで判定対象。",
   "ts": 1796731247.977639,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://variety.com/2026/film/news/sofia-franklyn-daddy-issues-netflix-movie-1236968627/",
+  "title": "Sofia Franklyn’s ‘Daddy Issues’ to Become Netflix Movie in Michael De Luca and Pam Abdy’s First Deal at Streamer",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 08 Dec 2026 13:29:26 +0000",
+  "published_ts": 1796736566,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "書籍から映像コンテンツへの適応（映像制作）と、NetflixにおけるDE LucaとAbdyの新制作バナー下での初取引で200万ドルの買収金が明記されており、映像産業のビジネス動向（大手スタジオ幹部のNetflix移籍、制作契約）が主題であるため。",
+  "ts": 1796738405.752033,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://deadline.com/2026/12/saudi-box-office-1b-riyals-2026-milestone-1237244097/",
+  "title": "Saudi Box Office Hits 1B Riyals Milestone For First Time",
+  "source": "Deadline(Box Office)",
+  "sources": [
+   "Deadline(Box Office)"
+  ],
+  "published": "Tue, 08 Dec 2026 13:03:58 +0000",
+  "published_ts": 1796735038,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "サウジアラビアの映画興行収入が初めて10億リヤル（2億6700万ドル）を突破したという新規の市場データが主題であり、映画館数・スクリーン数などの産業インフラ拡大も記載されているため、コンテンツ×ビジネスの実績値ニュースとして対象。",
+  "ts": 1796738405.752033,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLVdMMUdNaHNDTzBsUVlQOGwyZnI2dVBBdEdKWERSNmdWOXF6QkNtU1FoNllheEZLc242eXlVSW5MdlAtU2pMMHdNUTBWR3V2bFlRSlJPNEdBWE1NNkhXRXMteVc2d0lSSmllTFZueEJGa2hlMDVDTUh4enJPNldscGVoMkJWbWhyd2tPaWtja3EzUDMzNWg2WHhocWtXaUJMaHZMTkE0MTBvNmFYOWNkUGRKNnhmYW45VkF3c3VDUks5Ykt2azZVc3JGdGlNS3ZoLW5kUWd6cHQyeVhuWEg5MHJMT3N6bnhkMEpBQk9DQlJFOEVRdjFnOTVBTkswMTA?oc=5",
+  "title": "『トイ・ストーリー５』興収100億円突破 ピクサーアニメ史上最速、シリーズ最高記録も目前 - 山陽新聞",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Mon, 07 Dec 2026 11:47:42 GMT",
+  "published_ts": 1796644062,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ピクサーアニメ（コンテンツ）の新作『トイ・ストーリー5』が興収100億円を突破したという実績数字（ビジネス）が主題であり、コンテンツ×ビジネスの基準を満たす。",
+  "ts": 1796738405.752033,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVSnpQQWpqazJUeV9PUnlpSE1OdnlTck81a0dKejQ1QTJZTDJudzR4YmxMOVFBbHNfOFpYNFpLZkVkbzE4Zy16dHllMzlNUV9TVkpjTWh1VVUyUQ?oc=5",
+  "title": "マーベル映画、AIは「まだ使っていない」 ─ ケヴィン・ファイギ、将来的な導入の可能性を否定せず - THE RIVER",
+  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
+  "sources": [
+   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
+  ],
+  "published": "Tue, 08 Dec 2026 03:16:00 GMT",
+  "published_ts": 1796699760,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "速報",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "マーベル映画という大型IPにおけるAI導入の現状・将来性をめぐるステートメントで、コンテンツ×AIの主題は明確だが、具体的なビジネス上の数字・契約・戦略転換まで及んでいない可能性が高く、単なる将来の可能性言及に留まる恐れがあるため。",
+  "ts": 1796738405.752033,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrQU9fc3BfT2NkT0JMNGpLNHJZU1NnSnhWTDhBU3ZLWHdPRl9jTUZsd2NLRnNxSnd1SHFBNUplYTFpdWdW?oc=5",
+  "title": "ワンダープラネット、生成AI活用を前提とした少数精鋭の開発体制へ 独自基盤「SEED」と人材育成を推進 - gamebiz【ゲームビズ】",
+  "source": "Googleニュース(gamebiz.jp)",
+  "sources": [
+   "Googleニュース(gamebiz.jp)"
+  ],
+  "published": "Mon, 07 Dec 2026 01:26:00 GMT",
+  "published_ts": 1796606760,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲーム開発企業が生成AIを活用した開発体制への転換（少数精鋭化）と独自AI基盤の構築を発表しており、コンテンツ制作のAI活用とそれに伴う経営/人材戦略（ビジネス）が主題であり3分野すべてが揃っている。",
+  "ts": 1796738405.752033,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://www.animenewsnetwork.com/news/2026-12-07/japan-times-japanese-government-confirms-dissolution-of-cool-japan-fund-by-2028/.244533",
+  "title": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028",
+  "source": "Anime News Network",
+  "sources": [
+   "Anime News Network"
+  ],
+  "published": "Mon, 07 Dec 2026 16:00:00 -0500",
+  "published_ts": 1796677200,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "日本の政府ファンド（Cool Japan Fund）の解散決定は、アニメ・漫画などのコンテンツ産業に対する国の支援政策・資金配分の大規模な構造変化であり、過去の投資実績（Sentai、Kadokawa等への融資記録）を含めてコンテンツ×ビジネスの両軸が主題。政策・補助金の廃止は業界全体に影響するビジネス報道。",
+  "ts": 1796738405.752033,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/2612082s",
+  "title": "『VALORANT』『リーグ・オブ・レジェンド』などのゲーム内通貨の購入時ボーナス2倍キャンペーンが12月9日1時で終了。同時刻に価格改定が実施され、PC版『VALORANT』は平均24%の値上げに",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Tue, 08 Dec 2026 08:24:31 +0000",
+  "published_ts": 1796718271,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲーム（VALORANT、リーグ・オブ・レジェンド）という基軸のコンテンツに対して、ゲーム内通貨の価格改定という企業の経営施策（マネタイズ戦略）が主題であり、コンテンツ×ビジネスの2分野が揃っている。",
+  "ts": 1796738405.752033,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPakVIeWExYVFZdjJLNlZOcU8zSDAtR2RqOWFWaGR5T0puT3NkSXhkQko1VHVqT3FYZG5QNGxFYzFGS2pS?oc=5",
+  "title": "【株式】東映アニメが軟地合い下で堅調 東海東京証券は目標株価を3800円から4060円に引き上げ - gamebiz【ゲームビズ】",
+  "source": "Googleニュース(gamebiz.jp)",
+  "sources": [
+   "Googleニュース(gamebiz.jp)"
+  ],
+  "published": "Tue, 08 Dec 2026 01:12:51 GMT",
+  "published_ts": 1796692371,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "東映アニメーションの目標株価引き上げは企業のビジネス価値評価に関わる重要な動きであり、アニメ制作企業の経営・投資判断を反映しているため、コンテンツ＋ビジネスの組み合わせで対象。ただし記事本文の詳細がないため確信度は中。",
+  "ts": 1796738405.752033,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+  "title": "Fox’s Microdrama Gamble: Analyzing Holywater Deal One Year On",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 14:00:00 +0000",
+  "published_ts": 1796738400,
+  "themes": [
+   "コンテンツ",
+   "ビジネス",
+   "AI"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Foxによるマイクロドラマ企業Holywaterへの少数株投資と200本の垂直ビデオ制作契約、IP展開（Secret Societyの劇場化検討）、AI制作スタジオの立ち上げなど、コンテンツ×ビジネス×AIが主題で、業界動向と経営戦略を深掘りした1年経過の詳細レポートである。",
+  "ts": 1796738694.329375,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://variety.com/2026/digital/news/kai-cenat-amazon-exclusive-twitch-livestreams-prime-video-1236965613/",
+  "title": "Kai Cenat Inks Major Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series and More",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 08 Dec 2026 14:00:00 +0000",
+  "published_ts": 1796738400,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "デジタルクリエイターとAmazonの複数年契約で、Twitch独占配信・Prime Videoシリーズ制作・ライセンス契約など配信ビジネスの取引が主題だが、アニメ・漫画・ゲーム・映像IPといったコアのコンテンツ領域からは外れており、また契約金額が明記されていないため確実性が中程度。",
+  "ts": 1796738694.329375,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://deadline.com/2026/12/amazo-wide-ranging-deal-livestreamer-kai-cenat-1237243580/",
+  "title": "Amazon Signs Wide-Ranging Deal With Livestreamer Kai Cenat",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 14:00:00 +0000",
+  "published_ts": 1796738400,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Amazonとライブストリーマー兼クリエイターの包括的な契約に関する記事で、Twitch・Prime Video・Amazon MGM Studiosをまたぐマルチプラットフォーム展開（コンテンツ）と、映画・テレビシリーズ制作・ライセンス契約・広告販売権などの事業・契約関係（ビジネス）が主題であり、両分野が実質的に絡んでいるため対象。",
+  "ts": 1796738694.329375,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://variety.com/2026/scene/news/rupauls-dragcon-uk-2027-all-star-cast-reveal-1236968694/",
+  "title": "RuPaul’s DragCon Officially Returns to the U.K. in 2027 With ‘All Stars’ Live Cast Reveal",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 08 Dec 2026 15:34:51 +0000",
+  "published_ts": 1796744091,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "RuPaul's Drag Raceはテレビ/配信コンテンツ（コンテンツ該当）であり、DragConイベントの開催とWOW Presents Plusへの1年サブスクリプションを含むチケット販売がビジネス的要素を示唆するが、記事の主体がイベント告知・チケット販売情報であり、経営上の実質的な取引や数字（契約金額・売上実績）が不明確で、AI要素も欠落している点で対象判定が微妙。",
+  "ts": 1796745047.157697,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/rickellis/2026/12/08/anime-takes-flight-in-expanded-crunchyroll-delta-deal-exclusive/",
+  "title": "Anime Takes Flight In Expanded Crunchyroll-Delta Deal (Exclusive)",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Tue, 08 Dec 2026 10:00:36 -0500",
+  "published_ts": 1796742036,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Crunchyroll と Delta のパートナーシップ契約（deal）に関する記事であり、アニメ配信/ライセンスビジネスの提携が主題。「expanded deal」という契約の拡大が報じられており、コンテンツ×ビジネスの2分野に該当。",
+  "ts": 1796745047.157697,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/2612083h",
+  "title": "【人気】ヤンデレ悪魔との酒飲みサバイバルゲーム『PUKEY GODDESS SHOT TRICK』発売初日にSteam同接「10万人」を突破。地獄のバーが大盛況",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Tue, 08 Dec 2026 14:23:13 +0000",
+  "published_ts": 1796739793,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲームIPの発売初日における実績数字（Steam同時接続10万人超、ウィッシュリスト100万件）が主題であり、コンテンツ＋ビジネスに該当する。ゲームの興行成績相当の数字ニュースとして対象。",
+  "ts": 1796745047.157697,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/",
+  "title": "‘Fallout Shelter: The Experiment’ Trailer: 30 Contestants Test Their Post-Apocalyptic Skills in Prime Video Reality Series",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 08 Dec 2026 15:05:21 +0000",
+  "published_ts": 1796742321,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Falloutはゲームフランチャイズに基づくコンテンツであり、Prime Videoでの配信・制作に関わるビジネス（賞金額、配信スケジュール、制作プロダクション）が主題だが、AI要素がなく、また契約金額や出資構成などの実質的な取引情報は記載されていないため、ビジネスの濃度は中程度である。",
+  "ts": 1796745047.157697,
+  "is_new": true
+ },
+ {
+  "url": "https://www.cartoonbrew.com/business/grenada-animation-industry-cultural-export-269003.html",
+  "title": "These Artists Want To Make Animation Grenada’s Next Cultural Export (EXCLUSIVE)",
+  "source": "Cartoon Brew",
+  "sources": [
+   "Cartoon Brew"
+  ],
+  "published": "Tue, 08 Dec 2026 14:48:00 +0000",
+  "published_ts": 1796741280,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "グレナダのアニメーション産業構築をめぐる政府支援・資金調達・国際パートナーシップなど、業界発展のビジネス戦略が主題であり、コンテンツ産業の形成と経営・政策が絡むため。",
+  "ts": 1796745047.157697,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/",
+  "title": "Smart Policy Decisions Made Now Will Drive the Creator Economy to New Heights in the Future (Guest Column)",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Tue, 08 Dec 2026 15:00:00 +0000",
+  "published_ts": 1796742000,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "YouTubeなどの動画制作クリエイターが構成する「creator economy」をコンテンツ産業として位置づけ、税制優遇・補助金・ビジネス支援といった経営/政策面の施策拡大を主題とするオピニオン記事。デジタルクリエイター産業の経済規模（年間600億ドル超のGDP貢献、54万人超の雇用）と政策環境の整備が中心テーマであり、コンテンツ産業のビジネス環境・経営政策が主な争点となっているため対象。",
+  "ts": 1796745047.157697,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/prime-video-andy-heyward-kartoon-studios-1237244015/",
+  "title": "Prime Video Lines Up Multi-Year Children’s & Family Programming Deal With Andy Heyward’s Kartoon Studios",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Tue, 08 Dec 2026 14:08:38 +0000",
+  "published_ts": 1796738918,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Prime VideoとKartoon Studiosによる5年間・最低25シリーズの大型配信契約であり、コンテンツ（アニメーション）とビジネス（配信契約・多年契約の取引）が主題で、配信プラットフォームの戦略転換と実績値を伝えているため。",
+  "ts": 1796745047.157697,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/gabrielalinzainescu/2026/12/08/new-york-times-330-million-letterboxd-deal-shows-why-communities-matter/",
+  "title": "New York Times’ $330 Million Letterboxd Deal Shows Why Communities Matter",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Tue, 08 Dec 2026 02:46:20 -0500",
+  "published_ts": 1796715980,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "映画プラットフォーム Letterboxd を NYT が $330 million で買収する大型M&A であり、コンテンツ（映画/映像作品の評価・コミュニティプラットフォーム）とビジネス（買収金額が明示された取引）の2分野が実質的に主題となっている。",
+  "ts": 1796745047.157697,
   "is_new": true
  }
 ]

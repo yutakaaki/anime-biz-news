@@ -9,6 +9,7 @@ from __future__ import annotations  # noqa: F404 (Python 3.9 で X | None 注釈
 
 import json
 import os
+import threading
 from dataclasses import dataclass
 
 import anthropic
@@ -19,6 +20,48 @@ from rubric import OUTPUT_SCHEMA, SYSTEM_PROMPT
 # 精度を上げたい場合は MODEL=claude-opus-4-8 等で上書き可。
 MODEL = os.environ.get("MODEL", "claude-haiku-4-5")
 _client: anthropic.Anthropic | None = None
+
+# ---- トークン使用量の実測（コストを推定で語らないため） ----
+# 単価は $/1Mトークン。cache write は入力の1.25倍、cache read は0.1倍。
+_PRICES = {  # (入力, 出力)
+    "claude-haiku-4-5": (1.0, 5.0),
+    "claude-sonnet-5-5": (3.0, 15.0),
+    "claude-opus-5": (5.0, 25.0),
+}
+USD_JPY = float(os.environ.get("USD_JPY", "155"))
+_usage_lock = threading.Lock()
+_usage = {"calls": 0, "input": 0, "output": 0, "cache_write": 0, "cache_read": 0}
+
+
+def _record_usage(resp) -> None:
+    u = getattr(resp, "usage", None)
+    if u is None:
+        return
+    with _usage_lock:
+        _usage["calls"] += 1
+        _usage["input"] += getattr(u, "input_tokens", 0) or 0
+        _usage["output"] += getattr(u, "output_tokens", 0) or 0
+        _usage["cache_write"] += getattr(u, "cache_creation_input_tokens", 0) or 0
+        _usage["cache_read"] += getattr(u, "cache_read_input_tokens", 0) or 0
+
+
+def usage_summary() -> dict:
+    """このプロセスで使ったトークンと円換算コスト。run.py が実行末に記録する。"""
+    with _usage_lock:
+        u = dict(_usage)
+    pin, pout = _PRICES.get(MODEL, (1.0, 5.0))
+    usd = (
+        u["input"] * pin
+        + u["cache_write"] * pin * 1.25
+        + u["cache_read"] * pin * 0.1
+        + u["output"] * pout
+    ) / 1_000_000
+    u["model"] = MODEL
+    u["usd"] = round(usd, 6)
+    u["jpy"] = round(usd * USD_JPY, 2)
+    u["jpy_per_call"] = round(usd * USD_JPY / u["calls"], 3) if u["calls"] else 0.0
+    return u
+
 
 
 def _get_client() -> anthropic.Anthropic:
@@ -90,6 +133,7 @@ def classify(article_text: str) -> Judgment:
         kwargs["thinking"] = tp
         kwargs["max_tokens"] = 4096
     resp = _get_client().messages.create(**kwargs)
+    _record_usage(resp)
     data = _extract_json(resp)
 
     if data is None:
@@ -101,6 +145,7 @@ def classify(article_text: str) -> Judgment:
             messages=messages,
             output_config=_OUTPUT_CONFIG,
         )
+        _record_usage(resp)
         data = _extract_json(resp)
 
     if data is None:

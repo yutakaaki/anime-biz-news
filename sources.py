@@ -89,8 +89,14 @@ GOOGLE_QUERIES_EN = [
     "AI dubbing OR localization film OR anime",
     # オピニオン/ライフスタイル面（RSS非公開の媒体はGoogleニュースのパス付きsite:で収集。
     # ペイウォールでもタイトル+概要で判定・表示できればOK）
-    "site:bloomberg.com/opinion movie OR film OR hollywood OR streaming OR anime OR AI",
-    "site:newsweek.com/opinion movie OR film OR hollywood OR anime OR AI",
+    # 「OR AI」は入れない。Bloomberg OpinionはAI金融/AI政策の論説を大量に出すため、
+    # AIの1語がmovie/film/hollywood/streaming/animeの5語を飲み込む（実測: 55件中43件が
+    # Nvidia・AI相場・AI政策、コンテンツ関連は1件のみ、採用0件）。AIを外すと1位に
+    # 「Will Netflix Stomach Costly Flops From Its New Film Label?」が来る。
+    "site:bloomberg.com/opinion movie OR film OR hollywood OR streaming OR anime",
+    # site:newsweek.com/opinion は記事を返さない（Googleニュース上は「Result Page 564 for
+    # Latest Opinion News & Archive」等の目次ページばかりで、全期間の収集実績0件）。
+    # Newsweekの論説は下の site:newsweek.com 側で拾う。
     "site:reuters.com/lifestyle",
     # コラム/深掘りが多い一般媒体を site: 指定でテーマ絞り収集
     "anime OR animation OR \"generative AI\" site:hollywoodreporter.com",
