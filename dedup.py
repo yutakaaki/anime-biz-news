@@ -133,6 +133,60 @@ def _scope_conflict(a: str, b: str) -> bool:
     return (ga and db) or (gb and da)
 
 
+# 英語の一般名詞は辞書で機械的に弱くする（手書きの一覧では追いつかないため）。
+# 2026-12-11: 手書き一覧だけでは `federal`＋`credit` の共有で
+# 「YouTubeが連邦税控除をクリエイターにも広げるよう働きかけ」(Variety) と
+# 「トランプ『連邦映画税控除は通ると思う』」(Deadline) が1束になっていた。
+# 出現頻度では分けられない（federal 9回 と godzilla 9回、children 8回 と sonic 6回が
+# 同じ帯にいる）。分かれ目は頻度ではなく語の種類＝一般名詞か固有名詞か。
+# web2 (/usr/share/dict/words) は約236,000語の英語語彙。federal/credit/special/children
+# は載っており、cenat/holywater/chiikawa/godzilla/crunchyroll は載っていない。
+# 辞書が無い環境では _WEAK_ENTITY だけで動く（挙動は緩くなるが壊れない）。
+_DICT_PATH = "/usr/share/dict/words"
+
+
+def _load_dict() -> frozenset[str]:
+    try:
+        with open(_DICT_PATH, encoding="utf-8", errors="ignore") as f:
+            return frozenset(w.strip().lower() for w in f if len(w.strip()) >= 4)
+    except OSError:
+        return frozenset()
+
+
+_ENGLISH_WORDS = _load_dict()
+
+
+def _base_forms(t: str):
+    """web2 は見出し語（原形）しか持たないので、素朴に語尾を戻した候補も試す。
+    2026-12-11: shares/renewed/platforms/layoffs/insiders/steps が辞書に無いため
+    固有名詞として扱われ、「Lioness は更新されず」が他の6本の更新ニュース全部と
+    統合される磁石になっていた。"""
+    yield t
+    if t.endswith("ies") and len(t) > 4:
+        yield t[:-3] + "y"
+    if t.endswith("es") and len(t) > 4:
+        yield t[:-2]
+    if t.endswith("s") and len(t) > 4:
+        yield t[:-1]
+    if t.endswith("ed") and len(t) > 5:
+        yield t[:-2]
+        yield t[:-1]
+    if t.endswith("ing") and len(t) > 6:
+        yield t[:-3]
+        yield t[:-3] + "e"
+    if t.endswith("er") and len(t) > 5:
+        yield t[:-2]
+    if t.endswith("ly") and len(t) > 5:
+        yield t[:-2]
+
+
+def _is_weak(token: str) -> bool:
+    """それ単独では「同一の出来事」を立証できない語か。"""
+    if token in _WEAK_ENTITY:
+        return True
+    return any(f in _ENGLISH_WORDS for f in _base_forms(token))
+
+
 def should_merge(a: str, b: str, threshold: float = 0.5) -> bool:
     """同一ニュースとみなすか。Jaccardが低くても、言い換え見出しを救うため
     「小さい方の集合に対する重なり（overlap係数）が高く、共有語が十分」なら集約する。
@@ -153,12 +207,16 @@ def should_merge(a: str, b: str, threshold: float = 0.5) -> bool:
     if overlap >= OVERLAP_MIN and inter >= MIN_SHARED and min(len(ta), len(tb)) >= 4:
         return True
     # 4文字以上の固有名（英数語）を2つ以上共有＝同一の出来事（例: MIXI＋Runway）。
-    # ただし2語とも _WEAK_ENTITY（netflix+special 等）なら別ニュースのことが多いので、
-    # 1語以上は一覧の外＝実際に出来事を特定する固有名であることを要求する。
+    # 「一般語でない語を2語以上」共有することを要求する。1語でよい設計だと、
+    # 固有名1語＋一般語1語で発火し、ある人物の名前を含む見出しがその人物の
+    # 無関係な記事を全部吸い込む磁石になる（実測2026-12-11: pattinson 1語で
+    # 「The Batman 2の発言」が007起用・Avengers再上映・Brad Pittの発言と統合、
+    # ellison 1語で「Musk勧誘」がHBO Max統合発言・決算と統合）。
+    # 実測: 直近2,500件で媒体をまたぐ発火が 660組 → 38組。
     strong = [t for t in (ta & tb) if t.isascii() and t.isalnum() and len(t) >= 4]
     if len(strong) < 2:
         return False
-    return any(t not in _WEAK_ENTITY for t in strong)
+    return sum(1 for t in strong if not _is_weak(t)) >= 2
 
 
 def cluster(titles: list[str], threshold: float = 0.5) -> list[list[int]]:

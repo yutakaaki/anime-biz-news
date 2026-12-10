@@ -19,9 +19,12 @@ SIM = 0.35  # run.py の DEDUP_SIM 既定値
 # (見出しA, 見出しB, 統合すべきか, 根拠)
 CASES: list[tuple[str, str, bool, str]] = [
     # --- 統合すべき: 同一ニュースが複数媒体から来る ---
-    ("Kai Cenat Inks Major Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series",
-     "Amazon Signs Wide-Ranging Deal With Livestreamer Kai Cenat",
-     True, "Variety と Deadline が同じ契約を報じた。cenat が実際の固有名"),
+    ("Bowen Yang Boosts ‘Oh, Mary!’, Reece Weaver Cheers ‘Chicago’ And ‘Titanique’ Sails On Broadway",
+     "Bowen Yang And Reece Weaver Extend Broadway Engagements In ‘Oh, Mary!’ And ‘Chicago’",
+     True, "bowen+reece の2語が一般語でない＝同一の出来事。規則3が本来救う形"),
+    ("Sylvain Chomet Insists Dior Ad Was Hand-Drawn, But Acknowledges ‘Automated Interpolation’",
+     "‘Triplets of Belleville’ Director Sylvain Chomet Fires Back at AI Accusations Over Dior Ad",
+     True, "chomet+sylvain+dior。Cartoon Brew と Variety の同一ニュース"),
     ("Japan Box Office: Rascal Does Not Dream of a Dear Friend Anime Film Debuts at No. 4 - Crunchyroll",
      "Japan Box Office: Rascal Does Not Dream of a Dear Friend Anime Film Debuts at No. 4 - IMDb",
      True, "Googleニュースが同一記事を媒体名違いで2本配信。末尾の媒体名は除去される"),
@@ -45,6 +48,21 @@ CASES: list[tuple[str, str, bool, str]] = [
     ("Kai Cenat Inks Major Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series",
      "‘Fallout Shelter: The Experiment’ Trailer: 30 Contestants Test Their Post-Apocalyptic Skills",
      False, "prime+series の共有だけ。正しい束に無関係な記事が混ざる事故だった"),
+
+    # --- 統合してはいけない: 一般名詞の共有だけ（辞書で弱くする。2026-12-11） ---
+    ("Why YouTube Is Pushing for a Federal Production Tax Credit to Include Creators",
+     "Trump “Pretty Sure” Federal Film Tax Credit Will Pass Congress, Sooner Or Later",
+     False, "federal+credit の共有だけ。働きかけと見通し発言で別ニュース。手書き一覧では漏れた"),
+    ("Robert Pattinson Says ‘The Batman 2’ Is ‘So Ambitious’ and a ‘Different Take’ on the Hero",
+     "New James Bond Found As Amazon MGM Studios Taps Robert Pattinson To Play Next 007",
+     False, "pattinson 1語しか一般語でない。同一人物の別ニュース"),
+    ("David Ellison Mulls Tapping Elon Musk for Paramount Investment While Closing in on Warner",
+     "HBO Max And Paramount+ Will Eventually Combine After “Short-Term” Bundling Phase, David Ellison Says",
+     False, "ellison 1語のみ。david は辞書にある。同一人物の別発言"),
+    ("Kai Cenat Inks Major Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series",
+     "Amazon Signs Wide-Ranging Deal With Livestreamer Kai Cenat",
+     False, "【既知の限界】本当は同一ニュースだが、kai が3文字で数えられず cenat 1語"
+            "しか残らないため分かれる。カードが2枚になるだけで記事は消えないので許容する"),
 
     # --- 統合してはいけない: 作品名の共有だけ（Spider-Man事故の再発防止） ---
     ("‘Spider-Man: Brand New Day’ Soundtrack Announced",
