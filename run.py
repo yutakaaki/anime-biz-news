@@ -44,7 +44,11 @@ from sources import all_feeds
 OUT_DIR = os.path.join(os.path.dirname(__file__), "outputs")
 PER_FEED_LIMIT = int(os.environ.get("PER_FEED_LIMIT", "15"))
 MAX_CLASSIFY = int(os.environ.get("MAX_CLASSIFY", "60"))  # 1回の新規判定件数の上限（安全弁）
-SIM = float(os.environ.get("DEDUP_SIM", "0.35"))          # タイトル類似のしきい値
+SIM = float(os.environ.get("DEDUP_SIM", "0.35"))          # タイトル類似のしきい値（表示時の集約）
+# 判定前に「既出だから判定しない」と切るときのしきい値。表示時より厳しくする。
+# 表示の誤統合は「報道媒体」行から辿れるが、ここでの誤判定は記事が判定されず
+# seen に記録されて二度と現れない。損失が非対称なので別のしきい値にしている。
+SKIP_SIM = float(os.environ.get("SKIP_SIM", "0.60"))
 MAX_AGE_DAYS = int(os.environ.get("MAX_AGE_DAYS", "2"))   # これより古い記事は除外（既定=昨日と今日）
 JUDGE_WORKERS = int(os.environ.get("JUDGE_WORKERS", "4")) # 判定を並列実行するワーカー数（高速化）
 RUN_TIMEOUT = int(os.environ.get("RUN_TIMEOUT", "900"))   # 実行の時間上限(秒)。超えたら自己強制終了（ハング対策）
@@ -188,7 +192,7 @@ def main() -> int:
             n_old += 1
             continue
         # 既に窓にある採用済みストーリーと同一 → その媒体リストに加算（＝話題度が増える）
-        hit = next((it for it in window if dedup.is_similar(art.title, it["title"], SIM)), None)
+        hit = next((it for it in window if dedup.is_duplicate(art.title, it["title"], SKIP_SIM)), None)
         if hit is not None:
             # 続報が既存カードより新しいときは吸収せず、判定に回して独立したカードにする。
             # （吸収して見出しだけ差し替えると、理由・媒体名は前の記事のまま残り、
@@ -203,7 +207,7 @@ def main() -> int:
             n_buzz += 1
             continue
         # 過去に判定して落とした(対象外)ニュースの別媒体 → 判定せずスキップ
-        if any(dedup.is_similar(art.title, t, SIM) for t in recent_seen_titles):
+        if any(dedup.is_duplicate(art.title, t, SKIP_SIM) for t in recent_seen_titles):
             seen[key] = {"title": art.title, "source": art.source, "label": "重複スキップ", "ts": now}
             n_dup += 1
             continue

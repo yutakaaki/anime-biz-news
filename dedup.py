@@ -219,6 +219,32 @@ def should_merge(a: str, b: str, threshold: float = 0.5) -> bool:
     return sum(1 for t in strong if not _is_weak(t)) >= 2
 
 
+SKIP_SIM = 0.60  # 判定前の重複スキップ用のしきい値（表示時の集約より厳しい）
+
+
+def is_duplicate(a: str, b: str, threshold: float = SKIP_SIM) -> bool:
+    """判定前に「これは既出だから判定しない」と切るための重複判定。
+
+    should_merge（表示時の集約）より意図的に厳しく、Jaccard だけで見る。
+    重なり係数の救済・固有名2語の救済は使わない。
+
+    理由は損失の非対称性（2026-12-11の監査で判明）:
+    表示時の誤統合はカードが1枚にまとまるだけで、「報道媒体」行から元記事に
+    辿れる。一方こちらの誤判定は記事が判定にすら回らず seen に記録されるので
+    二度と現れない。実測では過去21日の重複スキップ963件のうち865件が
+    別ニュースで、「【週末アニメ映画ランキング】魔法使いの夜 興行収入4.5億円」が
+    「金曜ロードショーに興行収入51億円超えのアニメが登場」と同一視されて
+    消えていた（共有は興行収入・億円・登場の定型句だけ。日本語を2文字刻みで
+    比べるため、4文字の熟語1つで MIN_SHARED=3 を満たしてしまう）。
+    """
+    if _scope_conflict(a, b):
+        return False
+    ta, tb = tokens(a), tokens(b)
+    if not ta or not tb:
+        return False
+    return len(ta & tb) / len(ta | tb) >= threshold
+
+
 def cluster(titles: list[str], threshold: float = 0.5) -> list[list[int]]:
     """貪欲法でタイトルを近接クラスタにまとめ、各クラスタのインデックス列を返す。"""
     n = len(titles)

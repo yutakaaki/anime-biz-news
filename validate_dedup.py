@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import sys
 
-from dedup import should_merge
+from dedup import SKIP_SIM, is_duplicate, should_merge
 
 SIM = 0.35  # run.py の DEDUP_SIM 既定値
 
@@ -81,8 +81,42 @@ CASES: list[tuple[str, str, bool, str]] = [
 ]
 
 
+# 判定前の重複スキップ（is_duplicate）。表示時より厳しいことを固定する。
+# (見出しA, 見出しB, スキップすべきか, 根拠)
+SKIP_CASES: list[tuple[str, str, bool, str]] = [
+    ("【週末アニメ映画ランキング】「魔法使いの夜」興行収入4.5億円で2位、"
+     "「装甲騎兵ボトムズ 灰色の魔女」1.7億円で3位に初登場",
+     "今日、金曜ロードショーに日本興行収入51億円超えの大ヒットミュージカルアニメが登場",
+     False, "国内興行ランキングが定型句（興行収入・億円・登場）だけで消えていた事故"),
+    ("キャラクタービジネスの隆盛 - WWDJAPAN",
+     "TVアニメ「描くなるうえは」 2027年1月8日より毎週金曜24時30分から放送開始！メインビジュアル解禁！",
+     False, "共通するのは「アニメ」周辺の語だけ。判定に回すべき記事が消えていた"),
+    ("South Korean Animation Studios See $50 Million In Potential North American Business",
+     "North American Anime, Manga Releases, November 15-21",
+     False, "韓国アニメ産業の市場規模が、北米の配信予定リストと同一視されていた"),
+    ("‘Avengers: Doomsday’ $270M+ Opening Is Highest Pic Ever On NRG Tracking; ‘Dune 3’ Eyes $100M",
+     "Kindergarten Wars Anime's Video Reveals More Staff, ado's Opening Song, April Debut",
+     False, "興行の予測が無関係なアニメの制作発表と同一視されていた"),
+    ("ポケモン短編アニメ18作品、12月18日から配信 ディズニープラスで新作『ネギガナイトとピチューの冒険』来年配信 - 産経ニュース",
+     "ポケモン短編アニメ18作品、12月18日から配信 ディズニープラスで新作『ネギガナイトとピチューの冒険』来年配信",
+     True, "同一記事が媒体名の有無だけ違って2回来た。これは切って良い"),
+    ("テレビ朝日が生成AIによるCM第2弾を作成！HISとコラボし、“AI映像×スポーツ実写映像”のハイブリッド型に挑戦 - テレ朝POST",
+     "テレビ朝日が生成AIによるCM第2弾を作成！HISとコラボし、“AI映像×スポーツ実写映像”のハイブリッド型に挑戦（テレ朝POST） - ｄメニューニュース",
+     True, "同一プレスリリースの転載。これは切って良い"),
+]
+
+
 def main() -> int:
     bad = 0
+    for a, b, want, note in SKIP_CASES:
+        got = is_duplicate(a, b, SKIP_SIM)
+        if got != want:
+            bad += 1
+            print(f"NG [判定前スキップ] 期待={'スキップ' if want else '判定に回す'} "
+                  f"実際={'スキップ' if got else '判定に回す'}")
+            print(f"   A: {a}")
+            print(f"   B: {b}")
+            print(f"   根拠: {note}\n")
     for a, b, want, note in CASES:
         got = should_merge(a, b, SIM)
         if got != want:
@@ -91,7 +125,8 @@ def main() -> int:
             print(f"   A: {a}")
             print(f"   B: {b}")
             print(f"   根拠: {note}\n")
-    print(f"{len(CASES) - bad}/{len(CASES)} 件一致" + ("" if bad else " ✅"))
+    total = len(CASES) + len(SKIP_CASES)
+    print(f"{total - bad}/{total} 件一致" + ("" if bad else " ✅"))
     return 1 if bad else 0
 
 
