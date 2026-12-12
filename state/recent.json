@@ -1,194 +1,5 @@
 [
  {
-  "url": "http://animationbusiness.info/archives/17275",
-  "title": "東映アニメがベトナムに新スタジオ設立 大泉、フィリピンに続く拠点を目指す",
-  "source": "アニメーションビジネス・ジャーナル",
-  "sources": [
-   "アニメーションビジネス・ジャーナル"
-  ],
-  "published": "Thu, 10 Dec 2026 03:09:29 +0000",
-  "published_ts": 1796872169,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "東映アニメーションの海外スタジオ設立は企業の経営戦略（VISION2030で売上目標2000億円、制作体制1.5倍拡充）に基づく事業展開であり、アニメ制作拠点という明確なコンテンツ産業への投資決定。中期経営計画に連動した具体的なビジネス戦略の実行であるため、コンテンツ＋ビジネスで対象。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/makkal-kaavalan-k-manikandan-birla-studios-censorship-1237246344/",
-  "title": "‘Makkal Kaavalan’ Producers Win Battle With CBFC Over Modifying Ambedkar’s Name",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Thu, 10 Dec 2026 03:30:06 +0000",
-  "published_ts": 1796873406,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "タミル語映画の検閲撤回とスタジオの公式声明という映像コンテンツの制作・配給をめぐる規制問題が主題で、AIは関わらないが、映画業界の検閲規制と創作の自由というビジネス/表現をめぐる構造的な議論が含まれるため、コンテンツ×ビジネスに該当します。ただし実写映画でありインドの地域的な検閲ニュースのため確信度は中程度です。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/feature/butcher-and-blackbird-movie-news-adaptation-updates-1237246317/",
-  "title": "Everything We Know About Amazon MGM’s ‘Butcher & Blackbird’ Film Adaptation So Far",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Thu, 10 Dec 2026 02:20:27 +0000",
-  "published_ts": 1796869227,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "小説の映画化プロジェクトであり、キャスト・制作スタッフ・配信プラットフォーム（Amazon Prime Video）が具体的に報じられているコンテンツ×ビジネス案件だが、契約金額や出資構成などの数字が無く、事実上は「制作発表」に近い内容のため。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.forbes.com/sites/dbloom/2026/12/09/incentivized-hollywood-shows-rise-40-but-us-bill-a-game-changer/",
-  "title": "Bigger State Filming Incentives Helping, But U.S. Bill ‘A Game Changer’",
-  "source": "Forbes(Hollywood)",
-  "sources": [
-   "Forbes(Hollywood)"
-  ],
-  "published": "Wed, 09 Dec 2026 14:42:35 -0500",
-  "published_ts": 1796845355,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "映像制作産業（TV/映画制作）における州レベルのインセンティブ政策がハリウッドの競争力と制作地選定に与える影響について、業界関係者の発言を交えた分析記事であり、映像産業の経営・投資・政策に関わるビジネスニュースとして該当。ただしAIは含まれず、非アニメ実写コンテンツだが業界全体の構造的な議論であるため対象とする。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.animenewsnetwork.com/news/2026-12-09/j-novel-club-announces-print-releases-for-the-oblivious-saint-cant-contain-her-power-nia-liston-/.244629",
-  "title": "J-Novel Club Announces Print Releases for The Oblivious Saint Can't Contain Her Power, Nia Liston, More Titles",
-  "source": "Anime News Network",
-  "sources": [
-   "Anime News Network"
-  ],
-  "published": "Wed, 09 Dec 2026 16:30:34 -0500",
-  "published_ts": 1796851834,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "J-Novel Clubによるライトノベル/小説作品の印刷版リリース発表であり、出版ビジネスの新作展開を伝える記事。コンテンツ（文学作品）とビジネス（出版契約・リリース発表）が含まれるため対象。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.denfaminicogamer.jp/news/2612102c",
-  "title": "「東方Project」原作19タイトルがSteamで20%～30%オフに。『東方紅魔郷：New Classic』はSwitch版など含めて初セール、二次創作タイトルも対象",
-  "source": "電ファミニコゲーマー",
-  "sources": [
-   "電ファミニコゲーマー"
-  ],
-  "published": "Thu, 10 Dec 2026 03:48:20 +0000",
-  "published_ts": 1796874500,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ゲームIPの東方Projectが複数タイトルセール対象となり、新作『東方紅魔郷：New Classic』は発売後初のセールで複数プラットフォーム対応、価格・割引率などビジネス的な販売施策が主題。コンテンツ（ゲームIP）とビジネス（販売戦略・価格情報）が揃っている。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/twin-peaks-video-game-david-lynch-estate-mark-frost-approval-1237246289/",
-  "title": "‘Twin Peaks’ Video Game Has David Lynch Estate & Mark Frost’s “Seal Of Approval”",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Thu, 10 Dec 2026 02:03:50 +0000",
-  "published_ts": 1796868230,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "人気TVシリーズ『Twin Peaks』のビデオゲーム化プロジェクトが、Lynch遺産とMark Frost本人の承認を得て発表された事案。コンテンツ（TV作品のゲーム化）＋ビジネス（複数スタジオの提携・ゲーム開発契約）の2分野が主題であり、条件を満たす。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CeVVFbS1MbG9fNWdRTlliTDNfVDlISDQwRGRCUDEwRTdzS09QX3F6bmlUUHhSOE9tMlVvTmxyT2c1SzBDblZGdFdWSElXTUxWOTFJMFBsclptdllySHJrbmExR1cxeEZXUlVpbkdidlBsbTVGRk84aGFyN0hkQ3c?oc=5",
-  "title": "映画『VIVANT』、“58億円突破”も『鬼滅』『国宝』超えは難しい？ 「初動型」とは言い切れない興行を徹底分析（All About） - Yahoo!ニュース",
-  "source": "Googleニュース: アニメ 興行収入",
-  "sources": [
-   "Googleニュース: アニメ 興行収入"
-  ],
-  "published": "Thu, 10 Dec 2026 02:20:00 GMT",
-  "published_ts": 1796869200,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映画の興行成績（58億円）が主題で、過去作との比較分析や興行パターンの考察を含む新規の数字ニュースであり、非アニメでも興行実績値は対象に該当するため。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-  "title": "Book-To-Movie Adaptations Coming Out In 2027",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Thu, 10 Dec 2026 01:37:04 +0000",
-  "published_ts": 1796866624,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映画の2027年の映画化作品リスト記事であり、複数の新作映画の公開日が具体的に報道されている。これはBox office関連ニュースと同様に、映像産業の新作スケジュール・興行スケジュール情報であり、コンテンツ×ビジネス領域の対象。ただし個別作品の制作発表/キャスティング情報が主体ではなく、業界全体の映画公開スケジュール情報として取り扱う。",
-  "ts": 1796878849.925676,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://variety.com/2026/film/news/born-of-the-tide-directors-ai-changes-animated-filmmaking-1236971425/",
   "title": "‘Born of the Tide’ Directors Explain How AI Changes Animated Filmmaking: ‘AI Can Break That Linear Process’",
   "source": "Variety",
@@ -313,8 +124,8 @@
   "confidence": "中",
   "reason": "実写映画（Bond/007）のメガフランチャイズに関わる監督・俳優の起用検討ニュースだが、業界地図を変える大型M&A・戦略転換には該当しておらず、制作発表・キャスティング段階の噂記事と見受けられ、判定が微妙なため。",
   "ts": 1796922043.680106,
-  "is_new": true,
-  "updated": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/tv/global/see-saw-films-and-fifth-season-partnering-on-tv-slate-1236971091/",
@@ -902,7 +713,8 @@
   "confidence": "高",
   "reason": "ゲームIPのキャラクター配信とゲーム販売数の実績値（800万本突破）が主題であり、コンテンツとビジネスの両分野に該当する。AIは関与していない。",
   "ts": 1797008445.740245,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10aDVtY0tBd3MyRXFDYzZfdWd3LWpldTY4TUVxclJQTjhZUEJLb2RrT2JCSjktOUkwY3cxVXBZellWemI0THZJNC1sUkhybkdWVUQ5WA?oc=5",
@@ -922,7 +734,8 @@
   "confidence": "高",
   "reason": "アニメ劇場作品の新たに判明した興行収入実績値（5.7億円突破・シリーズ歴代最高）が主題であり、コンテンツ＋ビジネスの組み合わせで対象。来場者特典は付随情報。",
   "ts": 1797008445.740245,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://0115765.com/archives/217400",
@@ -943,7 +756,8 @@
   "confidence": "高",
   "reason": "韓国のAIスタートアップ3社の審査・表彰がテーマで、Millennial Worksはアニメ・ゲーム・K-POPなどのIP×AI活用による体験ビジネス、SconAIは翻訳AI、METABANKはECプラットフォーム向けAI技術と、それぞれの事業性・市場展開・技術を掘り下げ分析している。コンテンツ（IP連携、エンターテイメント）×AI×ビジネス（導入実績、事業展開、市場評価）の3分野が揃う最優先対象。",
   "ts": 1797008445.740245,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/jk-rowling-skip-hbo-harry-potter-series-premiere-london-1237246533/",
@@ -963,7 +777,8 @@
   "confidence": "高",
   "reason": "ハリウッドメジャー（HBO）が進める映像化プロジェクト『ハリー・ポッター』シリーズの世界初上映イベントに関する報道であり、セキュリティ対応や制作の政治的問題など業界の経営・戦略的課題を含む大型メディアニュースのため、コンテンツ＋ビジネスで対象。",
   "ts": 1797008445.740245,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/kalaichik/2026/12/11/franchises-dominate-60-of-announcements-at-the-2026-game-awards/",
@@ -983,7 +798,8 @@
   "confidence": "中",
   "reason": "ゲーム業界の大型イベント（The Game Awards 2026）での発表内容が主題であり、既存フランチャイズ（Ace Attorney、BioShock、The Witcher）の新作が全体の60%を占めるという業界トレンド・ビジネス動向を報じているため、コンテンツ＋ビジネスで対象。ただしAIは言及されておらず、記事の詳細度が不明なため信頼度は中程度。",
   "ts": 1797008445.740245,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/2612115t",
@@ -1003,7 +819,8 @@
   "confidence": "高",
   "reason": "ゲームIPの開発プロジェクトにおいて、パブリッシャーの撤退という経営上の重大な動きが主題であり、コンテンツ（ゲーム/IP）とビジネス（契約終了・資金調達・投資判断）の2分野が明確に該当する。",
   "ts": 1797008445.740245,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.cartoonbrew.com/business/european-animation-animar-quotas-media-budget-270456.html",
@@ -1023,7 +840,8 @@
   "confidence": "高",
   "reason": "欧州アニメーション業界の団体が、ストリーミング企業への投資義務化やEU予算保護を求める政策提言を行った記事。アニメーション制作・配信というコンテンツ産業と、規制・予算・ビジネス政策が主題であり、コンテンツ×ビジネスの2分野に該当する。",
   "ts": 1797008445.740245,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UamVqd1d2SVlhcjZJYWJHME5kLUxuV2N6OHp2ZVh1WFR0RkVuV3ZNTVM3Y2IxR0RwLWlNZlo1SkhYLWc1cEZTQmQwajdCck9hZ0ttaUF3?oc=5",
@@ -1043,6 +861,329 @@
   "confidence": "高",
   "reason": "アニメ映画の興行成績（Box office）を主題とした記事であり、実績の数字ニュースはアニメコンテンツ×ビジネスに該当する対象範囲です。",
   "ts": 1797008445.740245,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
+  "title": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Sat, 12 Dec 2026 03:58:32 +0000",
+  "published_ts": 1797047912,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "映画祭がAI生成映画を上映しないという方針宣言であり、映像コンテンツ業界のAI問題（著作権侵害、創作への脅威）が主題。AIが記事の中心であり、コンテンツ×AIの該当事例。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
+  "title": "‘Zero A.D.: The Birth Of Christ’ Has More Blessings Than ‘Reaping’ At B.O. With $13M+ No. 1 Opening – Update",
+  "source": "Deadline(Box Office)",
+  "sources": [
+   "Deadline(Box Office)"
+  ],
+  "published": "Fri, 11 Dec 2026 21:51:00 +0000",
+  "published_ts": 1797025860,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "実写映画の週末興行ランキングと各作品の興行収入（Box office）の数字が主題であり、非アニメ映像でも興行実績データは対象。複数作品の週末興収・累計興収・順位が具体的に報道されている。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://www.cartoonbrew.com/newsletter/lord-game-awards-reveals-garfields-2d-return-270475.html",
+  "title": "Lord & Miller ‘Hail Mary’ BTS; Game Awards Reveals; ‘Garfield’s’ 2D Return",
+  "source": "Cartoon Brew",
+  "sources": [
+   "Cartoon Brew"
+  ],
+  "published": "Fri, 11 Dec 2026 17:05:35 +0000",
+  "published_ts": 1797008735,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "その他",
+  "label": "グレー",
+  "confidence": "低",
+  "reason": "アニメーション制作技術やゲーム・アニメの新作発表が中心だが、Phil LordとChris Millerへのインタビューにおける「animation techniques」の詳細が不明で、生成AIなど具体的なAI技術が主題か明確でなく、ビジネス（興行数字や契約金額）も不明なため確実な判定が困難。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://0115765.com/archives/217499",
+  "title": "終盤の秋アニメ、中間時点で『薬屋』が最多再生を記録！週間では“7連続首位”の独走…続く注目の続編作とは",
+  "source": "アニメ業界ニュース(0115765)",
+  "sources": [
+   "アニメ業界ニュース(0115765)"
+  ],
+  "published": "Sat, 12 Dec 2026 03:08:50 +0000",
+  "published_ts": 1797044930,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ABEMAの配信プラットフォームにおけるアニメの再生数ランキング実績を主題とした記事であり、複数作品の視聴データという具体的なビジネス指標が報道されている。コンテンツ（アニメ）とビジネス（配信成績・視聴実績の数字）が揃っている。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlJCdk1seDJIMTRiMGgxZzY2YVhXSU1mem5XVGlOWjFmWG56UWxXcktjVi1QVlVhdWl4Vzk3bTREMjdramtENUF5dHp5VDZFVWhoazRPTXVvWE13VkhQcF9odjMtVG1PV3VvSWhLMmFkTnJLeml0dlZya09FS1VmRDVEVHA2QXplT2dja012WjJDZw?oc=5",
+  "title": "Tekedia Capital backs AI dubbing startup Familiar Labs - Dealroom",
+  "source": "Google News: AI dubbing OR localization film OR anime",
+  "sources": [
+   "Google News: AI dubbing OR localization film OR anime"
+  ],
+  "published": "Fri, 11 Dec 2026 17:20:57 GMT",
+  "published_ts": 1797009657,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "AI吹き替えスタートアップへの資金調達で、映像産業向けのAI技術活用（コンテンツ×AI×ビジネス）が主題であり、業界トレンドを示す投資ニュースとして最優先対象に該当します。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUEwS1BCam52Y1lNLVRodk9OREdfNXZoY0x4Ml9ZN19YVVlyZzk1bDlNRmlQTWJkSWs0ay1pc0dDVHdqaVZKWlNQbkJGemprRTd6M1RrYkdZUXFJTjUzRUdTRmZ6a1d5Ujk4UzNxVXZQeHJPcW9DNDBjaGNYNUpaTThwUEFKQWl3NENxQnZhR3YtS1YzcVRYZnQyM0hNbkpONjZaXzhCd25RclJpMU82ZTJVTThzZlk?oc=5",
+  "title": "Europe’s Animation Producers Call for Streaming Quotas for Cartoons, Kids’ Content - The Hollywood Reporter",
+  "source": "Googleニュース(hollywoodreporter.com)",
+  "sources": [
+   "Googleニュース(hollywoodreporter.com)"
+  ],
+  "published": "Fri, 11 Dec 2026 11:10:03 GMT",
+  "published_ts": 1796987403,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "欧州のアニメーション制作者がストリーミングサービスのアニメ・キッズコンテンツのクォータ（規制）を要求する政策ニュースであり、コンテンツ業界のビジネス・規制環境に直結する業界全体の重要な動きであるため。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/",
+  "title": "Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Sat, 12 Dec 2026 03:41:00 +0000",
+  "published_ts": 1797046860,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "Nickelodeonの新作ゲーム発表とCrunchyrollのEpic Games Storeでのゲーム配信展開が主題であり、いずれもコンテンツ(ゲーム・IP)とビジネス(配信契約・サービス提携)が明確に絡むため。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/indie-films-opening-the-debut-ink-george-michael-faith-tour-1237248525/",
+  "title": "‘The Debut’, ‘Ink’, George Michael Concert Film Lead Indie-Fueled Weekend Ahead Of “Dunesday” – Specialty Preview",
+  "source": "Deadline(Box Office)",
+  "sources": [
+   "Deadline(Box Office)"
+  ],
+  "published": "Fri, 11 Dec 2026 21:00:00 +0000",
+  "published_ts": 1797022800,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "複数の映画作品の週末興行ランキング予測と興行数字（ボックスオフィス情報）を扱った記事であり、新作映画の興行成績・興行予測がニュースの中心。コンテンツ（映画）とビジネス（興行）が主題であるため対象。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://www.cartoonbrew.com/feature-film/project-hail-mary-lord-miller-animation-spider-verse-270414.html",
+  "title": "Animation’s Influence On ‘Project Hail Mary’ And What Phil Lord And Chris Miller Are Taking Back To ‘Spider-Verse’",
+  "source": "Cartoon Brew",
+  "sources": [
+   "Cartoon Brew"
+  ],
+  "published": "Fri, 11 Dec 2026 16:58:24 +0000",
+  "published_ts": 1797008304,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "深掘り",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "Phil LordとChris Millerによるアニメーション制作手法と実写映画『Project Hail Mary』の制作プロセスに関するインタビュー記事。コンテンツ（アニメーション・映画制作）が主軸だが、AI要素は「previs（プリビジュアライゼーション）」や「virtual stage（バーチャルステージ）」技術への言及に限定的で、AIが記事の中心ではなく技術ツールの背景言及に近い。ビジネスの実績数字や取引はなく、映像制作の創作プロセスに関する深い考察が主題。コンテンツ+AI の組み合わせは微妙なため、慎重に再確認が必要。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
+  "title": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9",
+  "source": "Anime News Network",
+  "sources": [
+   "Anime News Network"
+  ],
+  "published": "Fri, 11 Dec 2026 15:00:00 -0500",
+  "published_ts": 1797019200,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ映画『まどか☆マギカ』の北米興行展開（劇場上映日程、初週末興収939百万円など実績数字）が主題であり、コンテンツ×ビジネスに該当する。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOM2J6azNWR1ZnVnhabWN5LWI0TVJzSy1rS0xhQXU5NF9OXzF4WEh1X3hVcC1jZkNVd1oyQTA2Xy1pVE9tRXFxelliNjhBSXU4NFBpSDRSZ2Q?oc=5",
+  "title": "TOONIQ、East Venturesからプレシード調達。アニメ制作の手書きタイムシートをAIで読み取り - Brand New Creativity",
+  "source": "Googleニュース: AI 映像制作 OR アニメ制作",
+  "sources": [
+   "Googleニュース: AI 映像制作 OR アニメ制作"
+  ],
+  "published": "Sat, 12 Dec 2026 01:30:03 GMT",
+  "published_ts": 1797039003,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ制作企業TOONIQが、AI技術を用いて手書きタイムシートを読み取るソリューションの開発に向け、東京のベンチャーキャピタルEast Venturesからプレシード調達を実施した。コンテンツ制作プロセスの効率化を目指すAI活用であり、資金調達という明確なビジネス取引が主題であるため、3分野すべてが該当する。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/film/news/larry-karaszewski-scott-alexander-screenwriters-press-club-1236972935/",
+  "title": "Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Sat, 12 Dec 2026 01:37:31 +0000",
+  "published_ts": 1797039451,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "映画脚本家の40年キャリア、アワード受賞、作品群（Ed Wood、Big Eyes等）を巡る業界での位置付けと創作哲学についての深掘りインタビュー。映像コンテンツ産業における脚本家としてのビジネス的地位・キャリア構築の話が主題であり、コンテンツ×ビジネスに該当する。ただし数字や取引の具体性は薄い。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/oscar-ballots-out-irwin-winkler-interview-notes-on-season-1237247314/",
+  "title": "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’ Producer – Notes On The Season",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Sat, 12 Dec 2026 00:30:00 +0000",
+  "published_ts": 1797035400,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "映画業界の国際化とアカデミー賞投票プロセスの変化を深掘りした記事。Academy賞の投票メカニズムと国際映画の台頭傾向が主題であり、映像産業のビジネス構造（会員拡大、投票権改革）に関わる。ただしAIが無く、アニメ・漫画でなく実写映画中心のため、コンテンツ+ビジネスに留まる。業界地図を変える構造的な変化（AMPAS改革、グローバル化戦略）を扱い、興行や市場動向に関わる内容であるため対象とする。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/261212d",
+  "title": "『Warframe』太陽系ごと追加する超大型アプデ「Tau」実装により、Steam同接数「18万人」を超える。ノワール探偵風のWARFRAME「Brysco」とバディを組み、100万チップを賭けたギャンブルに挑む",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Sat, 12 Dec 2026 01:20:45 +0000",
+  "published_ts": 1797038445,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲームIPの大型アップデート実装に伴うSteam同接数18万9837人の新規数字が主題であり、これはゲーム業界のビジネスパフォーマンス指標として有意な記事。コンテンツ（ゲーム）とビジネス（同接数の実績値）が揃っている。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/261212c",
+  "title": "『Path of Exile 2』正式リリース開始、基本プレイ無料になりSteamの同接数は「57万人」を超え大盛況。最大6人で協力プレイできるハクスラ・アクションRPG、異常なまでのキャラビルドが楽しめる",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Fri, 11 Dec 2026 23:04:28 +0000",
+  "published_ts": 1797030268,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲームIPの正式リリースに伴うSteam同接数57万人超の数字ニュース、基本無料化、マルチプラットフォーム展開など、ゲーム産業のビジネス動向（市場反応・プレイヤー数の実績値）が主題となっており、コンテンツ×ビジネスの対象基準を満たす。",
+  "ts": 1797051648.757173,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43azNTM3p4RnBRTHpna0RqZEVockwxdDVOVFJkcko2WFFod1ZmU3Y5d28tbXFZSkVsNmhDM3RyVThJOElmUFpYRU5xb1B2YWtBeWdydg?oc=5",
+  "title": "「世界のちいかわ」「200億行って欲しい」映画『ちいかわ』興行収入193.8億円突破、新規場面カットにも「ほんと尊い」の声 - ABEMA TIMES",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Fri, 11 Dec 2026 09:43:00 GMT",
+  "published_ts": 1796982180,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ映画『ちいかわ』の実績興行収入193.8億円という新たに判明した数字が主題であり、コンテンツ×ビジネスの2分野に該当する。ファン反応の付随言及は本質に影響しない。",
+  "ts": 1797051648.757173,
   "is_new": true
  }
 ]
