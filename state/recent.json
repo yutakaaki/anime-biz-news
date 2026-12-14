@@ -22,91 +22,6 @@
   "updated": false
  },
  {
-  "url": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
-  "title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Sat, 12 Dec 2026 16:44:29 +0000",
-  "published_ts": 1797093869,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "Box Officeの興行成績（金額・ランキング・土日予想）が主題であり、映像コンテンツ（映画）のビジネス実績を報じているため、コンテンツ×ビジネスに該当する速報。",
-  "ts": 1797094850.4774342,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://0115765.com/archives/217582",
-  "title": "『崩壊スターレイル』『FF7』コラボがサプライズ発表、ティファが参戦へ！2027年夏頃に開催決定",
-  "source": "アニメ業界ニュース(0115765)",
-  "sources": [
-   "アニメ業界ニュース(0115765)"
-  ],
-  "published": "Sat, 12 Dec 2026 09:15:47 +0000",
-  "published_ts": 1797066947,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "ゲームIPのコラボレーション発表で、コンテンツ性が明確（ゲーム × IPキャラ参戦）。ただしビジネス的な取引金額・契約内容や売上の数字が明記されていないため、ビジネス判定は「提携発表」の経営的関連性に基づくもので、AIは実質的に関わっていない。コンテンツ+ビジネスの2分野のため対象に該当するが、ビジネス色の厚みが限定的なため信頼度は中程度。",
-  "ts": 1797094850.4774342,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.forbes.com/sites/timlammers/2026/12/12/i-play-rocky-builds-awards-season-momentum-as-film-shifts-to-digital-this-week/",
-  "title": "‘I Play Rocky’ Builds Awards Season Momentum As Film Shifts To Digital This Week",
-  "source": "Forbes(Hollywood)",
-  "sources": [
-   "Forbes(Hollywood)",
-   "Googleニュース(forbes.com)"
-  ],
-  "published": "Sat, 12 Dec 2026 05:00:00 -0500",
-  "published_ts": 1797069600,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "実写映画の配信プラットフォームへの移行（デジタルストリーミング開始）という配信ビジネスの動きであり、コンテンツとビジネスが該当。ただし配信開始告知が主体のため、ビジネスの実質性（契約金額・配信権売上等）が薄い可能性がある。",
-  "ts": 1797094850.4774342,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWdsbkh1Z3hYS0JROHRVekoySXdiang0NHNrcXVGMHMycENsYzBhSFh0aUR4Ylh1T0g3UWxBZVJXM3dTVnpRT1JwZk5fWHhmclE1aW1YeEM3Xy1rVGJKVkloVnVCUmRkN1ZOU1UyVzMwb19FNmJjZ3R1aUxOZm82UFZlT0V4Y3ZHT2ROSFZCUE1IeXdIN2VHMll4QXhrMF9FMkxaWThnamE3NVRBNU9nckw0akpOZ0dheXpKLWJn?oc=5",
-  "title": "Movie Studio A24 Is Thinking Big. Its Fans Seem to Prefer Small - Bloomberg.com",
-  "source": "Googleニュース(bloomberg.com/opinion)",
-  "sources": [
-   "Googleニュース(bloomberg.com/opinion)"
-  ],
-  "published": "Sat, 12 Dec 2026 13:00:11 GMT",
-  "published_ts": 1797080411,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "A24は実写映画スタジオだが、同社の事業戦略・経営方針（大型化とファン層の嗜好のギャップ）を掘り下げた分析記事であり、映像産業のビジネス動向として対象。ただしAIは含まれないため、themes=コンテンツ+ビジネスに限定。",
-  "ts": 1797094850.4774342,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://www.forbes.com/sites/veronicavillafane/2026/12/12/dmelo-en-secreto-first-look-prime-video-sets-2027-premiere/",
   "title": "‘Dímelo En Secreto’ First Look: Prime Video Sets 2027 Premiere",
   "source": "Forbes(Hollywood)",
@@ -144,27 +59,6 @@
   "label": "対象",
   "confidence": "高",
   "reason": "アニメ第1期の無料配信は、ゲームサービス停止中のファン対応・ビジネス施策であり、コンテンツ配信とビジネス上の対応が主題である。ただし既存作品の無料放送告知に過ぎず、新規の興行数字や契約金額はないため、AIは themes に含まない。",
-  "ts": 1797138059.046218,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHdaUDJYY0JSZ2o1NU91dFdLTWF6NWVnaFNORDJhSE1KN2pSb25CUXdjUDJfNHMyUGNlWXJxdEVnam00bTFuZVh4cGJnLXp3S3F3RG4wTVlOZmZVSWhRdW5GOVA4dFJyU3JySXZUMHQ1VDdLTG90V0JwUUhNYXpCSTVhSzMzRjhET0NTbEJod2RJellvX0FJdThWdw?oc=5",
-  "title": "Trump’s TikTok Arch Is the Perfect Symbol - Bloomberg",
-  "source": "Googleニュース(bloomberg.com/opinion)",
-  "sources": [
-   "Googleニュース(bloomberg.com/opinion)"
-  ],
-  "published": "Sat, 12 Dec 2026 13:00:07 GMT",
-  "published_ts": 1797080407,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "その他",
-  "label": "グレー",
-  "confidence": "低",
-  "reason": "TikTokは動画配信プラットフォームのコンテンツインフラに該当するが、記事がオピニオン/シンボル解釈に重点を置いており、実際のコンテンツビジネス（興行・契約・市場データ）の具体的な記述が不明なため確認が必要。",
   "ts": 1797138059.046218,
   "is_new": false,
   "updated": false
@@ -629,7 +523,8 @@
   "confidence": "高",
   "reason": "韓国の興行成績週末ランキングで複数のアニメ作品（クレヨンしんちゃん、ちいかわ）の新規Box Office数字が主題となっており、コンテンツ×ビジネス（興行成績の数字ニュース）に該当する。",
   "ts": 1797238845.7120261,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LMWU0U0FTcy1pY25ZXzM2Mk5Sa0laaDd2U3FHWEx5dkkzdHFWdlJ2Zjh6VnpEZ1hXWkg4QUdKUS01QVRES3VLdFk2Q2J5NDM0NFpyRklueXl0TXZmcExsNHBFN3RjQzlranc?oc=5",
@@ -649,7 +544,8 @@
   "confidence": "中",
   "reason": "生成AIを活用したアニメプラットフォームの新機能開設であり、コンテンツ×AI要素があるが、プラットフォームの機能追加告知であり、実際の利用者・作品数・ビジネス成績などの実績データが記載されていない可能性が高く、ビジネス的実質性が不明確であるため。",
   "ts": 1797238845.7120261,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/",
@@ -669,7 +565,8 @@
   "confidence": "高",
   "reason": "中国の週末興行ランキングと各作品の興行収入（興行数字）が主題であり、コンテンツ（映画）とビジネス（Box office実績）の両分野に該当するため対象。",
   "ts": 1797238845.7120261,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hRk5QdUJDRXg1RHI3ZXBQWWlRVW0tM19GRkc2OV9tVGhjUFg3M2NPejFzOGRZbnF0bVh4NG5kSHpHMVJY?oc=5",
@@ -689,7 +586,8 @@
   "confidence": "高",
   "reason": "東映アニメがベトナムに製作子会社を設立するという海外進出・経営戦略のビジネスニュースであり、アニメ制作企業の組織拡大と国際展開が主題。コンテンツ産業のビジネス動向に該当する。",
   "ts": 1797238845.7120261,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/",
@@ -709,7 +607,8 @@
   "confidence": "高",
   "reason": "韓国配信サービスWatchaの経営危機と買収（Kinolights傘下、3.2M ドル）が主題であり、コンテンツ（配信プラットフォーム・映像配信事業）とビジネス（M&A・債権処理・市場競争）の2分野が該当する。",
   "ts": 1797238845.7120261,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/261214n",
@@ -729,7 +628,8 @@
   "confidence": "中",
   "reason": "電子書籍セールの告知だが、出版社の販売施策（割引販売）で数字や取引実績ではなく、コンテンツ販促の一案内であり、記事主体は『書籍の発売・販売チャネルの告知』にあたるため対象外との判断もあるが、電子書籍市場の出版ビジネス動向として一定の価値があり確信が持てないため留保。",
   "ts": 1797238845.7120261,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/261214m",
@@ -749,7 +649,8 @@
   "confidence": "中",
   "reason": "ゲーム保存活動はコンテンツ産業に関連するが、記事の主体がカンファレンスのイベント開催告知であり、実質的な保存戦略や事業方針の詳細が不明確で、ビジネスの主題としても弱い。ただしセガの保存活動という企業の文化的・経営的戦略が言及されているため、取りこぼし最小化の観点からグレーとする。",
   "ts": 1797238845.7120261,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
@@ -769,6 +670,407 @@
   "confidence": "中",
   "reason": "実写映画の続編制作完了のニュースで、コンテンツに該当するが、ビジネス的には制作発表・キャスティング・撮影完了の段階であり、興行数字や配給契約などの実質的なビジネス情報は薄い。ただし大型スタジオ（Searchlight Pictures傘下）の映画制作であり、既存の大ヒット作の20年後の続編という業界的な関心事なので対象に含める。",
   "ts": 1797238845.7120261,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/",
+  "title": "AMC Theatres Seeing $100M+ Combined Presales Record For ‘Doomsday’ & ‘Dune 3’",
+  "source": "Deadline(Box Office)",
+  "sources": [
+   "Deadline(Box Office)"
+  ],
+  "published": "Mon, 14 Dec 2026 11:55:00 +0000",
+  "published_ts": 1797249300,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "米国大手映画館チェーンAMCが大型映画2作品の前売り券が1億ドル超という興行実績を発表した記事。映像コンテンツ（実写映画）の新規興行成績データが主題であり、ビジネス面での重要な数字ニュースに該当するため対象。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://www.animenewsnetwork.com/news/2026-12-14/japan-video-game-rankings-november-30-december-6/.244737",
+  "title": "Japan's Video Game Rankings, November 30-December 6",
+  "source": "Anime News Network",
+  "sources": [
+   "Anime News Network"
+  ],
+  "published": "Mon, 14 Dec 2026 11:15:00 -0500",
+  "published_ts": 1797264900,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲーム（コアなコンテンツ領域）の販売ランキングと売上実績を報じた記事であり、コンテンツ＋ビジネスに該当する。ゲーム市場の数字ニュースとして対象。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96WkZRdjZndnlnUXJVLTQ2XzhLeW5sTkhacTZlb1RMeXViNHdjLTQyWHdIdTdnUlF2bzRDbG5wenlsZE1wODR3WEliOG96U3NMVS1GeDNhMkxvYWdMdklGclZYc3NOdWR1LVBWblVYNXJtWHA0alhoWlRGZzFFUkE?oc=5",
+  "title": "『劇場版 薬屋のひとりごと』公開3日間で興行収入11億円、観客動員74万人突破（リアルサウンド） - Yahoo!ニュース",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Mon, 14 Dec 2026 03:29:31 GMT",
+  "published_ts": 1797218971,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ映画（薬屋のひとりごと）の新規興行成績（3日間で11億円、74万人動員）という実績値が主題であり、コンテンツ×ビジネスの2分野を満たすため対象。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/paultassi/2026/12/14/wednesday-season-3s-release-date-fixes-netflixs-season-2-decision/",
+  "title": "‘Wednesday’ Season 3’s Release Date Fixes Netflix’s Season 2 Decision",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Mon, 14 Dec 2026 11:01:59 -0500",
+  "published_ts": 1797264119,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Netflixの配信戦略（シーズン2の問題解決）と作品リリース計画が主題で、実写ドラマだがプラットフォームのビジネス上の重要な方針変更に該当し、メディア大手の配信戦略転換として対象とする。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://www.cartoonbrew.com/feature-film/james-a-castillo-spanish-horror-villanueva-feature-debut-270533.html",
+  "title": "Oscar-Shortlisted ‘The Quinta’s Ghost’ Director James A. Castillo Sets Spanish Folk Horror ‘Villanueva’ As Feature Debut",
+  "source": "Cartoon Brew",
+  "sources": [
+   "Cartoon Brew"
+  ],
+  "published": "Mon, 14 Dec 2026 14:59:32 +0000",
+  "published_ts": 1797260372,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "スペインの制作会社が人気グラフィックノベルを原作とした長編アニメーション映画を開発中という制作発表であり、同時に大手プロデューサーの参加による制作投資・提携の話題であるため、コンテンツとビジネスの両軸が該当する。ただし具体的な契約金額や興行予測は記載されていない。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://animeanime.jp/article/2026/12/14/105636.html",
+  "title": "「超かぐや姫！」「我々は宇宙人」「ちいかわ」 …2026年アニメ映画の現状は？ “ヒットアニメ”の変化を考える【藤津亮太のアニメの門V 137回】",
+  "source": "アニメ！アニメ！",
+  "sources": [
+   "アニメ！アニメ！"
+  ],
+  "published": "2026-12-14T10:45:03Z",
+  "published_ts": 1797245103,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "2026年のアニメ映画市場を3つのゾーン（ヒットアニメ、インディーアニメ、オリジナル企画）に分類し、興行成績の数字（『ちいかわ』193億円、『コナン』137億円、『超かぐや姫！』36億円、『我々は宇宙人』5億円突破など）と市場トレンドの変化を詳細に分析した深掘り記事であり、アニメ映画業界のビジネス構造と興行ランドスケープの変質を主題としている。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://0115765.com/archives/217833",
+  "title": "『ウマ娘』ワールドツアー、次回は韓国ソウル！総勢17名出走決定、VIP席は約5.7万円〜　LA公演はビザ取得できず中止に",
+  "source": "アニメ業界ニュース(0115765)",
+  "sources": [
+   "アニメ業界ニュース(0115765)"
+  ],
+  "published": "Mon, 14 Dec 2026 11:52:27 +0000",
+  "published_ts": 1797249147,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "人気アニメIPのワールドツアーイベント（コンテンツ）について、チケット価格、座席種別、特典内容、JTBとのツアー企画といった販売・ビジネス情報が主題であり、コンテンツ×ビジネスの2分野に該当するため。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kbmdDOHRrUVZhN09GYnRjWHdzS3RrQkZpaEluR2RBbXVIQ0pPRi0yc3FzT01uYkVKWlB4X0ZQMElJQ3BuY1VoZ19B?oc=5",
+  "title": "「劇場版 薬屋のひとりごと 亡妃の秘宝」観客動員74万人、興収11億円の大ヒットスタート！ オールナイトニッポンとのコラボ特番の放送が決定 - 映画.com",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Mon, 14 Dec 2026 02:39:16 GMT",
+  "published_ts": 1797215956,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ劇場版の新規に判明した初週末興行成績（動員74万人・興収11億円）が主題であり、コンテンツ×ビジネスの実績数字ニュースとして対象。コラボ特番の告知は付随情報。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/postcards-from-italy-nicole-wallace-first-look-prime-video-1237249529/",
+  "title": "‘Postcards From Italy’: First Look At Nicole Wallace In Prime Video Series",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Mon, 14 Dec 2026 16:10:05 +0000",
+  "published_ts": 1797264605,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Prime Videoのイタリア発オリジナルドラマシリーズの制作発表で、配信プラットフォームの新作投資と国際制作戦略が主題。ただし主な内容が出演俳優プロフィールと過去作の成績実績（枕）であり、新作自体の具体的なビジネス取引情報に乏しい点で確度が中程度。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTVR3MGdwczEyM2dDQkQ2NG1CU0ZsQUZuNmNmQ0YyYUk0cGQwVGRVbFJpU3pRYUZCSGdILVFsTUZSLWZ3SUVKdkZVbGRGYUFsVWRqbHBzU0hoTjBOZUJZRDNUcFVpakFmUDBSNVBaek12SDhyLWxHNEZ4d1JEM1VLbWZTd0Y4WDBsVnJpYlEzZzIzQXRfbXhRSHlDUHJsTUk2ZVFyaFU2czRyWl9oSWdieHl4cDdXQTliUEdv?oc=5",
+  "title": "Godzilla Is Ready to Take a Bite Out of London and Beyond as Toho Unveils European Headquarters - The Hollywood Reporter",
+  "source": "Googleニュース(hollywoodreporter.com)",
+  "sources": [
+   "Googleニュース(hollywoodreporter.com)"
+  ],
+  "published": "Mon, 14 Dec 2026 11:30:41 GMT",
+  "published_ts": 1797247841,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "東宝がゴジラなどのIPを中心にロンドンに欧州本部を設立するという企業の経営展開・海外進出のニュースであり、コンテンツ（映画/キャラクターIP）とビジネス（本部設立・海外戦略）が主題となっているため対象。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0R6YUQ1UlVQWVhiUm1aVzAtSmdzMU11YzhOQzd2eTdPd3B2YWFRVnhpV2FmdnZNQ21LVG4tRHlBTG4tcG5fUzB0OWxqbjRfREs3VnYwNXUxZ01nX0tBc29EOVVLZFFINkt4Q1Jha21pUURSeVhtSXVQRE41Rzh3Vkx3RW1GSmk2SWpGRzhiSWRMZmlQTUY4Z1VSd2pudHVwckh0RDVvVWJ6RHNSNDdyYzU1QkNJdw?oc=5",
+  "title": "Comcast Weighs Changing Name Of Its Peacock Streaming Service - Bloomberg",
+  "source": "Googleニュース(bloomberg.com)",
+  "sources": [
+   "Googleニュース(bloomberg.com)"
+  ],
+  "published": "Sun, 13 Dec 2026 23:45:01 GMT",
+  "published_ts": 1797205501,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "Comcastの大手配信プラットフォームPeacockのブランド戦略変更は、映像配信業界の経営判断・市場戦略として該当するビジネスニュースであり、コンテンツ配信企業の重要な戦略転換を伝えているため。ただし本文が抜粋で詳細が不明なため確信度は中。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/paultassi/2026/12/14/heres-when-the-avengers-doomsday-rotten-tomatoes-review-score-is-live/",
+  "title": "Here’s When The ‘Avengers: Doomsday’ Rotten Tomatoes Review Score Is Live",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Mon, 14 Dec 2026 09:35:27 -0500",
+  "published_ts": 1797258927,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "大型映像制作（Marvel映画）の興行関連情報（Rotten Tomatos スコア発表）は実写でもコンテンツ×ビジネスに該当し、興行成績・市場反応のデータとして業界重要ニュースのため。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/261215o",
+  "title": "BABYMETALが『フォートナイト』に登場！代表曲「ギミチョコ！！」の新リミックスをゲーム内の無料コンサートでお披露目",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Mon, 14 Dec 2026 15:00:44 +0000",
+  "published_ts": 1797260444,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "音楽アーティスト（BABYMETAL）がゲーム（フォートナイト）とのコラボコンサートを開催する企画であり、コンテンツ×ビジネスに該当。ただしAIは記事に実質的に含まれていない（Kulture社がAI技術に触れているが記事の主題ではない）。グッズ・告知の枠を超え、複数プラットフォーム（フォートナイト・Spotify）での配置、新規制作のリミックス、スポンサーシップ的な取り組みが示されており、IPマーケティング・エンタメビジネスの実質があるため対象。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/the-greatest-showman-the-musical-extends-run-2028-1237249492/",
+  "title": "‘The Greatest Showman The Musical’ Extends Run To 2028",
+  "source": "Deadline",
+  "sources": [
+   "Deadline"
+  ],
+  "published": "Mon, 14 Dec 2026 15:22:26 +0000",
+  "published_ts": 1797261746,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "映画IPをベースにした舞台作品（コンテンツ）の公演延長・ランプアップが発表され、興行ビジネスの拡大（2028年まで延長、満席需要）が主題だが、非アニメ実写映画原作の舞台化であり、AI要素やアニメ業界との関連性がないため、コンテンツ×ビジネスの2分野のみ該当。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://www.animenewsnetwork.com/news/2026-12-14/spy-family-tops-oricon-comic-ranking-for-november/.244741",
+  "title": "SPY×FAMILY Tops Oricon's Comic Ranking for November",
+  "source": "Anime News Network",
+  "sources": [
+   "Anime News Network"
+  ],
+  "published": "Mon, 14 Dec 2026 09:15:00 -0500",
+  "published_ts": 1797257700,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "漫画売上の新規実績値（SPY×FAMILYが11月のオリコン漫画ランキングで1位、464,076部販売）が主題であり、コンテンツ（漫画）とビジネス（売上数字）の両分野が該当する。ただしAIは関係ないため3分野には至らない。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/2612142g",
+  "title": "【大人気】ヴィクトリア朝の都市を「探偵」として駆けるオープンワールドRPG『白銀の城』全世界累計DL数が「1100万」を突破！好調な滑り出し",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Mon, 14 Dec 2026 14:46:43 +0000",
+  "published_ts": 1797259603,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ゲームIPの全世界累計DL数1100万という新規の実績数字が主題であり、コンテンツ×ビジネスに該当する。リリース直後の好調な成績報告なので速報扱い。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ndFhpcXlSTGliMEo0UzJVYUpWRHBkZnVFckRpcW5ROUs2M0x6cXVadlppMmtzZ05naXhQRWFBV1NqYndKYUhWMW9zRWthUVY5YkZ6dUlDUUVDQQ?oc=5",
+  "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開3日で興収11億突破。一部グッズは受注販売へ - 電撃オンライン",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Mon, 14 Dec 2026 11:29:00 GMT",
+  "published_ts": 1797247740,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ劇場版の新規興行収入数字（3日で11億円突破）が主題であり、コンテンツ×ビジネスに該当。グッズ情報は付随的。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/hughmcintyre/2026/12/14/fleetwood-macs-greatest-hits-celebrates-a-rare-chart-landmark/",
+  "title": "Fleetwood Mac’s ‘Greatest Hits’ Celebrates A Rare Chart Landmark",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Mon, 14 Dec 2026 08:00:00 -0500",
+  "published_ts": 1797253200,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "音楽アルバムのBillboard 200チャート滞在8年という興行/実績数字が主題であり、コンテンツ×ビジネスに該当するが、映像（映画・TV・アニメ）ではなく音楽であるため、映像産業への直接的な影響は限定的。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://www.animenewsnetwork.com/news/2026-12-14/witch-on-the-holy-night-part-3-novel-tops-oricon-light-novel-ranking-for-november/.244742",
+  "title": "Witch on the Holy Night: Part 3 Novel Tops Oricon's Light Novel Ranking for November",
+  "source": "Anime News Network",
+  "sources": [
+   "Anime News Network"
+  ],
+  "published": "Mon, 14 Dec 2026 08:15:00 -0500",
+  "published_ts": 1797254100,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ライトノベルの販売部数ランキングという売上実績の数字ニュースであり、コンテンツ（ライトノベル・漫画・アニメ映画）とビジネス（販売数・興行成績）が主題。アニメ映画の北米公開情報も含まれており、基準を満たす。",
+  "ts": 1797267646.250098,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vNTBHTjQtWnhRZVhYNktyakpTVzhzbHdXeXlWWWM1bHlSd2JXY0ZMN3gwT1R3RGtYS3hPYWp5R1Rudm0zMzZXY3A3TnR5TjQ?oc=5",
+  "title": "『VIVANT』福澤克雄監督、生成AI時代のドラマ作り「全然先のわからないものを作らないと」 - オリコンニュース",
+  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
+  "sources": [
+   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
+  ],
+  "published": "Mon, 14 Dec 2026 11:05:00 GMT",
+  "published_ts": 1797246300,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "深掘り",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "実写ドラマ監督のインタビューで生成AI時代の制作姿勢が主題だが、AIは言及や哲学的考察の範囲で、具体的なAI技術導入・ビジネス動向・業界規制の実質的な記事とは言い切れないため。ビジネス関連情報も判明していない。",
+  "ts": 1797267646.250098,
   "is_new": true
  }
 ]
