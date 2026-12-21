@@ -18,8 +18,8 @@
   "confidence": "高",
   "reason": "米国興行成績（Box office）の新規実績値が主題。ハリウッド大型映画の初週末プレビュー興収の記録を報じており、実写映画でも興行数字ニュースは対象。",
   "ts": 1797570049.364963,
-  "is_new": true,
-  "updated": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
@@ -40,91 +40,6 @@
   "confidence": "高",
   "reason": "実写映画『Avengers: Doomsday』の海外興行初日の売上が1億ドルを超えたという新規の興行成績ニュースであり、各地域の記録的な数字を詳細に報道している。非アニメだが興行成績の数字ニュースは対象。",
   "ts": 1797570049.364963,
-  "is_new": true,
-  "updated": true
- },
- {
-  "url": "https://www.forbes.com/sites/timlammers/2026/12/18/avengers-doomsday-eyes-as-much-as-380-million-in-opening-weekend/",
-  "title": "‘Avengers: Doomsday’ Eyes As Much As $380 Million In Opening Weekend",
-  "source": "Forbes(Hollywood)",
-  "sources": [
-   "Forbes(Hollywood)"
-  ],
-  "published": "Fri, 18 Dec 2026 21:47:23 -0500",
-  "published_ts": 1797648443,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映画だが初週末興行収入の数字ニュースであり、映像産業の興行ビジネスを扱う記事のため対象。コンテンツ（映画）とビジネス（Box office/興行成績の数字）が主題。",
-  "ts": 1797656455.251542,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
-  "title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Sat, 19 Dec 2026 01:51:27 +0000",
-  "published_ts": 1797645087,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "SkydanceとXboxの提携拡大によるHaloとWarcraftの映像化プロジェクト（ゲームIP原作のコンテンツ開発）と、企業間の戦略的パートナーシップ契約（ビジネス）が主題であり、コンテンツ×ビジネスの2分野を備えている。",
-  "ts": 1797656455.251542,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/indie-fillms-opening-la-gradiva-to-hold-a-mountain-tutu-1237254338/",
-  "title": "Cannes Prize Winner ‘La Gradiva’, Oscar-Shortlisted ‘To Hold A Mountain’ Open In Limited Release Amid Holiday Tentpole Crush – Specialty Preview",
-  "source": "Deadline(Box Office)",
-  "sources": [
-   "Deadline(Box Office)"
-  ],
-  "published": "Fri, 18 Dec 2026 18:30:00 +0000",
-  "published_ts": 1797618600,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "映画の限定公開スケジュール・興行スクリーン数・ボックスオフィス情報が主題であり、複数作品の上映館数・公開戦略を報じた興行成績・市場情報の速報。コンテンツ（映画）とビジネス（興行・公開戦略）が揃う。ただしAIは関連せず、非アニメ実写映画だが興行数字がメイン報道のため対象。",
-  "ts": 1797656455.251542,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QbGlmUzVxMEIwQkpqeXRhWGNSNHJGbklmQWJRTEU1amtTeFlBTU1uZzFXNFJua0Z1TTZZWTRDS3lVbF9vSTVLREpGMA?oc=5",
-  "title": "映画『ちいかわ』制作のサイバーエージェント、興収195億円でも影響は「わずか」理由は“出資していない”ため 藤田会長が見解 - オタク総研",
-  "source": "Googleニュース: アニメ 興行収入",
-  "sources": [
-   "Googleニュース: アニメ 興行収入",
-   "Googleニュース: アニメ 製作委員会 出資"
-  ],
-  "published": "Sat, 19 Dec 2026 03:03:17 GMT",
-  "published_ts": 1797649397,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメ映画『ちいかわ』の興収195億円という新たな実績数字と、制作企業サイバーエージェントの経営的影響（出資の有無による収益への反映）をめぐる会長の見解が主題であり、コンテンツ×ビジネスの実績情報として該当する。",
-  "ts": 1797656455.251542,
   "is_new": false,
   "updated": false
  },
@@ -151,69 +66,6 @@
   "updated": false
  },
  {
-  "url": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
-  "title": "Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Sat, 19 Dec 2026 01:55:08 +0000",
-  "published_ts": 1797645308,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ゲーム（HaloおよびWarcraft）というコアなIP・コンテンツを中心に、Skydanceとxboxの映画・テレビ化契約という大型提携・ビジネス取引が主題であり、コンテンツ＋ビジネスを満たすため対象。AIは関与していない。",
-  "ts": 1797656455.251542,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://0115765.com/archives/218423",
-  "title": "映画『ちいかわ』制作のサイバーエージェント、興収195億円でも影響は「わずか」理由は“出資していない”ため　藤田会長が見解",
-  "source": "アニメ業界ニュース(0115765)",
-  "sources": [
-   "アニメ業界ニュース(0115765)"
-  ],
-  "published": "Fri, 18 Dec 2026 21:00:30 +0000",
-  "published_ts": 1797627630,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメ映画『ちいかわ』の興行収入195億円という新規の数字が主題であり、同時にサイバーエージェントの企業業績への影響度を論じたビジネスニュースであるため、コンテンツ×ビジネスに該当する。制作と製作の区別を通じて、興行収益がグループにいかに反映されるかという経営的観点が中心。",
-  "ts": 1797656455.251542,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.forbes.com/sites/timlammers/2026/12/18/why-dune-part-three-will-follow-streaming-strategy-of-previous-film/",
-  "title": "Why ‘Dune: Part Three’ Will Follow Streaming Strategy Of Previous Film",
-  "source": "Forbes(Hollywood)",
-  "sources": [
-   "Forbes(Hollywood)"
-  ],
-  "published": "Fri, 18 Dec 2026 14:51:11 -0500",
-  "published_ts": 1797623471,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "実写映画『Dune: Part Three』の配信戦略に関する記事で、ストリーミング配信プラットフォームへの展開時期という「いつ・どこで見られるか」の取引条件に言及しているため、映像コンテンツとビジネス（配信戦略）が主題と判断される。ただし本文が短く、具体的な契約金額や市場規模などの数字が明示されていないため、信頼度は中程度。",
-  "ts": 1797656455.251542,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
   "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
   "source": "Variety",
@@ -230,48 +82,6 @@
   "label": "対象",
   "confidence": "高",
   "reason": "北米興行成績の新規数字（『Avengers: Doomsday』の初日18000万ドル、初週末予想3億7700万ドルなど）が主題であり、映像産業の興行ビジネスに関する速報であるため。",
-  "ts": 1797699658.767102,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1IaVlKcENURURYX29maGRIeHIxUDRXb0VaX2p3MWg3M3I1MFQ4eXB6aXdMdVdsLVIyRGFaZWtZRXdDTTRt?oc=5",
-  "title": "アニメ制作のSILVER LINK.、第2四半期(7～9月)決算は制作単価の改善が奏功し営業利益7800万円と黒字転換 - gamebiz【ゲームビズ】",
-  "source": "Googleニュース: アニメ制作会社 決算 OR 買収",
-  "sources": [
-   "Googleニュース: アニメ制作会社 決算 OR 買収"
-  ],
-  "published": "Fri, 18 Dec 2026 22:14:03 GMT",
-  "published_ts": 1797632043,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメ制作会社の決算発表で、営業利益という経営数字が主題であり、コンテンツ（アニメ制作）とビジネス（決算・営業利益）の両分野が該当するため。",
-  "ts": 1797699658.767102,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.newsweekjapan.jp/articles/-/343813",
-  "title": "「ゴジラ-0.0」世界興収200億円突破…東宝は「日本のディズニー」になれるか 岡田禎子（個人投資家、ファイナンシャル・プランナー）",
-  "source": "Newsweek日本版",
-  "sources": [
-   "Newsweek日本版"
-  ],
-  "published": "2026-12-19T08:30:00+09:00",
-  "published_ts": 1797636600.0,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "映画『ゴジラ-0.0』の世界興収200億円突破という新規の実績数字が主題であり、東宝の経営戦略・業績への影響を分析する記事。コンテンツ（映画制作・配給）とビジネス（興行収入・決算・株価・業績予想）が明確に主題となっており、基準を満たす。",
   "ts": 1797699658.767102,
   "is_new": false,
   "updated": false
@@ -377,48 +187,6 @@
   "label": "対象",
   "confidence": "中",
   "reason": "漫画/アニメコンテンツ（真田十勇士）とAI映像制作が結合した記事で、AI技術が制作に実質的に関わっていることが明白であり、コンテンツ×AI案件として対象に該当する。ただし本文の詳細が不足しているため確度は中程度。",
-  "ts": 1797699658.767102,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczZ1YkRvRFR2R2pvRHFNWTZmQTU3Y1hXWmJiVmJsZ2JYS0ZISE5sWTc0VzVnakRxTi0yaXVNTkt6c1J6ajVqX24tSzhxOWhwWThZOVRJRy1Ka3Y3cEhqS2FoSGtLQWF0S1hXZlpyVGdBVGs2LW5SM3NfNG5mUVRXUERHck9zMXNWZ01uYy12T2JlcEdjVVpMcDd3Y3V6dHhCbi04cWl3SWdpT21peUlwTHFOZw?oc=5",
-  "title": "US lawmakers press FIFA for details on Netflix World Cup deal - Reuters",
-  "source": "Googleニュース(reuters.com)",
-  "sources": [
-   "Googleニュース(reuters.com)"
-  ],
-  "published": "Fri, 18 Dec 2026 22:15:33 GMT",
-  "published_ts": 1797632133,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "FIFAワールドカップ（スポーツコンテンツ）とNetflixの配信契約（配信権/ビジネス取引）が主題であり、コンテンツ×ビジネスに該当する。ただし映像業界のAIやアニメ・ゲーム等の中核IPではなく、実写スポーツ放映権の政治的/規制的側面の報道であるため、業界地図を変える大型取引として対象とした。",
-  "ts": 1797699658.767102,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://forbesjapan.com/articles/detail/109915",
-  "title": "マーケット 2026.12.19 大作『アベンジャーズ』と『デューン』が同日公開、大幅増益への期待がIMAX株を押し上げる可能性",
-  "source": "Forbes JAPAN",
-  "sources": [
-   "Forbes JAPAN"
-  ],
-  "published": "2026-12-19T12:30:00+09:00",
-  "published_ts": 1797651000.0,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "『アベンジャーズ』と『デューン』の公開初週末興行収入（合計約1615億円超の予測値、先行上映での実績9500万ドルなど）が主題であり、映像コンテンツの興行成績という新たに判明した数字ニュースに該当。IMAXへの影響も含めた業界のビジネス動向を扱っている。",
   "ts": 1797699658.767102,
   "is_new": false,
   "updated": false
@@ -696,7 +464,8 @@
   "confidence": "高",
   "reason": "実写映画2作品の初週末興行収入（$365M、$78M）という新規の数字ニュースが主題であり、業界のBox office実績報道として対象。非アニメだが、映像作品の興行成績数字は選別基準に該当する。",
   "ts": 1797786068.861973,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://www.forbes.com/sites/hughmcintyre/2026/12/20/noah-kahan-could-earn-the-hunger-games-franchise-its-first-oscar-nom/",
@@ -716,7 +485,8 @@
   "confidence": "中",
   "reason": "『ハンガー・ゲーム』は映画IPであり映像コンテンツだが、記事主体はアカデミー賞ノミネーション可能性という業界評価・映画業績（ビジネス/名声）の推測。ただし、既知情報の可能性と推測の濃度により信頼度は中程度。",
   "ts": 1797786068.861973,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://0115765.com/archives/218595",
@@ -736,7 +506,8 @@
   "confidence": "中",
   "reason": "アニメ『ウマ娘』の全話無料配信はコンテンツの配信施策（コンテンツ軸）であり、ゲームサーバー障害という経営上の事象への対応策（ビジネス）として位置付けられているため。ただし記事の主体が『配信の告知』であり、実績数字やライセンス契約の金額が主題ではないため、ビジネスの要素は中程度。",
   "ts": 1797786068.861973,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/261220w",
@@ -756,7 +527,8 @@
   "confidence": "高",
   "reason": "ライトノベル原作のゲーム化作品の発売決定とクラウドファンディング達成（1457万円の資金調達実績）、追加DLC制作決定が主題であり、コンテンツ（ゲーム・IP展開）とビジネス（資金調達の具体的金額、販売価格、メディアミックス展開）の両分野が該当します。",
   "ts": 1797786068.861973,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03WlFOd1RGR1NvRmJlOXNMWjBncDNfcy1mR3p0d3lrOUVmbnZ4clpCalBsXy14WExJS3JReUF4LWdGQkhJbFpIT1lVbHlDUjFBV0t5cXRqVU5jakUycko5SWpYaW9hdw?oc=5",
@@ -776,17 +548,18 @@
   "confidence": "中",
   "reason": "漫画作品『ちいかわ』の世界での受け入れ状況と、ビジネス的な成功要因を分析した記事。コンテンツ（漫画IP）とビジネス（国際展開・市場成功）の両軸が含まれ、AI要素は無いが該当基準を満たす。",
   "ts": 1797786068.861973,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXJYYzlWenBrZEZJVUJ4czQyYWMwYTF3d05JZkprRm43d3gxclFOMHB4amRDQ1pWNFJIYldyZkZieGxqb3huMVpldDRGNHpwa1R3d0JtVnF6YURKc0Z1ZTdESkR5SnhDSl80NXJuOU5NbW1WZ29aTjZpbGdtMjh0OVZ5cmFuNlBOMXYxYUtOakdCUzFHY0c5Vks1aGxONnpRbzg5c184NA?oc=5",
-  "title": "China Cancels ‘Dune: Part Three’ Screenings After Costume Designer Cites Dalai Lama as Inspiration (Exclusive) - The Hollywood Reporter",
-  "source": "Googleニュース(hollywoodreporter.com)",
+  "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+  "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
+  "source": "Deadline(Box Office)",
   "sources": [
-   "Googleニュース(hollywoodreporter.com)"
+   "Deadline(Box Office)"
   ],
-  "published": "Fri, 18 Dec 2026 17:09:09 GMT",
-  "published_ts": 1797613749,
+  "published": "Sun, 20 Dec 2026 22:00:12 +0000",
+  "published_ts": 1797804012,
   "themes": [
    "コンテンツ",
    "ビジネス"
@@ -794,8 +567,329 @@
   "type": "速報",
   "label": "対象",
   "confidence": "高",
-  "reason": "『デューン Part Three』は大型映画作品（コンテンツ）であり、中国での上映キャンセルは興行・配給ビジネスに直接的な影響を及ぼす業界ニュースのため、コンテンツ×ビジネスの組み合わせで対象。大型メディア企業の作品配給に関わる国家規制による実績値の報道である。",
-  "ts": 1797786068.861973,
+  "reason": "実写映画『Avengers: Doomsday』の初週末興行収入（国内3億6500万ドル、世界9億7500万ドル）および複数の興行記録達成が主題であり、新たに判明した実績値の報道のため、コンテンツ×ビジネス＝対象。ハリウッド大型製作のBox officeニュースは業界全体に関わる重要ビジネス情報であり、非アニメでも拾う対象。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14LWpmTDNCX1h3RG93alZJOEFLa2lKd0ZfbHM2Z3BZRkk1Z3ExVWdtZUF2TkNwNHNlN1NwdTZXQkhodmk5aHl0aUg2aVBWZw?oc=5",
+  "title": "サイバーエージェント子会社でアニメスタジオのStudio Kurm、第1期決算は最終赤字1.07億円 - RTB SQUARE",
+  "source": "Googleニュース: アニメ制作会社 決算 OR 買収",
+  "sources": [
+   "Googleニュース: アニメ制作会社 決算 OR 買収"
+  ],
+  "published": "Mon, 21 Dec 2026 02:18:34 GMT",
+  "published_ts": 1797819514,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメスタジオの決算（最終赤字1.07億円）が主題であり、コンテンツ×ビジネスの2分野を満たすため対象。AIの関わりは記事には無い。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SVzBwUGo2N012R0luUVFZUHhRZWZOZjRheHVXWWNaMk5BT0lrd2hHWHNTTEt5bkQ1MVZxbzdZMDRhMkxSRTlZR3JlZk5DX2JIb0Rpb29Pd0kxQVg4SndsMlpIeXhWcDhYSXJYcQ?oc=5",
+  "title": "日本発コンテンツの海外売上高、25年は13%増の6.9兆円 アニメなど好調 - 日本経済新聞",
+  "source": "Googleニュース: コンテンツ 海外売上 OR 市場規模",
+  "sources": [
+   "Googleニュース: コンテンツ 海外売上 OR 市場規模"
+  ],
+  "published": "Mon, 21 Dec 2026 01:00:51 GMT",
+  "published_ts": 1797814851,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "日本発コンテンツ（アニメ含む）の海外売上高が前年比13%増の6.9兆円という市場規模・ビジネス実績の数字が主題であり、コンテンツ×ビジネスの2分野で対象。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44OWlKYWF6MWNSWnUtNnpGNVhhSWFTYTFZNXBqc21nM2I4Z2FndnF0YnlaaWNoZkVTQ0Y3d3FFMDhDNDlfVnA2YWVpUFItRmR0bUNsd3pTOTdRSjN6ams4ZVVfaDNqVE5j?oc=5",
+  "title": "AIが塗り替えるコンテンツ事業の地図 ウェイビング・エンタメテック・サミット、7日にUNLVで開幕 - K-EnterTech Hub",
+  "source": "Googleニュース: AI エンタメ 投資 OR 資金調達",
+  "sources": [
+   "Googleニュース: AI エンタメ 投資 OR 資金調達"
+  ],
+  "published": "Mon, 21 Dec 2026 01:32:26 GMT",
+  "published_ts": 1797816746,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "AIがコンテンツ事業に与える影響をテーマにしたエンタメテック・サミット開幕の報道であり、コンテンツ×AI×ビジネス（投資・資金調達）が揃う。ただし本文が不完全なため、実質的な分析や数字・戦略の詳細が不明で確信度は中程度。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+  "title": "'Dunesday' movie battle sets Hollywood record - Reuters",
+  "source": "Googleニュース(reuters.com/lifestyle)",
+  "sources": [
+   "Googleニュース(reuters.com/lifestyle)"
+  ],
+  "published": "Mon, 21 Dec 2026 03:54:45 GMT",
+  "published_ts": 1797825285,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "『Dunes』の映画興行が業界記録を設定したというBox office速報。実写映画だが興行成績の数字ニュースはコンテンツ+ビジネスとして対象。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
+  "title": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
+  "source": "Deadline(Box Office)",
+  "sources": [
+   "Deadline(Box Office)"
+  ],
+  "published": "Sun, 20 Dec 2026 20:47:16 +0000",
+  "published_ts": 1797799636,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "米国Box Office興行成績が主題で、映画作品（Avengers: Doomsday、Dune: Part Three等）の新規の数字ニュース（記録更新$462.2M、年間$10B達成見込み）を速報する内容。非アニメ映像だが興行成績の実績値が主題のため対象。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlJiOFdpYm1HdVBMY1RjQWxBb25VLTlPcnlBQW9OTXA1ZVJVR2NoQVZvN1pVcHJJUEF6LWJiLUpqbURyRFZWc0JjUU9Sb2h5SFEwallVWVR2cFRVdkMta2ZKZVd3S202My1MQzFhNFFyZVFGUXQtTWpRQjYzSEZQd3JQanpzZmVk?oc=5",
+  "title": "アニメ1週間＞「装甲騎兵ボトムズ」新作 興収4.7億円突破 「薬屋のひとりごと」テレビアニメ第3期の第2クールは2027年4月2日スタート（MANTANWEB） - Yahoo!ニュース",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Sun, 20 Dec 2026 10:05:00 GMT",
+  "published_ts": 1797761100,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ作品の新作劇場版が4.7億円の興行収入を突破したという新規に判明した数字が主題であり、コンテンツ×ビジネスの組み合わせに該当するため。第3期放送日の告知部分は主題ではなく、興行成績の実績値が記事の中心。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xTmRZaF9jWWVKeVJndnFhSjJsSWtQVnhFdlY4LV9vNjVnYThJSVFXYnByZlRfQ2xZWFNRclVGdmJpM3I0?oc=5",
+  "title": "ARCH、日本のアニメ制作現場に向けたWeb絵コンテ制作ツール「Griffith」β版を公開！ - gamebiz【ゲームビズ】",
+  "source": "Googleニュース(gamebiz.jp)",
+  "sources": [
+   "Googleニュース(gamebiz.jp)"
+  ],
+  "published": "Mon, 21 Dec 2026 04:19:00 GMT",
+  "published_ts": 1797826740,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "速報",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "アニメ制作現場向けツール「Griffith」のβ版公開は、コンテンツ制作を支援するAI/技術ツールと言えるが、本文が示されていないため、このツールが実際にAIを活用しているか、また制作プロセスのコスト削減や効率化といったビジネス的な意義があるかが不明。ツール公開自体は「サービス発表」である可能性もあり、確実な判定には本文の確認が必須。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/",
+  "title": "‘The Debut’ Tops $1 Million On Second Weekend In Limited Release — Specialty Box Office",
+  "source": "Deadline(Box Office)",
+  "sources": [
+   "Deadline(Box Office)"
+  ],
+  "published": "Sun, 20 Dec 2026 18:21:56 +0000",
+  "published_ts": 1797790916,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "実写映画の週末興行成績（Box office）に関する速報記事。複数作品の新規興行実績値が主題であり、映像産業のビジネス動向を伝えているため、テーマ=コンテンツ+ビジネス、対象に該当する。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://www.forbes.com/sites/erikkain/2026/12/20/avengers-doomsday-review-better-than-endgame/",
+  "title": "‘Avengers: Doomsday’ Is A Mess And I Liked It More Than ‘Endgame’",
+  "source": "Forbes(Hollywood)",
+  "sources": [
+   "Forbes(Hollywood)"
+  ],
+  "published": "Sun, 20 Dec 2026 16:03:45 -0500",
+  "published_ts": 1797800625,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "中",
+  "reason": "実写映画『Avengers: Doomsday』のレビュー・評論記事だが、業界全体を揺るがす大型M&A/戦略転換に関わる場合は対象になるため、MCUの制作・興行・配信に関わるMarvel/Disney傘下の映像事業が主題。ただし記事本文がレビュー感想中心で、ビジネス的な数字や取引の実体が薄いため、判定はグレーと対象の中間。媒体がForbesで分析を含む可能性があるため対象寄り。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93M1g1TE9FQ05qaHM4RU8yUnNicmVRakMtOUZKaFphcC1VV3JubkZPanJ5aHhsd0hLOHZrZE5Dc2RSXzdxZWdpTDZHQWF6Ry1qa0RQQTVENjVxUHI1WXJ1XzdqVGp6c21JQ2hV?oc=5",
+  "title": "アニメ1週間：「装甲騎兵ボトムズ」新作 興収4.7億円突破 「薬屋のひとりごと」テレビアニメ第3期の第2クールは2027年4月2日スタート - MANTAN WEB",
+  "source": "Googleニュース: アニメ 興行収入",
+  "sources": [
+   "Googleニュース: アニメ 興行収入"
+  ],
+  "published": "Sun, 20 Dec 2026 10:01:00 GMT",
+  "published_ts": 1797760860,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "アニメ作品の興収数字（4.7億円）が主軸だが、見出しの数字と本文内容が「新作情報の寄せ集め」である可能性が高く、実質的に興行実績の報道か、単なる新作/放送日程告知の羅列かの区別が記事本文で判定困難。ただし興収数字が明記されているため、取りこぼし最小化の方針で「グレー」に。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QWVdLRm16VV9BMnFiR0E2ZnQxM0xOUWlXOHZIcWszblUwVG1DX29HbWVtMHMzODFWQklYUllxOWExeHk4YWNDNDN6S2pKWXdsc3VUY0FxejlNcUVjNkVGYXloR2huSDhy?oc=5",
+  "title": "国際AI映画祭「OMNI TOKYO 2027」東京初開催 世界103カ国から3,000作品以上の応募、無料観覧の受付を開始（PR TIMES） - 毎日新聞",
+  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
+  "sources": [
+   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
+  ],
+  "published": "Mon, 21 Dec 2026 03:23:14 GMT",
+  "published_ts": 1797823394,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "速報",
+  "label": "グレー",
+  "confidence": "中",
+  "reason": "AI映画祭の開催は映像コンテンツとAIの両分野に該当するが、ビジネス的な数字（契約金額・出資額・興行収入など経営の実質）が無く、また映画祭の開催告知・募集受付という主題であるため、判定に迷う要素がある。しかし国際規模のAI映画祭という業界動向としては重要性がある可能性があり、落とさず要確認に回すべき。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0I1TThJd3d0LVd0ZDV6MmxybnU2aC1zUDFiVEJmRXlBNEZuNkVWWUgzMWJFUGpKVGpSbGJLdDdISzk3c2dDNGNoM3lzaVVEUVNlMXgyeXI2cEpBLUs5bW5ybG5KanA1amFfeUlTXy16eExQTmE0Qlp4ZGdIOWxBdDBGSHVlOUxNdkZTNQ?oc=5",
+  "title": "Jujutsu Kaisen Veteran Threatens to Stop Making Anime After AI Manga Videos - FandomWire",
+  "source": "Google News: generative AI animation OR anime",
+  "sources": [
+   "Google News: generative AI animation OR anime"
+  ],
+  "published": "Sun, 20 Dec 2026 11:13:45 GMT",
+  "published_ts": 1797765225,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "『呪術廻戦』はアニメコンテンツの中心軸、AIが生成したマンガ動画に関わるアニメ制作者の声明が主題であり、コンテンツ×AIの必須2分野が揃う。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://0115765.com/archives/218672",
+  "title": "【コメント全文】尾田栄一郎、漫画『ONE PIECE』が近く「最後の展開」突入と予告　エルバフ編終幕後は“完結”フェーズに",
+  "source": "アニメ業界ニュース(0115765)",
+  "sources": [
+   "アニメ業界ニュース(0115765)"
+  ],
+  "published": "Sun, 20 Dec 2026 21:45:15 +0000",
+  "published_ts": 1797803115,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "漫画『ONE PIECE』の原作展開（エルバフ編終幕・最終フェーズ突入）とともに、30周年イヤーの映画2本・Netflix新作アニメ・実写シーズン3など複数の映像作品と企画展開が主題であり、コンテンツ×ビジネスの2分野が揃っている。AIは関与していない。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/261221g",
+  "title": "林士平氏が編集長を務める新マンガメディア「6B」がリリース。『地獄楽』賀来ゆうじ氏、『BLACK TORCH』タカキツヨシ氏ら全11作品のオリジナル新連載",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Mon, 21 Dec 2026 02:08:33 +0000",
+  "published_ts": 1797818913,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "漫画配信プラットフォーム『6B』のサービス開始は、漫画メディア（コア領域）の新規事業立ち上げであり、ビジネス的には企業による新サービス提供開始（プラットフォーム構築・複数作品の配信権確保・多角展開の発表）が主題であるため、コンテンツ×ビジネスに該当する。作品タイトルやキャスティングの記載は付随的で、主題は「新メディアの立ち上げ」という事業展開である。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN00zaFE5SzRYMkZ6TlM5amxqZFJrWXNJS1otMVZyQ3JET3o1aHVTY05JX2x6TnM1eUROU2RtRHZHMDVhS1ZjcjJBd1cwOGZSRGF2UmhGSE9qd0FHM1ZUZzRjc1dDdVJ2VHd0TmJTN1J1M1pZU21KOUFfdXM5UFl5Z3c2cC00c3Rmb0xiVFk2ajNQMENnVWJ6Z1F2Rnk4ZGF3dnlCOVJR?oc=5",
+  "title": "日本発コンテンツの海外売上高13%増、アニメとゲームがけん引 - Traders Union",
+  "source": "Googleニュース: コンテンツ 海外売上 OR 市場規模",
+  "sources": [
+   "Googleニュース: コンテンツ 海外売上 OR 市場規模"
+  ],
+  "published": "Mon, 21 Dec 2026 01:19:25 GMT",
+  "published_ts": 1797815965,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "日本発コンテンツ（アニメ・ゲーム等）の海外売上高が主題で、前年比13%増という市場規模・業績の数字ニュースであり、コンテンツ×ビジネスの2分野に該当する。",
+  "ts": 1797829250.465012,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
+  "title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Mon, 21 Dec 2026 00:19:47 +0000",
+  "published_ts": 1797812387,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "ハリウッドの制作拠点のシフト（ロサンゼルスから他州への移動）と州税インセンティブによる経済的影響が主題であり、映像制作業界の構造的な経営課題（製作コスト、州政策による産業流出）を扱っているため、コンテンツ＋ビジネスで対象。",
+  "ts": 1797829250.465012,
   "is_new": true
  }
 ]
