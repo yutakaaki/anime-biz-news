@@ -35,3 +35,4 @@
 {"calls": 60, "input": 60202, "output": 8095, "cache_write": 7152, "cache_read": 421968, "model": "claude-haiku-4-5", "usd": 0.151814, "jpy": 23.53, "jpy_per_call": 0.392, "ts": 1798002095, "at": "2026-12-23T14:01:35"}
 {"calls": 60, "input": 65832, "output": 8111, "cache_write": 7152, "cache_read": 421968, "model": "claude-haiku-4-5", "usd": 0.157524, "jpy": 24.42, "jpy_per_call": 0.407, "ts": 1798045303, "at": "2026-12-24T02:01:43"}
 {"calls": 60, "input": 53962, "output": 8062, "cache_write": 7152, "cache_read": 421968, "model": "claude-haiku-4-5", "usd": 0.145409, "jpy": 22.54, "jpy_per_call": 0.376, "ts": 1798088497, "at": "2026-12-24T14:01:37"}
+{"calls": 60, "input": 70403, "output": 8313, "cache_write": 7152, "cache_read": 421968, "model": "claude-haiku-4-5", "usd": 0.163105, "jpy": 25.28, "jpy_per_call": 0.421, "ts": 1798131713, "at": "2026-12-25T02:01:53"}
