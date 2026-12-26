@@ -1,384 +1,5 @@
 [
  {
-  "url": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/",
-  "title": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Thu, 24 Dec 2026 03:22:15 +0000",
-  "published_ts": 1798082535,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "Netflixの人気ドラマシリーズの最終シーズン配信開始（12月24日）という配信プラットフォームのコンテンツ展開ニュースであり、コンテンツ＋ビジネス（配信戦略）に該当するが、記事は主に出演者のコメント（キャスト発表・インタビュー）が中心で、業績数字や契約実績の具体性に乏しいため信頼度は中程度。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/",
-  "title": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
-  "source": "Deadline(Box Office)",
-  "sources": [
-   "Deadline(Box Office)"
-  ],
-  "published": "Wed, 23 Dec 2026 20:00:00 +0000",
-  "published_ts": 1798056000,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ワーナー・ブラザーズの2028年公開予定作品やアニマルフレンズの公開未定化など、映画スタジオの配給スケジュール変更と公開日決定が主題であり、コンテンツ（映画制作・配給）とビジネス（リリース戦略・スケジュール調整）が該当する。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://0115765.com/archives/219177",
-  "title": "今年一番“ゲオ店舗で買われた”ゲームが判明、新品は任天堂タイトルが強い…中古は早くも『マリカ』新作が席巻",
-  "source": "アニメ業界ニュース(0115765)",
-  "sources": [
-   "アニメ業界ニュース(0115765)"
-  ],
-  "published": "Thu, 24 Dec 2026 02:35:21 +0000",
-  "published_ts": 1798079721,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ゲオの販売ランキング発表という新規ビジネス数字（販売数量・ランキング）が主題であり、ゲームというコア領域のコンテンツIPと、小売ビジネスの実績データが結合している。ただしAIは関わらないため、themes は2分野で、label は「コンテンツ+ビジネス」の対象。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-  "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
-  "source": "ITmedia AI+",
-  "sources": [
-   "ITmedia AI+"
-  ],
-  "published": "Thu, 24 Dec 2026 12:21:42 +0900",
-  "published_ts": 1798082502,
-  "themes": [
-   "AI",
-   "コンテンツ"
-  ],
-  "type": "速報",
-  "label": "グレー",
-  "confidence": "中",
-  "reason": "OpenAIのAIモデル「Ada」がアニメーション・ゲーム開発・3DCG制作に対応する新機能を発表した記事。AIが映像制作ツール（Blender、Three.js）を利用して高度な動画生成を実現する内容で、AI × コンテンツには明確に該当するが、ビジネス面（契約金額・出資・市場規模・販売戦略など）が全く言及されず、OpenAI Voyagerの限定公開プログラムの詳細も不明。技術仕様の発表に留まるため、ビジネスの実質が無く判定が微妙。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TMmlBWm9qM3R6OVVqVktGQjdHSjUxck1VUVFQV3lHRGlHTjQ5T3VvMDRyTmVORWJNX1NxX09kMDdGZ0JSSlFkSkpHb19mbmNNTUl6dWM4bFNxSGNJSk9McEtFdnJmYkRfRG1n?oc=5",
-  "title": "シオンステージ、ニュウジアと連携し生成AI動画制作サービスを展開 3分の映像を約12万円（税別）で - PR TIMES",
-  "source": "Googleニュース: 生成AI アニメ OR 映像 OR 映画",
-  "sources": [
-   "Googleニュース: 生成AI アニメ OR 映像 OR 映画"
-  ],
-  "published": "Thu, 24 Dec 2026 03:50:12 GMT",
-  "published_ts": 1798084212,
-  "themes": [
-   "コンテンツ",
-   "AI",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "生成AIを用いた動画制作サービスの提供開始であり、映像コンテンツ制作にAI技術を活用したビジネスモデル（価格設定）を展開する事例で、3分野すべてが該当するが、実際のコンテンツIPや業界への影響度・利用企業が明示されていないため確信度は中程度。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXLUFtdm9reEt1WEV3ZlliT1dscTdPVURuQWRWTXV1SzFIMUVTWlRnQzdZenZzNDZYNEQtbmNkMVJqWjRSWWNIYllIN29hRWxmNThnODFNa1o0ZUNjaThKdzR0emdhTnoxRlZ5UXJ5MlZqLXQ2RGFtaDdn?oc=5",
-  "title": "Studio Ghibli's Howl's Moving Castle Suffers Major Box Office Defeat After 22 Years - Comic Book Resources",
-  "source": "Google News: anime box office",
-  "sources": [
-   "Google News: anime box office"
-  ],
-  "published": "Thu, 24 Dec 2026 04:35:11 GMT",
-  "published_ts": 1798086911,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "スタジオジブリの『ハウルの動く城』の興行成績が22年後に変わったという新規の数字ニュースであり、アニメ映画作品（コンテンツ）と興行成績（ビジネス）の両方が主題であるため対象。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZHZ2Q2JVbmZ1Ql95a0VjRWpOdG54Rkl2TWp2TkdIY1lBSWVIXzhZUUV1UW1lUTU1OHlKWkpjQWFiWHpxODZXMnBEZVBMSUxqNThWcWdKZlBzSTMzWndGWU52blZCTEozNkQ3YUVYdkxXNldtXzNiSEdFckpiRVlwVWRIM3VmNGpZZkRENHJtZHRSUVFGbjBzNkNRWUpzNFBxT2tNVEZ6OVBMZmhLcW5jRFBsdG9vZ24wNmphUFZON0dmTGIxaEo4Tk5hcVh6OS1qQ1lVTS1sLVNZUQ?oc=5",
-  "title": "2 Jujutsu Kaisen, Chainsaw Man Animators Discuss Making Anime in Generative AI Era - Anime News Network",
-  "source": "Google News: generative AI animation OR anime",
-  "sources": [
-   "Google News: generative AI animation OR anime"
-  ],
-  "published": "Thu, 24 Dec 2026 01:30:00 GMT",
-  "published_ts": 1798075800,
-  "themes": [
-   "コンテンツ",
-   "AI"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "人気アニメ『呪術廻戦』『チェンソーマン』のアニメーターが生成AIがアニメ制作に与える影響について直接語っている記事であり、コンテンツとAIの2分野が主題の中心。制作現場の実際の声や考察を伝える深掘り型。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/",
-  "title": "All Five ‘Twilight Saga’ Films Starring New Bond Robert Pattinson Set For China Release; ‘Dune 3’ Tickets Still On Sale",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Thu, 24 Dec 2026 03:21:07 +0000",
-  "published_ts": 1798082467,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映画の中国での劇場公開スケジュールと興行ニュースであり、非アニメ映像だが劇場公開・配給・市場ニュースはビジネスに該当。複数作品の中国リリース戦略と興行実績（Dune 3やAvengers: Doomsdayの興収数字）が主題であり、コンテンツ×ビジネスの対象案件である。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/francis-ford-coppola-megalopolis-alamo-drafthouse-new-years-1237257450/",
-  "title": "Francis Ford Coppola Brings ‘Megalopolis’ Back To Theaters For Alamo Drafthouse New Year’s Encore",
-  "source": "Deadline(Box Office)",
-  "sources": [
-   "Deadline(Box Office)"
-  ],
-  "published": "Wed, 23 Dec 2026 17:40:50 +0000",
-  "published_ts": 1798047650,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "実写映画の再上映による劇場公開と興行ビジネスが主題であり、コンテンツ×ビジネスの融合例。世界累計興収1,400万ドル超の数字も報道されており、興行成績ニュースに該当するため。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ia21pdDM3VUVSdHFBSVJkMnRDZHFTSHFGTW92eEdvUWVxMGVqckJrWXZSOEhZWEpxQ1pwZjhrWEhpYmxmR1pyVlhEM1R2Q2oxTExhUWYwZGx1akJGcTVFUlVjbUZYSFZyeEUybGpjU0laN3BRUWo0?oc=5",
-  "title": "AIで映画やショートドラマをどう演出する？NewtakeとKANA、映像監督の視点で学ぶAI映像制作講座を展開へ - cinemacafe.net",
-  "source": "Googleニュース: AI 映像制作 OR アニメ制作",
-  "sources": [
-   "Googleニュース: AI 映像制作 OR アニメ制作"
-  ],
-  "published": "Thu, 24 Dec 2026 02:00:00 GMT",
-  "published_ts": 1798077600,
-  "themes": [
-   "コンテンツ",
-   "AI"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "AI映像制作ツールを用いた映画・ショートドラマ制作の講座展開という、映像コンテンツ制作にAI技術が組み込まれた記事であり、コンテンツ×AIの実践的活用が主題であるため対象。ビジネス（契約金額・売上等）の数字は記載されていない。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
-  "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Thu, 24 Dec 2026 00:55:00 +0000",
-  "published_ts": 1798073700,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "映像作品（配信ドラマの劇場版スピンオフ）の制作完了と公開予定日（2027年）の発表であり、コンテンツとビジネス（配給・製作体制）が該当するが、実制作完了は速報的なニュース価値が限定的であり、AI要素は無い。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
-  "title": "Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Thu, 24 Dec 2026 01:08:17 +0000",
-  "published_ts": 1798074497,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "Marvel/MCUの大型プロジェクト（Avengers: Secret Wars）についてのキービジネスマン（Kevin Feige）の経営戦略発言であり、マルチバース終了という業界全体に影響する構造転換とbox office成績（$1B）が主題のため、コンテンツ＋ビジネスで対象。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://0115765.com/archives/219131",
-  "title": "35年ぶり続編『美味しんぼ』地上波はローカル月曜深夜2時…観るなら配信推奨？テレビより3日早く元日から先行",
-  "source": "アニメ業界ニュース(0115765)",
-  "sources": [
-   "アニメ業界ニュース(0115765)"
-  ],
-  "published": "Wed, 23 Dec 2026 21:00:24 +0000",
-  "published_ts": 1798059624,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "35年ぶりのアニメ続編『新美味しんぼ』について、配信プラットフォーム・放送局・放送日時などの配信ビジネス戦略（先行配信3日、複数プラットフォーム利用）が主題であり、コンテンツ×ビジネスに該当する。ただしAIは関わらない。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/",
-  "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-  "source": "Variety",
-  "sources": [
-   "Variety"
-  ],
-  "published": "Wed, 23 Dec 2026 23:00:00 +0000",
-  "published_ts": 1798066800,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "Paramount+の配信プラットフォームにおける新作ドラマシリーズの視聴実績（4.8百万視聴者、過去4番目の成功）が主題であり、興行/配信成績の数字ニュースに該当するため。メジャー配信企業の実績値報道は非アニメでもコンテンツ×ビジネスとして対象。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.animenewsnetwork.com/news/2026-12-23/platinum-games-suspends-project-g.g-development/.245156",
-  "title": "Platinum Games Suspends Project G.G. Development",
-  "source": "Anime News Network",
-  "sources": [
-   "Anime News Network"
-  ],
-  "published": "Wed, 23 Dec 2026 20:00:00 -0500",
-  "published_ts": 1798074000,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "ゲーム開発会社Platinum Gamesの大型IPプロジェクト（Project G.G.）開発中断という経営判断・事業戦略上の重要ニュースであり、ゲーム制作ビジネスの実質的な動きを伝えているため。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2VlcVpWd0NJVUxSMDVWdGZhRUlFaTNhTUpGZGZ3TFJzVGlvN1hjTHhYSmR5QXFxVVljQmtpYnRIdDZUOUVUTjdQUXZsNktKdXZZajFNRmVsZVN0ZXRsdmlQSmZUQXpWQ3pkMzgxYlk5LUM2eFRCRjl1c0FtR0NXLUwyc3o2aDRzc1V3ZXRkY1VybmR4NE9fdnRDZGx0RXJaakRuN3RjbXBpVGNtWTZXOFp0Nk1yNUR1MlVKSlh3MA?oc=5",
-  "title": "M. Night Shyamalan Film Sets Release; Reynolds' Animal Friends Removed - The Hollywood Reporter",
-  "source": "Googleニュース(hollywoodreporter.com)",
-  "sources": [
-   "Googleニュース(hollywoodreporter.com)"
-  ],
-  "published": "Wed, 23 Dec 2026 23:31:05 GMT",
-  "published_ts": 1798068665,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "M. Night Shyamalan監督の映画公開日決定は業界の映画スケジュール動向を伝える速報であり、映像コンテンツとビジネス（興行スケジュール）に該当するが、本文が極めて不十分で詳細が不明なため確度は中程度。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
-  "title": "‘Heated Rivalry’ Wraps ‘A Kingfisher Christmas’ Special Starring François Arnaud & Robbie G.K.",
-  "source": "Deadline",
-  "sources": [
-   "Deadline"
-  ],
-  "published": "Thu, 24 Dec 2026 00:21:44 +0000",
-  "published_ts": 1798071704,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "Heated Rivalryはクレイク配信のドラマシリーズの特別編（劇場公開予定2027年）であり、制作完了の速報であるとともに、劇場公開・グローバル配信権の経営取引が主題に含まれているため、コンテンツ×ビジネスで対象。ただし実写ドラマで非アニメであり、AIは関与していないため、themes は2つに限定。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
-  "url": "https://www.forbes.com/sites/robsalkowitz/2026/12/23/what-are-we-supposed-to-think-about-avengers-doomsday/",
-  "title": "What Are We Supposed To Think About ‘Avengers Doomsday’?",
-  "source": "Forbes(Hollywood)",
-  "sources": [
-   "Forbes(Hollywood)"
-  ],
-  "published": "Wed, 23 Dec 2026 15:07:56 -0500",
-  "published_ts": 1798056476,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "深掘り",
-  "label": "対象",
-  "confidence": "中",
-  "reason": "実写映画『Avengers Doomsday』のレビュー・批評記事だが、Russoの制作姿勢とファン向けエンタメ戦略について分析している。ただし新規の興行数字や契約金額などのビジネス実績値は不明で、映画作品評が主体であるため信頼度は中程度。MCU大型作品の業界的な観点と制作戦略の言及がビジネス要素を弱く支える。",
-  "ts": 1798088445.879383,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://deadline.com/2026/12/nfl-christmas-games-tv-schedule-1237257019/",
   "title": "NFL Holiday TV Schedule: Where To Watch All The Christmas Day Games",
   "source": "Deadline",
@@ -612,27 +233,6 @@
   "updated": false
  },
  {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2TVEtRTkxa1d1S3N5V2QzcUNzUjhwMVh6VjFFUEVtVktLT3pKZlBjNzVwbGFFRUJjMWZiejI3akJfZ1hobU5kVFpFZ2lWVEl5VkRfSDB3Xzk2ajRQaFhzN2NfbjA2OTVpTVE?oc=5",
-  "title": "ｅｎｉｓｈ[3667]：TVアニメ『ゆるキャン△』のゲーム『ゆるキャン△ みんなでワチャワチャ！キャンピングクック！』Nintendo Switch版、スマートフォン版を本日リリース！ 2026年12月24日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-  "source": "Googleニュース(nikkei.com)",
-  "sources": [
-   "Googleニュース(nikkei.com)"
-  ],
-  "published": "Thu, 24 Dec 2026 02:00:00 GMT",
-  "published_ts": 1798077600,
-  "themes": [
-   "コンテンツ",
-   "ビジネス"
-  ],
-  "type": "速報",
-  "label": "対象",
-  "confidence": "高",
-  "reason": "アニメIPのゲーム化作品のリリースであり、適時開示による上場企業の事業発表であるため、コンテンツ×ビジネスに該当するが、発表内容が「本日リリース」という製品リリース告知そのものであり、売上実績や出資額などの経営数字を伴わないため、ビジネスの実質は薄い。ただし上場企業の適時開示であることを重視し、対象と判定する。",
-  "ts": 1798131658.015615,
-  "is_new": false,
-  "updated": false
- },
- {
   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5PSXpJUm1ReUI5aU5aVm5MSHpPM0lwQVBSNXFrX0hmcVFlcTJjb2VVUV9WQnFkalhEZmZHRG43YVpNN2Nl?oc=5",
   "title": "東映アニメ、東南アジア・南アジアにおける事業連携体制を構築 UAEのAIらが設立する合弁会社への段階的な出資に関する契約を締結 - gamebiz【ゲームビズ】",
   "source": "Googleニュース(gamebiz.jp)",
@@ -819,8 +419,8 @@
   "confidence": "高",
   "reason": "Avengers: Doomsdayが国内興行収入5億ドルに到達した新規の実績数字が主題であり、コンテンツ（映画/MCU）とビジネス（Box office興行成績）の2分野が明確に該当するため。",
   "ts": 1798174849.941319,
-  "is_new": true,
-  "updated": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
@@ -987,7 +587,8 @@
   "confidence": "高",
   "reason": "アニメ制作大手トムスが北米向けオリジナルアニメ企画開発を立ち上げ、政府の「IP360」支援プログラムに採択された件。コンテンツ（アニメ制作・企画開発）とビジネス（新規事業・政府支援・海外展開戦略）の2分野が主題であり、対象に該当する。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fVlA0TWV5eWdFWGh2ZFRyYms1OG1OTHQ0SHROQXpPQWRYQWlCOFlWek03RVF4SGk4NXM2NUNQc1FmdHoyN2dGU0cyd0s0Uno3Y3pSNERXUWc4dEtHUHhXUUR5ekJWRGVudWk1cVRSUHZzYTdVcGlaaDZQTQ?oc=5",
@@ -1007,7 +608,8 @@
   "confidence": "中",
   "reason": "アニメビジネスに関する新刊書籍の発売告知であり、業界分析や市場動向の掘り下げが主題の可能性があるが、記事本文が不十分で「アニメバブルの分析」が実質的に展開されているか、単なる書籍宣伝かが判断できない。グレーとして確認対象に回す。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DOU5LZ3N6Q0p3cnd2aHo2UUhWYkxKdjhnSzNmekJ5NDBaNTk3anVWMFVWM3Y5bVpKQWgxc0xJR2lpdlFQUk1vUlpDWHBfUQ?oc=5",
@@ -1027,7 +629,8 @@
   "confidence": "中",
   "reason": "映画『ガチャ-廻世界-』がAI VFXを用いた制作プロセスを詳述したメイキング記事であり、コンテンツ×AI の組み合わせが主題。ただし本文が不完全なため、ビジネス（制作予算・契約など）が実質的に含まれるか確認不可。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
@@ -1047,7 +650,8 @@
   "confidence": "中",
   "reason": "Netflixの配信ドラマ『Bridgerton』シーズン5の公開日決定と全8話一括配信の発表であり、コンテンツ（配信ドラマ）とビジネス（配信戦略・リリース方針）が主題だが、具体的な契約金額や視聴実績などの経営数字が無いため信頼度は中程度。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.denfaminicogamer.jp/news/2612253d",
@@ -1067,7 +671,8 @@
   "confidence": "中",
   "reason": "ゲームIPのリバイバル版に付属する有料衣装セットの商品情報、楽曲配信、30周年記念イベント企画の発表が主体であり、商品情報としては具体的だが、企業の経営数字や取引金額といった実質的なビジネス要素が薄く、主要成分は新作・関連コンテンツの告知に近いため中程度の確信度。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81ejRzeGM1eVhWeEZxa3BMNW0wR0RNMHJxSUYzVnZhU19BV3ptV2l1LUFSZ29ack50YTQ0QWFkWXpySXJGZURfdTlya1o?oc=5",
@@ -1087,7 +692,8 @@
   "confidence": "高",
   "reason": "アニメ劇場版の新規に判明した興行収入と動員数の実績値が主題であり、コンテンツ×ビジネスの2分野に該当するため。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFRjAwMG5HR1M5ekM1NWxKQTRfaV8xOWVybUs3MUtIR2pfRHhVdGQwR1J1aW9ZMmdtcUlRWkNRd243b2QyWXdUZHd4a1o5NzlmYU93X253?oc=5",
@@ -1107,7 +713,8 @@
   "confidence": "高",
   "reason": "アニメ劇場版の興行収入21億円という新規の実績数字が主題であり、コンテンツ（アニメ映画）とビジネス（興行成績）の両分野を満たすため対象。小説の重版も副次的に報じられているが、メイン軸は映画の興収数字。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/",
@@ -1127,7 +734,8 @@
   "confidence": "高",
   "reason": "Netflixが2027年に配信予定の19シリーズの放送スケジュール発表であり、One Pieceなどアニメ・ドラマ作品の配信戦略・リリース計画が主題で、プラットフォームのビジネス戦略（コンテンツ配信スケジュール・ラインアップ管理）が明らかになっているため。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://0115765.com/archives/219313",
@@ -1147,7 +755,8 @@
   "confidence": "高",
   "reason": "集英社の人気漫画『カグラバチ』のTVアニメ化に際し、松竹がグループ横断の新規組織を立ち上げ、サイバーエージェントとの共同幹事体制で作品推進するというビジネス上の施策発表であり、コンテンツ×ビジネスに該当する。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SQmJsX2EtOV9raXpMUjdSMFpjWk80aXNxTHlHbUdzQld3aFFSLVRFUVFDMkZaOXh0cmdnUjk2a2d1bXNEZFlYdkFnY1dfbFZnZE5feUluZHdRZw?oc=5",
@@ -1167,7 +776,8 @@
   "confidence": "高",
   "reason": "アニメ劇場作品の新たに判明した興行収入実績値が主題であり、コンテンツ＋ビジネスの2分野に該当する。",
   "ts": 1798218047.615943,
-  "is_new": true
+  "is_new": false,
+  "updated": false
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wZ2V0OUZZZmFvd0xCQTJyVXotd0F4dXVMS2JUS3FqRGVVaF9TN3VSb19ZQ1o1b29oYThfeUNBTDFnZENwTlNQeDJOTDhSeFdGNml6TU5xVHpVeVAwSlU0?oc=5",
@@ -1187,6 +797,128 @@
   "confidence": "高",
   "reason": "アニメコンテンツの生成AIツール「Anime Studio」の公開発表であり、コンテンツ（アニメ）とAI技術が主題の記事。ビジネス面（資金調達や企業戦略）が明記されていないため themes に含めず、コンテンツ×AI で label=\"対象\"。",
   "ts": 1798218047.615943,
+  "is_new": false,
+  "updated": false
+ },
+ {
+  "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+  "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+  "source": "Variety(Box Office)",
+  "sources": [
+   "Variety(Box Office)"
+  ],
+  "published": "Fri, 25 Dec 2026 18:37:40 +0000",
+  "published_ts": 1798223860,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "映画作品（Avengers、Jumanji、Werwulf、Dune等）の新規の実績Box office数字が主題であり、興行成績の報道はコンテンツ×ビジネスの対象領域。複数作品の初日/週末興行収入の具体的な数字を報じた速報記事である。",
+  "ts": 1798261253.962446,
+  "is_new": true
+ },
+ {
+  "url": "https://0115765.com/archives/219439",
+  "title": "京楽が『ウマ娘』をパチスロ化、1月25日導入決定　因子継承の“育成型”システムで「二人三脚で夢を叶える」",
+  "source": "アニメ業界ニュース(0115765)",
+  "sources": [
+   "アニメ業界ニュース(0115765)"
+  ],
+  "published": "Sat, 26 Dec 2026 00:46:39 +0000",
+  "published_ts": 1798245999,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "人気アニメ/ゲームIPのウマ娘がパチスロ化される新規事業展開で、京楽産業によるライセンスビジネス・市場展開の具体的な日程と戦略が主題であり、コンテンツ×ビジネスに該当するため。",
+  "ts": 1798261253.962446,
+  "is_new": true
+ },
+ {
+  "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
+  "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+  "source": "Variety",
+  "sources": [
+   "Variety"
+  ],
+  "published": "Fri, 25 Dec 2026 22:18:41 +0000",
+  "published_ts": 1798237121,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "HBO新作ハリー・ポッターシリーズの制作・放送に関わるコンテンツニュースであり、原作者J.K.ローリングが製作総指揮として関与し、シリーズの評価・キャスティング・配信戦略（HBO独占配信、エピソード公開スケジュール）というビジネス的側面が含まれるため対象。",
+  "ts": 1798261253.962446,
+  "is_new": true
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hS3kxajNIT1VNSU9oQVlDOEsxVDJEZzFLdHU1V3UwRC1JY1lTUDVEOU0xNzlaclZGSjFJbTFHa1dXTTlzcWEyYlQ1VHI4Yk5tNTBjWmVRcEotcFU?oc=5",
+  "title": "German voice actors who fear being dubbed out of existence by AI - BBC",
+  "source": "Google News: AI dubbing OR localization film OR anime",
+  "sources": [
+   "Google News: AI dubbing OR localization film OR anime"
+  ],
+  "published": "Sat, 26 Dec 2026 00:15:05 GMT",
+  "published_ts": 1798244105,
+  "themes": [
+   "コンテンツ",
+   "AI"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "映像業界のAI（自動吹き替え技術）が声優の職を脅かす影響について、ドイツの声優の懸念を深掘りした記事であり、コンテンツとAIの両分野が主題であるため対象。",
+  "ts": 1798261253.962446,
+  "is_new": true
+ },
+ {
+  "url": "https://news.denfaminicogamer.jp/news/261226g",
+  "title": "アニメ『まんが日本昔ばなし』公式動画配信サービスが開始。月額440円で200話以上、お話は“一切改変なし”で当時のままに",
+  "source": "電ファミニコゲーマー",
+  "sources": [
+   "電ファミニコゲーマー"
+  ],
+  "published": "Sat, 26 Dec 2026 01:12:57 +0000",
+  "published_ts": 1798247577,
+  "themes": [
+   "コンテンツ",
+   "ビジネス"
+  ],
+  "type": "速報",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "アニメ『まんが日本昔ばなし』の公式配信サービス開始（月額440円、200話以上）という新規サービス展開であり、コンテンツ＋ビジネス（料金設定・デジタル化事業への充当）が主題だが、過去作品の配信告知が実体のため、ビジネス的実績（売上実績・契約金額）が薄く、取引や経営の数字そのものが詳述されていないため「グレー」に分類するべき事例に該当するが、新サービス開始という配信ビジネスの実質的な展開であり、デジタル化への投資方針が明記されているため対象と判断。",
+  "ts": 1798261253.962446,
+  "is_new": true
+ },
+ {
+  "url": "https://www.newsweekjapan.jp/articles/-/344390",
+  "title": "AIによる「フェイクと盗み」から作品とアーティストを守れ！ エンタメ業界の戦いが政治を動かし始めた ローレン・ジエラ（シニアリポーター）",
+  "source": "Newsweek日本版",
+  "sources": [
+   "Newsweek日本版"
+  ],
+  "published": "2026-12-26T13:10:00+09:00",
+  "published_ts": 1798258200.0,
+  "themes": [
+   "コンテンツ",
+   "AI",
+   "ビジネス"
+  ],
+  "type": "深掘り",
+  "label": "対象",
+  "confidence": "高",
+  "reason": "エンターテインメント業界のアーティストと企業がAI生成による著作権侵害・肖像権侵害から作品を守るための政治的・法的戦いを扱った記事で、コンテンツ（音楽・映像作品）・AI（生成AI・著作権・規制）・ビジネス（業界対策・政策)の3分野が明確に該当し、業界全体に影響する構造的ニュースである。",
+  "ts": 1798261253.962446,
   "is_new": true
  }
 ]
